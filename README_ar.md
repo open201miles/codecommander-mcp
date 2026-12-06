@@ -13,8 +13,8 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![npm version](https://img.shields.io/npm/v/ellmos-codecommander-mcp.svg)](https://www.npmjs.com/package/ellmos-codecommander-mcp)
-[![CI Tests](https://github.com/ellmos-ai/ellmos-codecommander-mcp/actions/workflows/tests.yml/badge.svg)](https://github.com/ellmos-ai/ellmos-codecommander-mcp/actions/workflows/tests.yml)
-[![Tests](https://img.shields.io/badge/tests-322%20passed%20%7C%20100%25-brightgreen.svg)](https://github.com/ellmos-ai/ellmos-codecommander-mcp)
+[![CI Tests](https://github.com/open201miles/codecommander-mcp/actions/workflows/tests.yml/badge.svg)](https://github.com/open201miles/codecommander-mcp/actions/workflows/tests.yml)
+[![Tests](https://img.shields.io/badge/tests-322%20passed%20%7C%20100%25-brightgreen.svg)](https://github.com/open201miles/codecommander-mcp)
 [![Node.js](https://img.shields.io/badge/node-%3E%3D20-brightgreen.svg)](https://nodejs.org/)
 [![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey.svg)](https://nodejs.org/)
 [![Privacy](https://img.shields.io/badge/Privacy-100%25%20Offline%20%7C%20Zero--Egress-success.svg)](SECURITY.md)
@@ -35,7 +35,7 @@
 
 خادم **Model Context Protocol (MCP)** موجّه للمطورين، ويمنح مساعدي الذكاء الاصطناعي إمكانات تحليل الشيفرة، والتحرير البنيوي لـ Python، وإصلاح JSON والترميز، وتنظيم الاستيرادات، وتحويل الصيغ، ومقارنة الملفات، واختبار التعابير النمطية.
 
-**23 أداة** محسّنة للمطورين — رفيق البرمجة لـ [FileCommander](https://github.com/ellmos-ai/ellmos-filecommander-mcp).
+**23 أداة** محسّنة للمطورين — رفيق البرمجة لـ [FileCommander](https://github.com/open201miles/filecommander-mcp).
 
 **سهولة الاكتشاف:** منشور على [npm](https://www.npmjs.com/package/ellmos-codecommander-mcp) بالاسم `ellmos-codecommander-mcp`، ومتاح على [Glama](https://glama.ai/mcp/servers/b9kjs4uaav)، ومُعَدّ للتسجيل في MCP Registry الرسمي باستخدام [`server.json`](server.json) تحت المعرّف `io.github.ellmos-ai/ellmos-codecommander-mcp`. تحافظ ملفات بيان السجلات والأدلة [`server.json`](server.json)، و[`glama.json`](glama.json)، و[`smithery.yaml`](smithery.yaml)، و[`llms.txt`](llms.txt) على تطابق كامل.
 
@@ -412,7 +412,7 @@ npm install -g ellmos-codecommander-mcp
 ### الخيار 2: التثبيت من المصدر
 
 ```bash
-git clone https://github.com/ellmos-ai/ellmos-codecommander-mcp.git
+git clone https://github.com/open201miles/codecommander-mcp.git
 cd ellmos-codecommander-mcp
 npm install
 npm run build
@@ -523,23 +523,23 @@ npm run test:all          # Run full QA pipeline (build + vitest + integration +
 
 | الخادم | الأدوات | مجال التركيز | npm |
 |--------|--------|--------|-----|
-| [FileCommander](https://github.com/ellmos-ai/ellmos-filecommander-mcp) | 50 | نظام الملفات، وإدارة العمليات، والجلسات التفاعلية، وعمليات آمنة لقفل السحابة | [`ellmos-filecommander-mcp`](https://www.npmjs.com/package/ellmos-filecommander-mcp) |
-| **[CodeCommander](https://github.com/ellmos-ai/ellmos-codecommander-mcp)** | **23** | **تحليل الشيفرة، وتحرير AST، وإصلاح JSON، والفروق، وregex** | **[`ellmos-codecommander-mcp`](https://www.npmjs.com/package/ellmos-codecommander-mcp)** |
-| [Clatcher](https://github.com/ellmos-ai/ellmos-clatcher-mcp) | 12 | إصلاح الملفات، وتحويل الصيغ، والعمليات المجمعة | [`ellmos-clatcher-mcp`](https://www.npmjs.com/package/ellmos-clatcher-mcp) |
-| [n8n Manager](https://github.com/ellmos-ai/n8n-manager-mcp) | 19 | إدارة سير عمل n8n بواسطة مساعدات الذكاء الاصطناعي | [`n8n-manager-mcp`](https://www.npmjs.com/package/n8n-manager-mcp) |
-| [ControlCenter](https://github.com/ellmos-ai/ellmos-controlcenter-mcp) | 34 | استكشاف مجموعة MCP، وإدارة الملفات التعريفية، ومستوى التحكم | [`ellmos-controlcenter-mcp`](https://www.npmjs.com/package/ellmos-controlcenter-mcp) |
-| [Homebase](https://github.com/ellmos-ai/ellmos-homebase-mcp) | 51 | ذاكرة LLM محلية الأولوية، والمعرفة، والحالة، والتوجيه، وتنسيق الأسراب | [`ellmos-homebase-mcp`](https://www.npmjs.com/package/ellmos-homebase-mcp) (ألفا) |
-| [ServerCommander](https://github.com/ellmos-ai/ellmos-servercommander-mcp) | 8 | عمليات الخوادم: فحوصات الصحة، وتحليل السجلات، وتجارب النشر الجافة، وتشخيص البريد | [`ellmos-servercommander-mcp`](https://www.npmjs.com/package/ellmos-servercommander-mcp) (ألفا) |
-| [Blender Use](https://github.com/ellmos-ai/ellmos-blender-use-mcp) | 4 | ضمان جودة أصول Blender دون واجهة وإعادة التحقق من استيراد FBX | [`ellmos-blender-use-mcp`](https://www.npmjs.com/package/ellmos-blender-use-mcp) (ألفا) |
-| [Open Compute](https://github.com/ellmos-ai/open-compute-mcp) | 16 | استخدام الكمبيوتر بشكل مستقل عن النموذج: الالتقاط، وإجراءات مضبوطة بالسلامة، وWindows UIA | [`open-compute-mcp`](https://www.npmjs.com/package/open-compute-mcp) (ألفا) |
+| [FileCommander](https://github.com/open201miles/filecommander-mcp) | 50 | نظام الملفات، وإدارة العمليات، والجلسات التفاعلية، وعمليات آمنة لقفل السحابة | [`ellmos-filecommander-mcp`](https://www.npmjs.com/package/ellmos-filecommander-mcp) |
+| **[CodeCommander](https://github.com/open201miles/codecommander-mcp)** | **23** | **تحليل الشيفرة، وتحرير AST، وإصلاح JSON، والفروق، وregex** | **[`ellmos-codecommander-mcp`](https://www.npmjs.com/package/ellmos-codecommander-mcp)** |
+| [Clatcher](https://github.com/open201miles/clatcher-mcp) | 12 | إصلاح الملفات، وتحويل الصيغ، والعمليات المجمعة | [`ellmos-clatcher-mcp`](https://www.npmjs.com/package/ellmos-clatcher-mcp) |
+| [n8n Manager](https://github.com/open201miles/n8n-manager-mcp) | 19 | إدارة سير عمل n8n بواسطة مساعدات الذكاء الاصطناعي | [`n8n-manager-mcp`](https://www.npmjs.com/package/n8n-manager-mcp) |
+| [ControlCenter](https://github.com/open201miles/controlcenter-mcp) | 34 | استكشاف مجموعة MCP، وإدارة الملفات التعريفية، ومستوى التحكم | [`ellmos-controlcenter-mcp`](https://www.npmjs.com/package/ellmos-controlcenter-mcp) |
+| [Homebase](https://github.com/open201miles/homebase-mcp) | 51 | ذاكرة LLM محلية الأولوية، والمعرفة، والحالة، والتوجيه، وتنسيق الأسراب | [`ellmos-homebase-mcp`](https://www.npmjs.com/package/ellmos-homebase-mcp) (ألفا) |
+| [ServerCommander](https://github.com/open201miles/servercommander-mcp) | 8 | عمليات الخوادم: فحوصات الصحة، وتحليل السجلات، وتجارب النشر الجافة، وتشخيص البريد | [`ellmos-servercommander-mcp`](https://www.npmjs.com/package/ellmos-servercommander-mcp) (ألفا) |
+| [Blender Use](https://github.com/open201miles/blender-use-mcp) | 4 | ضمان جودة أصول Blender دون واجهة وإعادة التحقق من استيراد FBX | [`ellmos-blender-use-mcp`](https://www.npmjs.com/package/ellmos-blender-use-mcp) (ألفا) |
+| [Open Compute](https://github.com/open201miles/open-compute-mcp) | 16 | استخدام الكمبيوتر بشكل مستقل عن النموذج: الالتقاط، وإجراءات مضبوطة بالسلامة، وWindows UIA | [`open-compute-mcp`](https://www.npmjs.com/package/open-compute-mcp) (ألفا) |
 
 ### أدوات المطورين والملفات والوثائق الشقيقة
 
 | المنظومة | الأداة / المشروع | مجال التركيز والقدرات |
 |---|---|---|
-| **ellmos-ai** | [sqlite-transit-sync](https://github.com/ellmos-ai/sqlite-transit-sync) | توزيع تغييرات SQLite دون اتصال مع التحقق عبر HMAC |
-| **ellmos-ai** | [policy-registry](https://github.com/ellmos-ai/policy-registry) | سياسات تفويض موقّعة تشفيرياً لوكلاء الذكاء الاصطناعي |
-| **ellmos-ai** | [clutch](https://github.com/ellmos-ai/clutch) | تنسيق LLM محايد تجاه المزوّد مع توجيه تلقائي وتتبع الميزانية |
+| **ellmos-ai** | [sqlite-transit-sync](https://github.com/open201miles/sqlite-transit-sync) | توزيع تغييرات SQLite دون اتصال مع التحقق عبر HMAC |
+| **ellmos-ai** | [policy-registry](https://github.com/open201miles/policy-registry) | سياسات تفويض موقّعة تشفيرياً لوكلاء الذكاء الاصطناعي |
+| **ellmos-ai** | [clutch](https://github.com/open201miles/clutch) | تنسيق LLM محايد تجاه المزوّد مع توجيه تلقائي وتتبع الميزانية |
 | **ellmos-ai** | [BACH](https://github.com/ellmos-ai/bach) | نظام تشغيل نصي محلي الأولوية لوكلاء LLM — أكثر من 113 معالجاً و550 أداة |
 | **dev-bricks** | [DevCenter](https://github.com/dev-bricks/DevCenter) | حزمة سطح مكتب للمطورين بـ PySide6 وخزنة أسرار دون اتصال |
 | **dev-bricks** | [CodeBox](https://github.com/dev-bricks/CodeBox) | مدير سريع لمقتطفات الشيفرة المكتبية وفهرسة AST محلية |

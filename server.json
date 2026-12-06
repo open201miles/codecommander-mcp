@@ -4,11 +4,11 @@
   "version": "1.3.27",
   "title": "ellmos CodeCommander",
   "description": "Developer MCP server: code analysis, JSON repair, imports, diffs, regex, format conversion.",
-  "websiteUrl": "https://github.com/ellmos-ai/ellmos-codecommander-mcp",
+  "websiteUrl": "https://github.com/open201miles/codecommander-mcp",
   "repository": {
-    "url": "https://github.com/ellmos-ai/ellmos-codecommander-mcp",
+    "url": "https://github.com/open201miles/codecommander-mcp",
     "source": "github",
-    "id": "ellmos-ai/ellmos-codecommander-mcp"
+    "id": "open201miles/codecommander-mcp"
   },
   "packages": [
     {

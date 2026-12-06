@@ -1,6 +1,6 @@
 # Third-Party Licenses and Open-Source Transparency Notice
 
-> **Project:** `ellmos-ai/ellmos-codecommander-mcp` (CodeCommander)
+> **Project:** `open201miles/codecommander-mcp` (CodeCommander)
 > **Audited:** 2026-11-02  |  **Stand:** 2026-11-02
 > **Repository License:** [MIT License](LICENSE)
 > **Development Guidelines:** [CONTRIBUTING.md](CONTRIBUTING.md)

@@ -1,7 +1,7 @@
 # ==============================================================================
 # ellmos-codecommander-mcp: MARKETING & DISCOVERABILITY LOG
 # ==============================================================================
-# Repository:   ellmos-ai/ellmos-codecommander-mcp
+# Repository:   open201miles/codecommander-mcp
 # Organization: ellmos-ai (https://github.com/ellmos-ai)
 # Umbrella:     open-bricks (https://github.com/open-bricks)
 # Namespace:    io.github.ellmos-ai/ellmos-codecommander-mcp
@@ -128,16 +128,16 @@ i18n Multi-Language Support   | English only     | None             | 6 Language
 
 6. SIBLING ECOSYSTEM PARTNER MATRIX (16 REPOSITORIES)
 ------------------------------------------------------------------------------
-1. ellmos-ai/ellmos-filecommander-mcp: Core filesystem operations, process execution, and interactive terminals (50 tools)
-2. ellmos-ai/ellmos-codecommander-mcp: Code intelligence, AST refactoring, format conversion, and text repair (23 tools)
-3. ellmos-ai/ellmos-clatcher-mcp: Utility tools, format repair, duplicate detection, and batch operations (12 tools)
-4. ellmos-ai/n8n-manager-mcp: Workflow automation, execution monitoring, and safe snapshot rollback (19 tools)
-5. ellmos-ai/ellmos-controlcenter-mcp: MCP stack discovery, profile switching, and governance management (34 tools)
-6. ellmos-ai/ellmos-homebase-mcp: Local LLM memory, knowledge bases, state routing, and swarm coordination (51 tools)
-7. ellmos-ai/ellmos-servercommander-mcp: Server operations, service health, log analysis, and mail diagnostics (8 tools)
-8. ellmos-ai/open-compute: Cross-platform GUI and computer use desktop agent orchestration (16 tools)
+1. open201miles/filecommander-mcp: Core filesystem operations, process execution, and interactive terminals (50 tools)
+2. open201miles/codecommander-mcp: Code intelligence, AST refactoring, format conversion, and text repair (23 tools)
+3. open201miles/clatcher-mcp: Utility tools, format repair, duplicate detection, and batch operations (12 tools)
+4. open201miles/n8n-manager-mcp: Workflow automation, execution monitoring, and safe snapshot rollback (19 tools)
+5. open201miles/controlcenter-mcp: MCP stack discovery, profile switching, and governance management (34 tools)
+6. open201miles/homebase-mcp: Local LLM memory, knowledge bases, state routing, and swarm coordination (51 tools)
+7. open201miles/servercommander-mcp: Server operations, service health, log analysis, and mail diagnostics (8 tools)
+8. open201miles/open-compute: Cross-platform GUI and computer use desktop agent orchestration (16 tools)
 9. ellmos-ai/bach: Full text-based operating environment for LLMs and agent swarms
-10. ellmos-ai/policy-registry: Cryptographically signed governance policies and capability delegations
+10. open201miles/policy-registry: Cryptographically signed governance policies and capability delegations
 11. dev-bricks/DevCenter: PySide6 developer desktop suite and offline credential management
 12. dev-bricks/CodeBox: Desktop snippet manager with local AST search and classification
 13. dev-bricks/MethodenAnalyser: Method flow complexity and cognitive load analyzer

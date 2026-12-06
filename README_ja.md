@@ -13,8 +13,8 @@ README のナビゲーションには利用できるドキュメント言語を�
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![npm version](https://img.shields.io/npm/v/ellmos-codecommander-mcp.svg)](https://www.npmjs.com/package/ellmos-codecommander-mcp)
-[![CI Tests](https://github.com/ellmos-ai/ellmos-codecommander-mcp/actions/workflows/tests.yml/badge.svg)](https://github.com/ellmos-ai/ellmos-codecommander-mcp/actions/workflows/tests.yml)
-[![Tests](https://img.shields.io/badge/tests-322%20passed%20%7C%20100%25-brightgreen.svg)](https://github.com/ellmos-ai/ellmos-codecommander-mcp)
+[![CI Tests](https://github.com/open201miles/codecommander-mcp/actions/workflows/tests.yml/badge.svg)](https://github.com/open201miles/codecommander-mcp/actions/workflows/tests.yml)
+[![Tests](https://img.shields.io/badge/tests-322%20passed%20%7C%20100%25-brightgreen.svg)](https://github.com/open201miles/codecommander-mcp)
 [![Node.js](https://img.shields.io/badge/node-%3E%3D20-brightgreen.svg)](https://nodejs.org/)
 [![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey.svg)](https://nodejs.org/)
 [![Privacy](https://img.shields.io/badge/Privacy-100%25%20Offline%20%7C%20Zero--Egress-success.svg)](SECURITY.md)
@@ -35,7 +35,7 @@ README のナビゲーションには利用できるドキュメント言語を�
 
 開発者向けの **Model Context Protocol (MCP) サーバー**です。AI アシスタントに、コード分析、Python の構造編集、JSON 修復、文字コード修正、インポート整理、形式変換、ファイル差分、正規表現テストの機能を提供します。
 
-開発者向けに最適化した **23 個のツール**を備え、[FileCommander](https://github.com/ellmos-ai/ellmos-filecommander-mcp) のコーディング支援ツールとして機能します。
+開発者向けに最適化した **23 個のツール**を備え、[FileCommander](https://github.com/open201miles/filecommander-mcp) のコーディング支援ツールとして機能します。
 
 **見つけやすさ:** [npm](https://www.npmjs.com/package/ellmos-codecommander-mcp) に `ellmos-codecommander-mcp` として公開され、[Glama](https://glama.ai/mcp/servers/b9kjs4uaav) から確認できます。また、公式 MCP Registry への登録に向けて [`server.json`](server.json) を準備しており、登録名は `io.github.ellmos-ai/ellmos-codecommander-mcp` です。レジストリとディレクトリのマニフェスト [`server.json`](server.json)、[`glama.json`](glama.json)、[`smithery.yaml`](smithery.yaml)、[`llms.txt`](llms.txt) は完全な整合性を保っています。
 
@@ -410,7 +410,7 @@ npm install -g ellmos-codecommander-mcp
 ### 方法 2：ソースからインストール
 
 ```bash
-git clone https://github.com/ellmos-ai/ellmos-codecommander-mcp.git
+git clone https://github.com/open201miles/codecommander-mcp.git
 cd ellmos-codecommander-mcp
 npm install
 npm run build
@@ -522,23 +522,23 @@ npm run test:all          # Run full QA pipeline (build + vitest + integration +
 
 | サーバー | ツール数 | 主な機能 | npm |
 |--------|-------|-------|-----|
-| [FileCommander](https://github.com/ellmos-ai/ellmos-filecommander-mcp) | 50 | ファイルシステム、プロセス管理、対話型セッション、クラウドロックに安全な操作 | [`ellmos-filecommander-mcp`](https://www.npmjs.com/package/ellmos-filecommander-mcp) |
-| **[CodeCommander](https://github.com/ellmos-ai/ellmos-codecommander-mcp)** | **23** | **コード分析、AST 編集、JSON 修復、差分、正規表現** | **[`ellmos-codecommander-mcp`](https://www.npmjs.com/package/ellmos-codecommander-mcp)** |
-| [Clatcher](https://github.com/ellmos-ai/ellmos-clatcher-mcp) | 12 | ファイル修復、形式変換、バッチ操作 | [`ellmos-clatcher-mcp`](https://www.npmjs.com/package/ellmos-clatcher-mcp) |
-| [n8n Manager](https://github.com/ellmos-ai/n8n-manager-mcp) | 19 | AI アシスタントから n8n ワークフローを管理 | [`n8n-manager-mcp`](https://www.npmjs.com/package/n8n-manager-mcp) |
-| [ControlCenter](https://github.com/ellmos-ai/ellmos-controlcenter-mcp) | 34 | MCP スタックの発見、プロファイル管理、コントロールプレーン | [`ellmos-controlcenter-mcp`](https://www.npmjs.com/package/ellmos-controlcenter-mcp) |
-| [Homebase](https://github.com/ellmos-ai/ellmos-homebase-mcp) | 51 | LLM のメモリ、知識、状態、ルーティング、スウォーム編成を行うローカル優先ツール | [`ellmos-homebase-mcp`](https://www.npmjs.com/package/ellmos-homebase-mcp)（alpha） |
-| [ServerCommander](https://github.com/ellmos-ai/ellmos-servercommander-mcp) | 8 | サーバー操作：ヘルスチェック、ログ分析、デプロイの dry-run、メール診断 | [`ellmos-servercommander-mcp`](https://www.npmjs.com/package/ellmos-servercommander-mcp)（alpha） |
-| [Blender Use](https://github.com/ellmos-ai/ellmos-blender-use-mcp) | 4 | ヘッドレス Blender アセット QA と FBX 再インポート検証 | [`ellmos-blender-use-mcp`](https://www.npmjs.com/package/ellmos-blender-use-mcp)（alpha） |
-| [Open Compute](https://github.com/ellmos-ai/open-compute-mcp) | 16 | モデルに依存しないコンピューター操作：画面キャプチャ、安全ゲート付きアクション、Windows UIA | [`open-compute-mcp`](https://www.npmjs.com/package/open-compute-mcp)（alpha） |
+| [FileCommander](https://github.com/open201miles/filecommander-mcp) | 50 | ファイルシステム、プロセス管理、対話型セッション、クラウドロックに安全な操作 | [`ellmos-filecommander-mcp`](https://www.npmjs.com/package/ellmos-filecommander-mcp) |
+| **[CodeCommander](https://github.com/open201miles/codecommander-mcp)** | **23** | **コード分析、AST 編集、JSON 修復、差分、正規表現** | **[`ellmos-codecommander-mcp`](https://www.npmjs.com/package/ellmos-codecommander-mcp)** |
+| [Clatcher](https://github.com/open201miles/clatcher-mcp) | 12 | ファイル修復、形式変換、バッチ操作 | [`ellmos-clatcher-mcp`](https://www.npmjs.com/package/ellmos-clatcher-mcp) |
+| [n8n Manager](https://github.com/open201miles/n8n-manager-mcp) | 19 | AI アシスタントから n8n ワークフローを管理 | [`n8n-manager-mcp`](https://www.npmjs.com/package/n8n-manager-mcp) |
+| [ControlCenter](https://github.com/open201miles/controlcenter-mcp) | 34 | MCP スタックの発見、プロファイル管理、コントロールプレーン | [`ellmos-controlcenter-mcp`](https://www.npmjs.com/package/ellmos-controlcenter-mcp) |
+| [Homebase](https://github.com/open201miles/homebase-mcp) | 51 | LLM のメモリ、知識、状態、ルーティング、スウォーム編成を行うローカル優先ツール | [`ellmos-homebase-mcp`](https://www.npmjs.com/package/ellmos-homebase-mcp)（alpha） |
+| [ServerCommander](https://github.com/open201miles/servercommander-mcp) | 8 | サーバー操作：ヘルスチェック、ログ分析、デプロイの dry-run、メール診断 | [`ellmos-servercommander-mcp`](https://www.npmjs.com/package/ellmos-servercommander-mcp)（alpha） |
+| [Blender Use](https://github.com/open201miles/blender-use-mcp) | 4 | ヘッドレス Blender アセット QA と FBX 再インポート検証 | [`ellmos-blender-use-mcp`](https://www.npmjs.com/package/ellmos-blender-use-mcp)（alpha） |
+| [Open Compute](https://github.com/open201miles/open-compute-mcp) | 16 | モデルに依存しないコンピューター操作：画面キャプチャ、安全ゲート付きアクション、Windows UIA | [`open-compute-mcp`](https://www.npmjs.com/package/open-compute-mcp)（alpha） |
 
 ### 関連する開発者、ファイル、ドキュメントツール
 
 | エコシステム | ツール / プロジェクト | 主な機能 |
 |---|---|---|
-| **ellmos-ai** | [sqlite-transit-sync](https://github.com/ellmos-ai/sqlite-transit-sync) | HMAC 検証付きのオフライン SQLite 変更配布 |
-| **ellmos-ai** | [policy-registry](https://github.com/ellmos-ai/policy-registry) | AI エージェント向け暗号署名付き委任ポリシー |
-| **ellmos-ai** | [clutch](https://github.com/ellmos-ai/clutch) | プロバイダー中立な LLM オーケストレーション、自動ルーティングと予算追跡に対応 |
+| **ellmos-ai** | [sqlite-transit-sync](https://github.com/open201miles/sqlite-transit-sync) | HMAC 検証付きのオフライン SQLite 変更配布 |
+| **ellmos-ai** | [policy-registry](https://github.com/open201miles/policy-registry) | AI エージェント向け暗号署名付き委任ポリシー |
+| **ellmos-ai** | [clutch](https://github.com/open201miles/clutch) | プロバイダー中立な LLM オーケストレーション、自動ルーティングと予算追跡に対応 |
 | **ellmos-ai** | [BACH](https://github.com/ellmos-ai/bach) | LLM エージェント向けローカル優先テキスト OS — 113 以上のハンドラー、550 以上のツール |
 | **dev-bricks** | [DevCenter](https://github.com/dev-bricks/DevCenter) | PySide6 開発者向けデスクトップスイートとオフラインシークレット保管庫 |
 | **dev-bricks** | [CodeBox](https://github.com/dev-bricks/CodeBox) | 高速なデスクトップコードスニペット管理とオフライン AST インデックス |

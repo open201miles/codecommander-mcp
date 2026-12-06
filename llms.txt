@@ -12,34 +12,34 @@ Test gates: `npm test` runs 227 Vitest tests; `npm run test:integration` runs 52
 
 ## Docs
 
-- [README (English)](https://github.com/ellmos-ai/ellmos-codecommander-mcp/blob/master/README.md): 18-point quick navigation, 23 tools, Target Personas, Comparative Matrix, installation, client configuration, invariants, and partner matrix
-- [README (Deutsch)](https://github.com/ellmos-ai/ellmos-codecommander-mcp/blob/master/README_de.md): German version with full reciprocal anchor parity
-- [CONTRIBUTING (Contributing Guidelines)](https://github.com/ellmos-ai/ellmos-codecommander-mcp/blob/master/CONTRIBUTING.md): Bilingual development guidelines, 10 runtime invariants, RunAsInvoker guarantee, Plan D workflow, and § 521 BGB notice
-- [SECURITY (Security Policy)](https://github.com/ellmos-ai/ellmos-codecommander-mcp/blob/master/SECURITY.md): Bilingual security architecture, 48h SLA response & 5-day triage commitment
-- [THIRD_PARTY_LICENSES](https://github.com/ellmos-ai/ellmos-codecommander-mcp/blob/master/THIRD_PARTY_LICENSES.md): Audited dependency inventory with permissive licenses and security guarantees
-- [THIRD_PARTY_LICENSES.txt](https://github.com/ellmos-ai/ellmos-codecommander-mcp/blob/master/THIRD_PARTY_LICENSES.txt): Plain-text Level 1 SBOM companion and invariant mapping
-- [NOTICE](https://github.com/ellmos-ai/ellmos-codecommander-mcp/blob/master/NOTICE): Open-source attribution and notice
-- [MARKETING_LOG](https://github.com/ellmos-ai/ellmos-codecommander-mcp/blob/master/MARKETING-LOG.txt): Discoverability, target personas, competitive matrix, and 10 runtime invariants
-- [LICENSE](https://github.com/ellmos-ai/ellmos-codecommander-mcp/blob/master/LICENSE): MIT license text
+- [README (English)](https://github.com/open201miles/codecommander-mcp/blob/master/README.md): 18-point quick navigation, 23 tools, Target Personas, Comparative Matrix, installation, client configuration, invariants, and partner matrix
+- [README (Deutsch)](https://github.com/open201miles/codecommander-mcp/blob/master/README_de.md): German version with full reciprocal anchor parity
+- [CONTRIBUTING (Contributing Guidelines)](https://github.com/open201miles/codecommander-mcp/blob/master/CONTRIBUTING.md): Bilingual development guidelines, 10 runtime invariants, RunAsInvoker guarantee, Plan D workflow, and § 521 BGB notice
+- [SECURITY (Security Policy)](https://github.com/open201miles/codecommander-mcp/blob/master/SECURITY.md): Bilingual security architecture, 48h SLA response & 5-day triage commitment
+- [THIRD_PARTY_LICENSES](https://github.com/open201miles/codecommander-mcp/blob/master/THIRD_PARTY_LICENSES.md): Audited dependency inventory with permissive licenses and security guarantees
+- [THIRD_PARTY_LICENSES.txt](https://github.com/open201miles/codecommander-mcp/blob/master/THIRD_PARTY_LICENSES.txt): Plain-text Level 1 SBOM companion and invariant mapping
+- [NOTICE](https://github.com/open201miles/codecommander-mcp/blob/master/NOTICE): Open-source attribution and notice
+- [MARKETING_LOG](https://github.com/open201miles/codecommander-mcp/blob/master/MARKETING-LOG.txt): Discoverability, target personas, competitive matrix, and 10 runtime invariants
+- [LICENSE](https://github.com/open201miles/codecommander-mcp/blob/master/LICENSE): MIT license text
 - [npm package](https://www.npmjs.com/package/ellmos-codecommander-mcp): Published artifact
 
 ## ellmos MCP family (sibling servers)
 
-- [ellmos-filecommander-mcp](https://github.com/ellmos-ai/ellmos-filecommander-mcp): Filesystem operations, process management, interactive sessions (50 tools)
-- [ellmos-clatcher-mcp](https://github.com/ellmos-ai/ellmos-clatcher-mcp): Utility tools -- repair, convert, detect, batch ops (12 tools)
-- [n8n-manager-mcp](https://github.com/ellmos-ai/n8n-manager-mcp): n8n workflow management via MCP (19 tools)
-- [ellmos-controlcenter-mcp](https://github.com/ellmos-ai/ellmos-controlcenter-mcp): MCP stack discovery, profile management, and local control plane (34 tools)
-- [ellmos-homebase-mcp](https://github.com/ellmos-ai/ellmos-homebase-mcp): Local-first LLM memory, knowledge, state, routing, swarm orchestration (51 tools)
-- [ellmos-servercommander-mcp](https://github.com/ellmos-ai/ellmos-servercommander-mcp): Server operations, health checks, log analysis, mail diagnostics (8 tools)
-- [ellmos-blender-use-mcp](https://github.com/ellmos-ai/ellmos-blender-use-mcp): Headless Blender asset QA and FBX reimport verification (4 tools)
-- [open-compute-mcp](https://github.com/ellmos-ai/open-compute-mcp): Model-agnostic computer use (16 tools)
+- [ellmos-filecommander-mcp](https://github.com/open201miles/filecommander-mcp): Filesystem operations, process management, interactive sessions (50 tools)
+- [ellmos-clatcher-mcp](https://github.com/open201miles/clatcher-mcp): Utility tools -- repair, convert, detect, batch ops (12 tools)
+- [n8n-manager-mcp](https://github.com/open201miles/n8n-manager-mcp): n8n workflow management via MCP (19 tools)
+- [ellmos-controlcenter-mcp](https://github.com/open201miles/controlcenter-mcp): MCP stack discovery, profile management, and local control plane (34 tools)
+- [ellmos-homebase-mcp](https://github.com/open201miles/homebase-mcp): Local-first LLM memory, knowledge, state, routing, swarm orchestration (51 tools)
+- [ellmos-servercommander-mcp](https://github.com/open201miles/servercommander-mcp): Server operations, health checks, log analysis, mail diagnostics (8 tools)
+- [ellmos-blender-use-mcp](https://github.com/open201miles/blender-use-mcp): Headless Blender asset QA and FBX reimport verification (4 tools)
+- [open-compute-mcp](https://github.com/open201miles/open-compute-mcp): Model-agnostic computer use (16 tools)
 
 ## Broader ellmos & open-bricks ecosystem
 
 - [open-bricks](https://github.com/open-bricks): Umbrella organization for open-source AI desktop tools and utilities
 - [BACH](https://github.com/ellmos-ai/bach): Full text-based OS for LLMs -- primary consumer of the MCP servers
-- [sqlite-transit-sync](https://github.com/ellmos-ai/sqlite-transit-sync): Offline SQLite change distribution with HMAC verification
-- [policy-registry](https://github.com/ellmos-ai/policy-registry): Cryptographically signed delegation policies for AI agents
+- [sqlite-transit-sync](https://github.com/open201miles/sqlite-transit-sync): Offline SQLite change distribution with HMAC verification
+- [policy-registry](https://github.com/open201miles/policy-registry): Cryptographically signed delegation policies for AI agents
 - [DevCenter](https://github.com/dev-bricks/DevCenter): PySide6 Developer Desktop Suite & offline secret vault
 - [CodeBox](https://github.com/dev-bricks/CodeBox): Fast desktop code snippet manager & local AST indexing
 - [MethodenAnalyser](https://github.com/dev-bricks/MethodenAnalyser): Method flow & complexity diagnostic engine
@@ -49,7 +49,7 @@ Test gates: `npm test` runs 227 Vitest tests; `npm run test:integration` runs 52
 
 ## Optional
 
-- [GitHub Issues](https://github.com/ellmos-ai/ellmos-codecommander-mcp/issues): Bug reports and feature requests
+- [GitHub Issues](https://github.com/open201miles/codecommander-mcp/issues): Bug reports and feature requests
 - [Zombie Killer Tray](https://github.com/dev-bricks/zombie-killer-tray): Optional Windows tool for checking orphaned MCP processes. CodeCommander is a configured candidate when launched through the supported `node_modules/ellmos-codecommander-mcp/dist/index.js` entrypoint; additional process and apply checks still apply.
 
 ## Audience

@@ -41,7 +41,7 @@ Code development follows the **Plan D canonical local clone workflow**:
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/ellmos-ai/ellmos-codecommander-mcp.git
+   git clone https://github.com/open201miles/codecommander-mcp.git
    cd ellmos-codecommander-mcp
    ```
 2. **Install dependencies:**
@@ -73,7 +73,7 @@ Code development follows the **Plan D canonical local clone workflow**:
 
 Security vulnerabilities must be reported confidentially:
 - **Email:** `security@ellmos.ai`, `support@lukasgeiger.com`, or `security@open-bricks.org`
-- **Advisory Portal:** [GitHub Security Advisories](https://github.com/ellmos-ai/ellmos-codecommander-mcp/security/advisories/new)
+- **Advisory Portal:** [GitHub Security Advisories](https://github.com/open201miles/codecommander-mcp/security/advisories/new)
 - **SLA Commitment:** Initial response within **48 hours**, triage within **5 calendar days**, and patch remediation within **30 calendar days** (`INV-SLA-10`).
 
 ### 7. Statutory Notice & Liability Limitation (§ 521 BGB)
@@ -119,7 +119,7 @@ Die Softwareentwicklung folgt dem **Plan D Standard**:
 
 1. **Repository klonen:**
    ```bash
-   git clone https://github.com/ellmos-ai/ellmos-codecommander-mcp.git
+   git clone https://github.com/open201miles/codecommander-mcp.git
    cd ellmos-codecommander-mcp
    ```
 2. **Abhängigkeiten installieren:**
@@ -145,7 +145,7 @@ Die Softwareentwicklung folgt dem **Plan D Standard**:
 
 Sicherheitsrelevante Schwachstellen bitte vertraulich melden:
 - **E-Mail:** `security@ellmos.ai`, `support@lukasgeiger.com` oder `security@open-bricks.org`
-- **GitHub Advisories:** [GitHub Security Advisories](https://github.com/ellmos-ai/ellmos-codecommander-mcp/security/advisories/new)
+- **GitHub Advisories:** [GitHub Security Advisories](https://github.com/open201miles/codecommander-mcp/security/advisories/new)
 - **SLA:** Erstprüfung innerhalb von **48 Stunden**, Triage innerhalb von **5 Kalendertagen**, Behebung innerhalb von **30 Kalendertagen** (`INV-SLA-10`).
 
 ### 7. Gesetzlicher Hinweis & Haftungsbeschränkung (§ 521 BGB)

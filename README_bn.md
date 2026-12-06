@@ -13,8 +13,8 @@ README নেভিগেশনে উপলভ্য নথির ভাষা 
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![npm version](https://img.shields.io/npm/v/ellmos-codecommander-mcp.svg)](https://www.npmjs.com/package/ellmos-codecommander-mcp)
-[![CI Tests](https://github.com/ellmos-ai/ellmos-codecommander-mcp/actions/workflows/tests.yml/badge.svg)](https://github.com/ellmos-ai/ellmos-codecommander-mcp/actions/workflows/tests.yml)
-[![Tests](https://img.shields.io/badge/tests-322%20passed%20%7C%20100%25-brightgreen.svg)](https://github.com/ellmos-ai/ellmos-codecommander-mcp)
+[![CI Tests](https://github.com/open201miles/codecommander-mcp/actions/workflows/tests.yml/badge.svg)](https://github.com/open201miles/codecommander-mcp/actions/workflows/tests.yml)
+[![Tests](https://img.shields.io/badge/tests-322%20passed%20%7C%20100%25-brightgreen.svg)](https://github.com/open201miles/codecommander-mcp)
 [![Node.js](https://img.shields.io/badge/node-%3E%3D20-brightgreen.svg)](https://nodejs.org/)
 [![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey.svg)](https://nodejs.org/)
 [![Privacy](https://img.shields.io/badge/Privacy-100%25%20Offline%20%7C%20Zero--Egress-success.svg)](SECURITY.md)
@@ -35,7 +35,7 @@ README নেভিগেশনে উপলভ্য নথির ভাষা 
 
 এটি ডেভেলপারদের জন্য তৈরি একটি **Model Context Protocol (MCP) সার্ভার**, যা AI সহকারীদের কোড বিশ্লেষণ, Python-এর কাঠামোগত সম্পাদনা, JSON মেরামত, এনকোডিং ঠিক করা, ইমপোর্ট সাজানো, ফরম্যাট রূপান্তর, ফাইলের পার্থক্য নির্ণয় এবং regex পরীক্ষা করার সুবিধা দেয়।
 
-ডেভেলপারদের জন্য উপযোগী **২৩টি টুল** — [FileCommander](https://github.com/ellmos-ai/ellmos-filecommander-mcp)-এর কোডিং-সহযোগী।
+ডেভেলপারদের জন্য উপযোগী **২৩টি টুল** — [FileCommander](https://github.com/open201miles/filecommander-mcp)-এর কোডিং-সহযোগী।
 
 **সহজে খুঁজে পাওয়া:** [npm](https://www.npmjs.com/package/ellmos-codecommander-mcp)-এ `ellmos-codecommander-mcp` নামে প্রকাশিত, [Glama](https://glama.ai/mcp/servers/b9kjs4uaav)-তে তালিকাভুক্ত, এবং [`server.json`](server.json) দিয়ে `io.github.ellmos-ai/ellmos-codecommander-mcp`-এর অধীনে অফিসিয়াল MCP Registry-তে অন্তর্ভুক্তির জন্য প্রস্তুত। রেজিস্ট্রি ও ডিরেক্টরির ম্যানিফেস্ট [`server.json`](server.json), [`glama.json`](glama.json), [`smithery.yaml`](smithery.yaml) এবং [`llms.txt`](llms.txt)-এ পূর্ণ সামঞ্জস্য বজায় রাখা হয়।
 
@@ -408,7 +408,7 @@ npm install -g ellmos-codecommander-mcp
 ### বিকল্প ২: সোর্স থেকে ইনস্টল
 
 ```bash
-git clone https://github.com/ellmos-ai/ellmos-codecommander-mcp.git
+git clone https://github.com/open201miles/codecommander-mcp.git
 cd ellmos-codecommander-mcp
 npm install
 npm run build
@@ -519,23 +519,23 @@ npm run test:all          # Run full QA pipeline (build + vitest + integration +
 
 | সার্ভার | টুল | মূল কাজ | npm |
 |--------|--------|-------|-----|
-| [FileCommander](https://github.com/ellmos-ai/ellmos-filecommander-mcp) | 50 | ফাইল-সিস্টেম, প্রসেস পরিচালনা, ইন্টার‌্যাক্টিভ সেশন, ক্লাউড-লক-নিরাপদ কাজ | [`ellmos-filecommander-mcp`](https://www.npmjs.com/package/ellmos-filecommander-mcp) |
-| **[CodeCommander](https://github.com/ellmos-ai/ellmos-codecommander-mcp)** | **23** | **কোড বিশ্লেষণ, AST সম্পাদনা, JSON মেরামত, diff, regex** | **[`ellmos-codecommander-mcp`](https://www.npmjs.com/package/ellmos-codecommander-mcp)** |
-| [Clatcher](https://github.com/ellmos-ai/ellmos-clatcher-mcp) | 12 | ফাইল মেরামত, ফরম্যাট রূপান্তর, ব্যাচ অপারেশন | [`ellmos-clatcher-mcp`](https://www.npmjs.com/package/ellmos-clatcher-mcp) |
-| [n8n Manager](https://github.com/ellmos-ai/n8n-manager-mcp) | 19 | AI সহকারীর মাধ্যমে n8n workflow পরিচালনা | [`n8n-manager-mcp`](https://www.npmjs.com/package/n8n-manager-mcp) |
-| [ControlCenter](https://github.com/ellmos-ai/ellmos-controlcenter-mcp) | 34 | MCP stack খোঁজা, প্রোফাইল পরিচালনা, control plane | [`ellmos-controlcenter-mcp`](https://www.npmjs.com/package/ellmos-controlcenter-mcp) |
-| [Homebase](https://github.com/ellmos-ai/ellmos-homebase-mcp) | 51 | স্থানীয়-প্রথম LLM স্মৃতি, জ্ঞান, অবস্থা, routing ও swarm সমন্বয় | [`ellmos-homebase-mcp`](https://www.npmjs.com/package/ellmos-homebase-mcp) (alpha) |
-| [ServerCommander](https://github.com/ellmos-ai/ellmos-servercommander-mcp) | 8 | সার্ভার অপারেশন: স্বাস্থ্য পরীক্ষা, লগ বিশ্লেষণ, deploy dry-run, মেইল নির্ণয় | [`ellmos-servercommander-mcp`](https://www.npmjs.com/package/ellmos-servercommander-mcp) (alpha) |
-| [Blender Use](https://github.com/ellmos-ai/ellmos-blender-use-mcp) | 4 | headless Blender asset QA ও FBX পুনঃআমদানি যাচাই | [`ellmos-blender-use-mcp`](https://www.npmjs.com/package/ellmos-blender-use-mcp) (alpha) |
-| [Open Compute](https://github.com/ellmos-ai/open-compute-mcp) | 16 | মডেল-নিরপেক্ষ computer use: capture, নিরাপত্তা-নিয়ন্ত্রিত পদক্ষেপ, Windows UIA | [`open-compute-mcp`](https://www.npmjs.com/package/open-compute-mcp) (alpha) |
+| [FileCommander](https://github.com/open201miles/filecommander-mcp) | 50 | ফাইল-সিস্টেম, প্রসেস পরিচালনা, ইন্টার‌্যাক্টিভ সেশন, ক্লাউড-লক-নিরাপদ কাজ | [`ellmos-filecommander-mcp`](https://www.npmjs.com/package/ellmos-filecommander-mcp) |
+| **[CodeCommander](https://github.com/open201miles/codecommander-mcp)** | **23** | **কোড বিশ্লেষণ, AST সম্পাদনা, JSON মেরামত, diff, regex** | **[`ellmos-codecommander-mcp`](https://www.npmjs.com/package/ellmos-codecommander-mcp)** |
+| [Clatcher](https://github.com/open201miles/clatcher-mcp) | 12 | ফাইল মেরামত, ফরম্যাট রূপান্তর, ব্যাচ অপারেশন | [`ellmos-clatcher-mcp`](https://www.npmjs.com/package/ellmos-clatcher-mcp) |
+| [n8n Manager](https://github.com/open201miles/n8n-manager-mcp) | 19 | AI সহকারীর মাধ্যমে n8n workflow পরিচালনা | [`n8n-manager-mcp`](https://www.npmjs.com/package/n8n-manager-mcp) |
+| [ControlCenter](https://github.com/open201miles/controlcenter-mcp) | 34 | MCP stack খোঁজা, প্রোফাইল পরিচালনা, control plane | [`ellmos-controlcenter-mcp`](https://www.npmjs.com/package/ellmos-controlcenter-mcp) |
+| [Homebase](https://github.com/open201miles/homebase-mcp) | 51 | স্থানীয়-প্রথম LLM স্মৃতি, জ্ঞান, অবস্থা, routing ও swarm সমন্বয় | [`ellmos-homebase-mcp`](https://www.npmjs.com/package/ellmos-homebase-mcp) (alpha) |
+| [ServerCommander](https://github.com/open201miles/servercommander-mcp) | 8 | সার্ভার অপারেশন: স্বাস্থ্য পরীক্ষা, লগ বিশ্লেষণ, deploy dry-run, মেইল নির্ণয় | [`ellmos-servercommander-mcp`](https://www.npmjs.com/package/ellmos-servercommander-mcp) (alpha) |
+| [Blender Use](https://github.com/open201miles/blender-use-mcp) | 4 | headless Blender asset QA ও FBX পুনঃআমদানি যাচাই | [`ellmos-blender-use-mcp`](https://www.npmjs.com/package/ellmos-blender-use-mcp) (alpha) |
+| [Open Compute](https://github.com/open201miles/open-compute-mcp) | 16 | মডেল-নিরপেক্ষ computer use: capture, নিরাপত্তা-নিয়ন্ত্রিত পদক্ষেপ, Windows UIA | [`open-compute-mcp`](https://www.npmjs.com/package/open-compute-mcp) (alpha) |
 
 ### সহযোগী ডেভেলপার, ফাইল ও নথির টুল
 
 | ইকোসিস্টেম | টুল / প্রকল্প | কাজ ও সক্ষমতা |
 |---|---|---|
-| **ellmos-ai** | [sqlite-transit-sync](https://github.com/ellmos-ai/sqlite-transit-sync) | HMAC যাচাইসহ অফলাইনে SQLite পরিবর্তন বিতরণ |
-| **ellmos-ai** | [policy-registry](https://github.com/ellmos-ai/policy-registry) | AI এজেন্টের জন্য ক্রিপ্টোগ্রাফিকভাবে স্বাক্ষরিত delegation policy |
-| **ellmos-ai** | [clutch](https://github.com/ellmos-ai/clutch) | স্বয়ংক্রিয় routing ও বাজেট-ট্র্যাকিংসহ provider-neutral LLM orchestration |
+| **ellmos-ai** | [sqlite-transit-sync](https://github.com/open201miles/sqlite-transit-sync) | HMAC যাচাইসহ অফলাইনে SQLite পরিবর্তন বিতরণ |
+| **ellmos-ai** | [policy-registry](https://github.com/open201miles/policy-registry) | AI এজেন্টের জন্য ক্রিপ্টোগ্রাফিকভাবে স্বাক্ষরিত delegation policy |
+| **ellmos-ai** | [clutch](https://github.com/open201miles/clutch) | স্বয়ংক্রিয় routing ও বাজেট-ট্র্যাকিংসহ provider-neutral LLM orchestration |
 | **ellmos-ai** | [BACH](https://github.com/ellmos-ai/bach) | LLM এজেন্টের জন্য স্থানীয়-প্রথম টেক্সটভিত্তিক OS — ১১৩টির বেশি handler ও ৫৫০টির বেশি টুল |
 | **dev-bricks** | [DevCenter](https://github.com/dev-bricks/DevCenter) | PySide6 Developer Desktop Suite ও অফলাইন secret vault |
 | **dev-bricks** | [CodeBox](https://github.com/dev-bricks/CodeBox) | দ্রুত desktop code snippet manager ও স্থানীয় AST indexing |

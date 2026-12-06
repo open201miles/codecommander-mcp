@@ -237,9 +237,9 @@ describe("project metadata", () => {
 
   it("verifies package.json repository URLs, bugs tracker, author, and homepage integrity", async () => {
     const pkg = await readJson<PackageMetadata>("package.json");
-    expect(pkg.repository?.url).toBe("git+https://github.com/ellmos-ai/ellmos-codecommander-mcp.git");
-    expect(pkg.bugs?.url).toBe("https://github.com/ellmos-ai/ellmos-codecommander-mcp/issues");
-    expect(pkg.homepage).toBe("https://github.com/ellmos-ai/ellmos-codecommander-mcp#readme");
+    expect(pkg.repository?.url).toBe("git+https://github.com/open201miles/codecommander-mcp.git");
+    expect(pkg.bugs?.url).toBe("https://github.com/open201miles/codecommander-mcp/issues");
+    expect(pkg.homepage).toBe("https://github.com/open201miles/codecommander-mcp#readme");
     expect(pkg.license).toBe("MIT");
     expect(pkg.type).toBe("module");
   });
