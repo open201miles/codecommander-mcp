@@ -13,8 +13,8 @@ README 导航列出可用的文档语言。第 11 节单独介绍工具输出消
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![npm version](https://img.shields.io/npm/v/ellmos-codecommander-mcp.svg)](https://www.npmjs.com/package/ellmos-codecommander-mcp)
-[![CI Tests](https://github.com/ellmos-ai/ellmos-codecommander-mcp/actions/workflows/tests.yml/badge.svg)](https://github.com/ellmos-ai/ellmos-codecommander-mcp/actions/workflows/tests.yml)
-[![Tests](https://img.shields.io/badge/tests-322%20passed%20%7C%20100%25-brightgreen.svg)](https://github.com/ellmos-ai/ellmos-codecommander-mcp)
+[![CI Tests](https://github.com/open201miles/codecommander-mcp/actions/workflows/tests.yml/badge.svg)](https://github.com/open201miles/codecommander-mcp/actions/workflows/tests.yml)
+[![Tests](https://img.shields.io/badge/tests-322%20passed%20%7C%20100%25-brightgreen.svg)](https://github.com/open201miles/codecommander-mcp)
 [![Node.js](https://img.shields.io/badge/node-%3E%3D20-brightgreen.svg)](https://nodejs.org/)
 [![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey.svg)](https://nodejs.org/)
 [![Privacy](https://img.shields.io/badge/Privacy-100%25%20Offline%20%7C%20Zero--Egress-success.svg)](SECURITY.md)
@@ -35,7 +35,7 @@ README 导航列出可用的文档语言。第 11 节单独介绍工具输出消
 
 面向开发者的 **Model Context Protocol (MCP) 服务器**，为 AI 助手提供代码分析、Python 结构化编辑、JSON 修复、编码修复、导入整理、格式转换、文件差异比较和正则表达式测试能力。
 
-**23 项工具**专为开发者优化，是 [FileCommander](https://github.com/ellmos-ai/ellmos-filecommander-mcp) 的代码开发搭档。
+**23 项工具**专为开发者优化，是 [FileCommander](https://github.com/open201miles/filecommander-mcp) 的代码开发搭档。
 
 **可发现性：** 已发布到 [npm](https://www.npmjs.com/package/ellmos-codecommander-mcp)，包名为 `ellmos-codecommander-mcp`；可在 [Glama](https://glama.ai/mcp/servers/b9kjs4uaav) 查看，并已准备好向官方 MCP Registry 提交 [`server.json`](server.json)，注册标识为 `io.github.ellmos-ai/ellmos-codecommander-mcp`。注册表和目录清单 [`server.json`](server.json)、[`glama.json`](glama.json)、[`smithery.yaml`](smithery.yaml) 和 [`llms.txt`](llms.txt) 均保持完全一致。
 
@@ -410,7 +410,7 @@ npm install -g ellmos-codecommander-mcp
 ### 方案 2：从源代码安装
 
 ```bash
-git clone https://github.com/ellmos-ai/ellmos-codecommander-mcp.git
+git clone https://github.com/open201miles/codecommander-mcp.git
 cd ellmos-codecommander-mcp
 npm install
 npm run build
@@ -522,23 +522,23 @@ npm run test:all          # Run full QA pipeline (build + vitest + integration +
 
 | 服务器 | 工具数 | 重点 | npm |
 |--------|-------|------|-----|
-| [FileCommander](https://github.com/ellmos-ai/ellmos-filecommander-mcp) | 50 | 文件系统、进程管理、交互式会话、可安全处理云端锁的操作 | [`ellmos-filecommander-mcp`](https://www.npmjs.com/package/ellmos-filecommander-mcp) |
-| **[CodeCommander](https://github.com/ellmos-ai/ellmos-codecommander-mcp)** | **23** | **代码分析、AST 编辑、JSON 修复、差异比较、正则表达式** | **[`ellmos-codecommander-mcp`](https://www.npmjs.com/package/ellmos-codecommander-mcp)** |
-| [Clatcher](https://github.com/ellmos-ai/ellmos-clatcher-mcp) | 12 | 文件修复、格式转换、批量操作 | [`ellmos-clatcher-mcp`](https://www.npmjs.com/package/ellmos-clatcher-mcp) |
-| [n8n Manager](https://github.com/ellmos-ai/n8n-manager-mcp) | 19 | 通过 AI 助手管理 n8n 工作流 | [`n8n-manager-mcp`](https://www.npmjs.com/package/n8n-manager-mcp) |
-| [ControlCenter](https://github.com/ellmos-ai/ellmos-controlcenter-mcp) | 34 | MCP 堆栈发现、配置文件管理、控制平面 | [`ellmos-controlcenter-mcp`](https://www.npmjs.com/package/ellmos-controlcenter-mcp) |
-| [Homebase](https://github.com/ellmos-ai/ellmos-homebase-mcp) | 51 | 本地优先的 LLM 记忆、知识、状态、路由和智能体群编排 | [`ellmos-homebase-mcp`](https://www.npmjs.com/package/ellmos-homebase-mcp)（alpha） |
-| [ServerCommander](https://github.com/ellmos-ai/ellmos-servercommander-mcp) | 8 | 服务器操作：健康检查、日志分析、部署 dry-run、邮件诊断 | [`ellmos-servercommander-mcp`](https://www.npmjs.com/package/ellmos-servercommander-mcp)（alpha） |
-| [Blender Use](https://github.com/ellmos-ai/ellmos-blender-use-mcp) | 4 | 无头 Blender 资源 QA 与 FBX 重新导入验证 | [`ellmos-blender-use-mcp`](https://www.npmjs.com/package/ellmos-blender-use-mcp)（alpha） |
-| [Open Compute](https://github.com/ellmos-ai/open-compute-mcp) | 16 | 与模型无关的计算机操作：画面捕获、安全门控操作、Windows UIA | [`open-compute-mcp`](https://www.npmjs.com/package/open-compute-mcp)（alpha） |
+| [FileCommander](https://github.com/open201miles/filecommander-mcp) | 50 | 文件系统、进程管理、交互式会话、可安全处理云端锁的操作 | [`ellmos-filecommander-mcp`](https://www.npmjs.com/package/ellmos-filecommander-mcp) |
+| **[CodeCommander](https://github.com/open201miles/codecommander-mcp)** | **23** | **代码分析、AST 编辑、JSON 修复、差异比较、正则表达式** | **[`ellmos-codecommander-mcp`](https://www.npmjs.com/package/ellmos-codecommander-mcp)** |
+| [Clatcher](https://github.com/open201miles/clatcher-mcp) | 12 | 文件修复、格式转换、批量操作 | [`ellmos-clatcher-mcp`](https://www.npmjs.com/package/ellmos-clatcher-mcp) |
+| [n8n Manager](https://github.com/open201miles/n8n-manager-mcp) | 19 | 通过 AI 助手管理 n8n 工作流 | [`n8n-manager-mcp`](https://www.npmjs.com/package/n8n-manager-mcp) |
+| [ControlCenter](https://github.com/open201miles/controlcenter-mcp) | 34 | MCP 堆栈发现、配置文件管理、控制平面 | [`ellmos-controlcenter-mcp`](https://www.npmjs.com/package/ellmos-controlcenter-mcp) |
+| [Homebase](https://github.com/open201miles/homebase-mcp) | 51 | 本地优先的 LLM 记忆、知识、状态、路由和智能体群编排 | [`ellmos-homebase-mcp`](https://www.npmjs.com/package/ellmos-homebase-mcp)（alpha） |
+| [ServerCommander](https://github.com/open201miles/servercommander-mcp) | 8 | 服务器操作：健康检查、日志分析、部署 dry-run、邮件诊断 | [`ellmos-servercommander-mcp`](https://www.npmjs.com/package/ellmos-servercommander-mcp)（alpha） |
+| [Blender Use](https://github.com/open201miles/blender-use-mcp) | 4 | 无头 Blender 资源 QA 与 FBX 重新导入验证 | [`ellmos-blender-use-mcp`](https://www.npmjs.com/package/ellmos-blender-use-mcp)（alpha） |
+| [Open Compute](https://github.com/open201miles/open-compute-mcp) | 16 | 与模型无关的计算机操作：画面捕获、安全门控操作、Windows UIA | [`open-compute-mcp`](https://www.npmjs.com/package/open-compute-mcp)（alpha） |
 
 ### 同系列开发者、文件与文档工具
 
 | 生态 | 工具 / 项目 | 重点与能力 |
 |---|---|---|
-| **ellmos-ai** | [sqlite-transit-sync](https://github.com/ellmos-ai/sqlite-transit-sync) | 通过 HMAC 验证离线分发 SQLite 变更 |
-| **ellmos-ai** | [policy-registry](https://github.com/ellmos-ai/policy-registry) | 面向 AI 代理的密码学签名委派策略 |
-| **ellmos-ai** | [clutch](https://github.com/ellmos-ai/clutch) | 与模型提供商无关的 LLM 编排，支持自动路由和预算跟踪 |
+| **ellmos-ai** | [sqlite-transit-sync](https://github.com/open201miles/sqlite-transit-sync) | 通过 HMAC 验证离线分发 SQLite 变更 |
+| **ellmos-ai** | [policy-registry](https://github.com/open201miles/policy-registry) | 面向 AI 代理的密码学签名委派策略 |
+| **ellmos-ai** | [clutch](https://github.com/open201miles/clutch) | 与模型提供商无关的 LLM 编排，支持自动路由和预算跟踪 |
 | **ellmos-ai** | [BACH](https://github.com/ellmos-ai/bach) | 面向 LLM 智能体的本地优先文本操作系统 — 113 个以上处理器、550 个以上工具 |
 | **dev-bricks** | [DevCenter](https://github.com/dev-bricks/DevCenter) | PySide6 开发者桌面套件与离线机密库 |
 | **dev-bricks** | [CodeBox](https://github.com/dev-bricks/CodeBox) | 快速桌面代码片段管理器与离线 AST 索引 |

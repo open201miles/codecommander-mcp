@@ -13,8 +13,8 @@ A navegação do README lista os idiomas de documentação disponíveis. A seç�
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![npm version](https://img.shields.io/npm/v/ellmos-codecommander-mcp.svg)](https://www.npmjs.com/package/ellmos-codecommander-mcp)
-[![CI Tests](https://github.com/ellmos-ai/ellmos-codecommander-mcp/actions/workflows/tests.yml/badge.svg)](https://github.com/ellmos-ai/ellmos-codecommander-mcp/actions/workflows/tests.yml)
-[![Tests](https://img.shields.io/badge/tests-322%20passed%20%7C%20100%25-brightgreen.svg)](https://github.com/ellmos-ai/ellmos-codecommander-mcp)
+[![CI Tests](https://github.com/open201miles/codecommander-mcp/actions/workflows/tests.yml/badge.svg)](https://github.com/open201miles/codecommander-mcp/actions/workflows/tests.yml)
+[![Tests](https://img.shields.io/badge/tests-322%20passed%20%7C%20100%25-brightgreen.svg)](https://github.com/open201miles/codecommander-mcp)
 [![Node.js](https://img.shields.io/badge/node-%3E%3D20-brightgreen.svg)](https://nodejs.org/)
 [![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey.svg)](https://nodejs.org/)
 [![Privacy](https://img.shields.io/badge/Privacy-100%25%20Offline%20%7C%20Zero--Egress-success.svg)](SECURITY.md)
@@ -35,7 +35,7 @@ A navegação do README lista os idiomas de documentação disponíveis. A seç�
 
 Um **servidor Model Context Protocol (MCP)** voltado a desenvolvedores, que oferece aos assistentes de IA análise de código, edição estrutural de Python, reparação de JSON, correção de codificação, organização de imports, conversão de formatos, comparação de arquivos e testes de regex.
 
-**23 ferramentas** otimizadas para desenvolvedores — o parceiro de programação do [FileCommander](https://github.com/ellmos-ai/ellmos-filecommander-mcp).
+**23 ferramentas** otimizadas para desenvolvedores — o parceiro de programação do [FileCommander](https://github.com/open201miles/filecommander-mcp).
 
 **Descoberta:** publicado no [npm](https://www.npmjs.com/package/ellmos-codecommander-mcp) como `ellmos-codecommander-mcp`, listado no [Glama](https://glama.ai/mcp/servers/b9kjs4uaav) e preparado para o MCP Registry oficial com [`server.json`](server.json) sob `io.github.ellmos-ai/ellmos-codecommander-mcp`. Os manifestos do registry e dos diretórios [`server.json`](server.json), [`glama.json`](glama.json), [`smithery.yaml`](smithery.yaml) e [`llms.txt`](llms.txt) são mantidos em plena paridade.
 
@@ -408,7 +408,7 @@ npm install -g ellmos-codecommander-mcp
 ### Opção 2: instalar a partir do código-fonte
 
 ```bash
-git clone https://github.com/ellmos-ai/ellmos-codecommander-mcp.git
+git clone https://github.com/open201miles/codecommander-mcp.git
 cd ellmos-codecommander-mcp
 npm install
 npm run build
@@ -519,23 +519,23 @@ Parte das famílias de ferramentas local-first **[ellmos-ai](https://github.com/
 
 | Servidor | Ferramentas | Foco | npm |
 |--------|--------|-------|-----|
-| [FileCommander](https://github.com/ellmos-ai/ellmos-filecommander-mcp) | 50 | Sistema de arquivos, gerenciamento de processos, sessões interativas e operações seguras contra bloqueios de nuvem | [`ellmos-filecommander-mcp`](https://www.npmjs.com/package/ellmos-filecommander-mcp) |
-| **[CodeCommander](https://github.com/ellmos-ai/ellmos-codecommander-mcp)** | **23** | **Análise de código, edições AST, reparação de JSON, diff e regex** | **[`ellmos-codecommander-mcp`](https://www.npmjs.com/package/ellmos-codecommander-mcp)** |
-| [Clatcher](https://github.com/ellmos-ai/ellmos-clatcher-mcp) | 12 | Reparação de arquivos, conversão de formatos e operações em lote | [`ellmos-clatcher-mcp`](https://www.npmjs.com/package/ellmos-clatcher-mcp) |
-| [n8n Manager](https://github.com/ellmos-ai/n8n-manager-mcp) | 19 | Gerenciamento de fluxos de trabalho n8n por assistentes de IA | [`n8n-manager-mcp`](https://www.npmjs.com/package/n8n-manager-mcp) |
-| [ControlCenter](https://github.com/ellmos-ai/ellmos-controlcenter-mcp) | 34 | Descoberta da stack MCP, gerenciamento de perfis e plano de controle | [`ellmos-controlcenter-mcp`](https://www.npmjs.com/package/ellmos-controlcenter-mcp) |
-| [Homebase](https://github.com/ellmos-ai/ellmos-homebase-mcp) | 51 | Memória, conhecimento, estado, roteamento e orquestração de enxames para LLMs local-first | [`ellmos-homebase-mcp`](https://www.npmjs.com/package/ellmos-homebase-mcp) (alfa) |
-| [ServerCommander](https://github.com/ellmos-ai/ellmos-servercommander-mcp) | 8 | Operações de servidor: verificações de integridade, análise de logs, testes de implantação e diagnóstico de e-mail | [`ellmos-servercommander-mcp`](https://www.npmjs.com/package/ellmos-servercommander-mcp) (alfa) |
-| [Blender Use](https://github.com/ellmos-ai/ellmos-blender-use-mcp) | 4 | QA de ativos do Blender sem interface e verificação de reimportação de FBX | [`ellmos-blender-use-mcp`](https://www.npmjs.com/package/ellmos-blender-use-mcp) (alfa) |
-| [Open Compute](https://github.com/ellmos-ai/open-compute-mcp) | 16 | Uso de computador independente de modelo: captura, ações com barreiras de segurança e Windows UIA | [`open-compute-mcp`](https://www.npmjs.com/package/open-compute-mcp) (alfa) |
+| [FileCommander](https://github.com/open201miles/filecommander-mcp) | 50 | Sistema de arquivos, gerenciamento de processos, sessões interativas e operações seguras contra bloqueios de nuvem | [`ellmos-filecommander-mcp`](https://www.npmjs.com/package/ellmos-filecommander-mcp) |
+| **[CodeCommander](https://github.com/open201miles/codecommander-mcp)** | **23** | **Análise de código, edições AST, reparação de JSON, diff e regex** | **[`ellmos-codecommander-mcp`](https://www.npmjs.com/package/ellmos-codecommander-mcp)** |
+| [Clatcher](https://github.com/open201miles/clatcher-mcp) | 12 | Reparação de arquivos, conversão de formatos e operações em lote | [`ellmos-clatcher-mcp`](https://www.npmjs.com/package/ellmos-clatcher-mcp) |
+| [n8n Manager](https://github.com/open201miles/n8n-manager-mcp) | 19 | Gerenciamento de fluxos de trabalho n8n por assistentes de IA | [`n8n-manager-mcp`](https://www.npmjs.com/package/n8n-manager-mcp) |
+| [ControlCenter](https://github.com/open201miles/controlcenter-mcp) | 34 | Descoberta da stack MCP, gerenciamento de perfis e plano de controle | [`ellmos-controlcenter-mcp`](https://www.npmjs.com/package/ellmos-controlcenter-mcp) |
+| [Homebase](https://github.com/open201miles/homebase-mcp) | 51 | Memória, conhecimento, estado, roteamento e orquestração de enxames para LLMs local-first | [`ellmos-homebase-mcp`](https://www.npmjs.com/package/ellmos-homebase-mcp) (alfa) |
+| [ServerCommander](https://github.com/open201miles/servercommander-mcp) | 8 | Operações de servidor: verificações de integridade, análise de logs, testes de implantação e diagnóstico de e-mail | [`ellmos-servercommander-mcp`](https://www.npmjs.com/package/ellmos-servercommander-mcp) (alfa) |
+| [Blender Use](https://github.com/open201miles/blender-use-mcp) | 4 | QA de ativos do Blender sem interface e verificação de reimportação de FBX | [`ellmos-blender-use-mcp`](https://www.npmjs.com/package/ellmos-blender-use-mcp) (alfa) |
+| [Open Compute](https://github.com/open201miles/open-compute-mcp) | 16 | Uso de computador independente de modelo: captura, ações com barreiras de segurança e Windows UIA | [`open-compute-mcp`](https://www.npmjs.com/package/open-compute-mcp) (alfa) |
 
 ### Ferramentas relacionadas para desenvolvedores, arquivos e documentos
 
 | Ecossistema | Ferramenta / projeto | Foco e capacidades |
 |---|---|---|
-| **ellmos-ai** | [sqlite-transit-sync](https://github.com/ellmos-ai/sqlite-transit-sync) | Distribuição offline de alterações SQLite com verificação HMAC |
-| **ellmos-ai** | [policy-registry](https://github.com/ellmos-ai/policy-registry) | Políticas de delegação assinadas criptograficamente para agentes de IA |
-| **ellmos-ai** | [clutch](https://github.com/ellmos-ai/clutch) | Orquestração de LLM neutra quanto ao provedor, com roteamento automático e controle de orçamento |
+| **ellmos-ai** | [sqlite-transit-sync](https://github.com/open201miles/sqlite-transit-sync) | Distribuição offline de alterações SQLite com verificação HMAC |
+| **ellmos-ai** | [policy-registry](https://github.com/open201miles/policy-registry) | Políticas de delegação assinadas criptograficamente para agentes de IA |
+| **ellmos-ai** | [clutch](https://github.com/open201miles/clutch) | Orquestração de LLM neutra quanto ao provedor, com roteamento automático e controle de orçamento |
 | **ellmos-ai** | [BACH](https://github.com/ellmos-ai/bach) | OS textual local-first para agentes LLM — mais de 113 handlers e 550 ferramentas |
 | **dev-bricks** | [DevCenter](https://github.com/dev-bricks/DevCenter) | Suíte desktop para desenvolvedores em PySide6 e cofre offline de segredos |
 | **dev-bricks** | [CodeBox](https://github.com/dev-bricks/CodeBox) | Gerenciador rápido de trechos de código para desktop e indexação AST local |

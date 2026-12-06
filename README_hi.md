@@ -13,8 +13,8 @@ README नेविगेशन उपलब्ध दस्तावेज़�
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![npm version](https://img.shields.io/npm/v/ellmos-codecommander-mcp.svg)](https://www.npmjs.com/package/ellmos-codecommander-mcp)
-[![CI Tests](https://github.com/ellmos-ai/ellmos-codecommander-mcp/actions/workflows/tests.yml/badge.svg)](https://github.com/ellmos-ai/ellmos-codecommander-mcp/actions/workflows/tests.yml)
-[![Tests](https://img.shields.io/badge/tests-322%20passed%20%7C%20100%25-brightgreen.svg)](https://github.com/ellmos-ai/ellmos-codecommander-mcp)
+[![CI Tests](https://github.com/open201miles/codecommander-mcp/actions/workflows/tests.yml/badge.svg)](https://github.com/open201miles/codecommander-mcp/actions/workflows/tests.yml)
+[![Tests](https://img.shields.io/badge/tests-322%20passed%20%7C%20100%25-brightgreen.svg)](https://github.com/open201miles/codecommander-mcp)
 [![Node.js](https://img.shields.io/badge/node-%3E%3D20-brightgreen.svg)](https://nodejs.org/)
 [![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey.svg)](https://nodejs.org/)
 [![Privacy](https://img.shields.io/badge/Privacy-100%25%20Offline%20%7C%20Zero--Egress-success.svg)](SECURITY.md)
@@ -35,7 +35,7 @@ README नेविगेशन उपलब्ध दस्तावेज़�
 
 डेवलपर-केंद्रित **Model Context Protocol (MCP) सर्वर**, जो AI सहायकों को कोड विश्लेषण, Python संरचनात्मक संपादन, JSON और एन्कोडिंग सुधार, इम्पोर्ट व्यवस्थित करने, फ़ॉर्मैट रूपांतरण, फ़ाइल तुलना और रेगुलर एक्सप्रेशन परीक्षण की सुविधाएँ देता है।
 
-डेवलपरों के लिए अनुकूलित **23 टूल** — [FileCommander](https://github.com/ellmos-ai/ellmos-filecommander-mcp) का कोडिंग साथी।
+डेवलपरों के लिए अनुकूलित **23 टूल** — [FileCommander](https://github.com/open201miles/filecommander-mcp) का कोडिंग साथी।
 
 **खोजयोग्यता:** [npm](https://www.npmjs.com/package/ellmos-codecommander-mcp) पर `ellmos-codecommander-mcp` नाम से प्रकाशित, [Glama](https://glama.ai/mcp/servers/b9kjs4uaav) पर उपलब्ध, और आधिकारिक MCP Registry में पंजीकरण की तैयारी में; इसके लिए [`server.json`](server.json) तथा `io.github.ellmos-ai/ellmos-codecommander-mcp` का उपयोग होता है। रजिस्ट्री और डायरेक्टरी मैनिफ़ेस्ट [`server.json`](server.json), [`glama.json`](glama.json), [`smithery.yaml`](smithery.yaml), और [`llms.txt`](llms.txt) पूरी तरह समान हैं।
 
@@ -412,7 +412,7 @@ npm install -g ellmos-codecommander-mcp
 ### विकल्प 2: सोर्स से इंस्टॉल करें
 
 ```bash
-git clone https://github.com/ellmos-ai/ellmos-codecommander-mcp.git
+git clone https://github.com/open201miles/codecommander-mcp.git
 cd ellmos-codecommander-mcp
 npm install
 npm run build
@@ -525,23 +525,23 @@ npm run test:all          # Run full QA pipeline (build + vitest + integration +
 
 | सर्वर | टूल | क्षेत्र | npm |
 |--------|-------|-------|-----|
-| [FileCommander](https://github.com/ellmos-ai/ellmos-filecommander-mcp) | 50 | फ़ाइल सिस्टम, प्रक्रिया प्रबंधन, इंटरैक्टिव सत्र, क्लाउड लॉक-सुरक्षित संचालन | [`ellmos-filecommander-mcp`](https://www.npmjs.com/package/ellmos-filecommander-mcp) |
-| **[CodeCommander](https://github.com/ellmos-ai/ellmos-codecommander-mcp)** | **23** | **कोड विश्लेषण, AST संपादन, JSON सुधार, diff, regex** | **[`ellmos-codecommander-mcp`](https://www.npmjs.com/package/ellmos-codecommander-mcp)** |
-| [Clatcher](https://github.com/ellmos-ai/ellmos-clatcher-mcp) | 12 | फ़ाइल सुधार, फ़ॉर्मैट रूपांतरण, बैच संचालन | [`ellmos-clatcher-mcp`](https://www.npmjs.com/package/ellmos-clatcher-mcp) |
-| [n8n Manager](https://github.com/ellmos-ai/n8n-manager-mcp) | 19 | AI सहायकों के माध्यम से n8n वर्कफ़्लो प्रबंधन | [`n8n-manager-mcp`](https://www.npmjs.com/package/n8n-manager-mcp) |
-| [ControlCenter](https://github.com/ellmos-ai/ellmos-controlcenter-mcp) | 34 | MCP स्टैक खोज, प्रोफ़ाइल प्रबंधन, कंट्रोल प्लेन | [`ellmos-controlcenter-mcp`](https://www.npmjs.com/package/ellmos-controlcenter-mcp) |
-| [Homebase](https://github.com/ellmos-ai/ellmos-homebase-mcp) | 51 | स्थानीय-प्रथम LLM स्मृति, ज्ञान, स्थिति, रूटिंग और स्वार्म समन्वय | [`ellmos-homebase-mcp`](https://www.npmjs.com/package/ellmos-homebase-mcp) (alpha) |
-| [ServerCommander](https://github.com/ellmos-ai/ellmos-servercommander-mcp) | 8 | सर्वर संचालन: स्वास्थ्य जाँच, लॉग विश्लेषण, डिप्लॉय ड्राई-रन, मेल निदान | [`ellmos-servercommander-mcp`](https://www.npmjs.com/package/ellmos-servercommander-mcp) (alpha) |
-| [Blender Use](https://github.com/ellmos-ai/ellmos-blender-use-mcp) | 4 | headless Blender asset QA और FBX पुनः-इम्पोर्ट सत्यापन | [`ellmos-blender-use-mcp`](https://www.npmjs.com/package/ellmos-blender-use-mcp) (alpha) |
-| [Open Compute](https://github.com/ellmos-ai/open-compute-mcp) | 16 | मॉडल-निरपेक्ष कंप्यूटर संचालन: कैप्चर, सुरक्षा-नियंत्रित कार्रवाइयाँ, Windows UIA | [`open-compute-mcp`](https://www.npmjs.com/package/open-compute-mcp) (alpha) |
+| [FileCommander](https://github.com/open201miles/filecommander-mcp) | 50 | फ़ाइल सिस्टम, प्रक्रिया प्रबंधन, इंटरैक्टिव सत्र, क्लाउड लॉक-सुरक्षित संचालन | [`ellmos-filecommander-mcp`](https://www.npmjs.com/package/ellmos-filecommander-mcp) |
+| **[CodeCommander](https://github.com/open201miles/codecommander-mcp)** | **23** | **कोड विश्लेषण, AST संपादन, JSON सुधार, diff, regex** | **[`ellmos-codecommander-mcp`](https://www.npmjs.com/package/ellmos-codecommander-mcp)** |
+| [Clatcher](https://github.com/open201miles/clatcher-mcp) | 12 | फ़ाइल सुधार, फ़ॉर्मैट रूपांतरण, बैच संचालन | [`ellmos-clatcher-mcp`](https://www.npmjs.com/package/ellmos-clatcher-mcp) |
+| [n8n Manager](https://github.com/open201miles/n8n-manager-mcp) | 19 | AI सहायकों के माध्यम से n8n वर्कफ़्लो प्रबंधन | [`n8n-manager-mcp`](https://www.npmjs.com/package/n8n-manager-mcp) |
+| [ControlCenter](https://github.com/open201miles/controlcenter-mcp) | 34 | MCP स्टैक खोज, प्रोफ़ाइल प्रबंधन, कंट्रोल प्लेन | [`ellmos-controlcenter-mcp`](https://www.npmjs.com/package/ellmos-controlcenter-mcp) |
+| [Homebase](https://github.com/open201miles/homebase-mcp) | 51 | स्थानीय-प्रथम LLM स्मृति, ज्ञान, स्थिति, रूटिंग और स्वार्म समन्वय | [`ellmos-homebase-mcp`](https://www.npmjs.com/package/ellmos-homebase-mcp) (alpha) |
+| [ServerCommander](https://github.com/open201miles/servercommander-mcp) | 8 | सर्वर संचालन: स्वास्थ्य जाँच, लॉग विश्लेषण, डिप्लॉय ड्राई-रन, मेल निदान | [`ellmos-servercommander-mcp`](https://www.npmjs.com/package/ellmos-servercommander-mcp) (alpha) |
+| [Blender Use](https://github.com/open201miles/blender-use-mcp) | 4 | headless Blender asset QA और FBX पुनः-इम्पोर्ट सत्यापन | [`ellmos-blender-use-mcp`](https://www.npmjs.com/package/ellmos-blender-use-mcp) (alpha) |
+| [Open Compute](https://github.com/open201miles/open-compute-mcp) | 16 | मॉडल-निरपेक्ष कंप्यूटर संचालन: कैप्चर, सुरक्षा-नियंत्रित कार्रवाइयाँ, Windows UIA | [`open-compute-mcp`](https://www.npmjs.com/package/open-compute-mcp) (alpha) |
 
 ### संबंधित डेवलपर, फ़ाइल और दस्तावेज़ टूल
 
 | इकोसिस्टम | टूल / प्रोजेक्ट | क्षेत्र और क्षमताएँ |
 |---|---|---|
-| **ellmos-ai** | [sqlite-transit-sync](https://github.com/ellmos-ai/sqlite-transit-sync) | HMAC सत्यापन के साथ ऑफ़लाइन SQLite बदलाव वितरण |
-| **ellmos-ai** | [policy-registry](https://github.com/ellmos-ai/policy-registry) | AI एजेंटों के लिए क्रिप्टोग्राफ़िक रूप से हस्ताक्षरित प्रतिनिधि नीतियाँ |
-| **ellmos-ai** | [clutch](https://github.com/ellmos-ai/clutch) | प्रदाता-निरपेक्ष LLM ऑर्केस्ट्रेशन, स्वचालित रूटिंग और बजट ट्रैकिंग |
+| **ellmos-ai** | [sqlite-transit-sync](https://github.com/open201miles/sqlite-transit-sync) | HMAC सत्यापन के साथ ऑफ़लाइन SQLite बदलाव वितरण |
+| **ellmos-ai** | [policy-registry](https://github.com/open201miles/policy-registry) | AI एजेंटों के लिए क्रिप्टोग्राफ़िक रूप से हस्ताक्षरित प्रतिनिधि नीतियाँ |
+| **ellmos-ai** | [clutch](https://github.com/open201miles/clutch) | प्रदाता-निरपेक्ष LLM ऑर्केस्ट्रेशन, स्वचालित रूटिंग और बजट ट्रैकिंग |
 | **ellmos-ai** | [BACH](https://github.com/ellmos-ai/bach) | LLM एजेंटों के लिए स्थानीय-प्रथम टेक्स्ट OS — 113+ हैंडलर और 550+ टूल |
 | **dev-bricks** | [DevCenter](https://github.com/dev-bricks/DevCenter) | PySide6 डेवलपर डेस्कटॉप सूट और ऑफ़लाइन सीक्रेट वॉल्ट |
 | **dev-bricks** | [CodeBox](https://github.com/dev-bricks/CodeBox) | तेज़ डेस्कटॉप कोड-स्निपेट प्रबंधक और ऑफ़लाइन AST इंडेक्सिंग |
