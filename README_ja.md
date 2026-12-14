@@ -572,7 +572,7 @@ npm run test:all          # Run full QA pipeline (build + vitest + integration +
 - **ゼロ外部送信の保証:** stdio を介した完全なローカル実行です。
 - **プレビューとバックアップの安全性:** 破壊的操作では `.bak` バックアップを作成し、変更を伴わないプレビューにも対応します。
 - **非特権ユーザーモード:** 標準の非特権ユーザー権限で動作します（`RunAsInvoker`）。
-- **専用の応答窓口:** `security@ellmos.ai` と `support@lukasgeiger.com` へ連絡してください。**初回応答は 48 時間以内**、トリアージは **5 日以内**を約束します。
+- **非公開の報告窓口:** [GitHub Private Vulnerability Reporting](https://github.com/open201miles/codecommander-mcp/security/advisories/new) から非公開で報告してください（監視されたセキュリティ用メールボックスはありません）。目標（保証ではありません）は **初回応答 48 時間以内**、トリアージ **5 日以内** です。
 
 ---
 
@@ -599,8 +599,8 @@ open-bricks アンブレラへの帰属は [`NOTICE`](NOTICE)、開発ガイド�
 
 利用は自己責任です。保守の約束、可用性の保証、無欠陥の保証、特定目的への適合保証はありません。
 
-セキュリティインシデントおよび脆弱性は、拘束力のある **48 時間 SLA** の窓口 `security@open-bricks.org`、`security@ellmos.ai`、`support@lukasgeiger.com` で受け付け、5 営業日以内にトリアージします。
+セキュリティインシデントおよび脆弱性は [GitHub Private Vulnerability Reporting](https://github.com/open201miles/codecommander-mcp/security/advisories/new) で非公開に受け付けます。目標（契約上の約束ではありません）は **48 時間以内** の応答と 5 営業日以内のトリアージです。
 
 *本プロジェクトはドイツ法（BGB 第 516 条以下）に基づく無償のオープンソース贈与です。責任は故意および重過失に厳格に限定されます（ドイツ民法典第 521 条）。MIT ライセンスの免責事項も適用されます。自己責任で利用してください。保証、保守の約束、特定目的への適合保証はありません。*
 
-*セキュリティインシデントと脆弱性は、拘束力のある **48 時間応答 SLA** に従い `security@open-bricks.org`、`security@ellmos.ai`、`support@lukasgeiger.com` で受け付け、5 営業日以内に正式なトリアージを行います。*
+*セキュリティインシデントと脆弱性は [GitHub Private Vulnerability Reporting](https://github.com/open201miles/codecommander-mcp/security/advisories/new) で受け付け、**48 時間以内** の応答と 5 営業日以内の正式なトリアージをベストエフォートの目標とします（契約上の SLA ではありません）。*

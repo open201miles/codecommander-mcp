@@ -72,9 +72,8 @@ Code development follows the **Plan D canonical local clone workflow**:
 ### 6. Security & Vulnerability Reporting
 
 Security vulnerabilities must be reported confidentially:
-- **Email:** `security@ellmos.ai`, `support@lukasgeiger.com`, or `security@open-bricks.org`
-- **Advisory Portal:** [GitHub Security Advisories](https://github.com/open201miles/codecommander-mcp/security/advisories/new)
-- **SLA Commitment:** Initial response within **48 hours**, triage within **5 calendar days**, and patch remediation within **30 calendar days** (`INV-SLA-10`).
+- **Advisory Portal:** [GitHub Security Advisories](https://github.com/open201miles/codecommander-mcp/security/advisories/new) (private vulnerability reporting); there is no monitored security mailbox.
+- **Response targets:** Initial response within **48 hours**, triage within **5 calendar days**, and patch remediation within **30 calendar days** (`INV-SLA-10`); best effort, not a contractual guarantee.
 
 ### 7. Statutory Notice & Liability Limitation (§ 521 BGB)
 
@@ -144,9 +143,8 @@ Die Softwareentwicklung folgt dem **Plan D Standard**:
 ### 6. Sicherheitsrichtlinie & 48h SLA
 
 Sicherheitsrelevante Schwachstellen bitte vertraulich melden:
-- **E-Mail:** `security@ellmos.ai`, `support@lukasgeiger.com` oder `security@open-bricks.org`
-- **GitHub Advisories:** [GitHub Security Advisories](https://github.com/open201miles/codecommander-mcp/security/advisories/new)
-- **SLA:** Erstprüfung innerhalb von **48 Stunden**, Triage innerhalb von **5 Kalendertagen**, Behebung innerhalb von **30 Kalendertagen** (`INV-SLA-10`).
+- **GitHub Advisories:** [GitHub Security Advisories](https://github.com/open201miles/codecommander-mcp/security/advisories/new) (vertrauliche Meldung); es gibt kein überwachtes Sicherheitspostfach.
+- **Reaktionsziele:** Erstprüfung innerhalb von **48 Stunden**, Triage innerhalb von **5 Kalendertagen**, Behebung innerhalb von **30 Kalendertagen** (`INV-SLA-10`); Best Effort, keine vertragliche Zusage.
 
 ### 7. Gesetzlicher Hinweis & Haftungsbeschränkung (§ 521 BGB)
 

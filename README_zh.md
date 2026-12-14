@@ -571,7 +571,7 @@ npm run test:all          # Run full QA pipeline (build + vitest + integration +
 - **零外发保证：** 完全通过 stdio 在本地执行。
 - **预览与备份安全：** 破坏性操作会创建 `.bak` 备份，并支持不修改文件的预览。
 - **非特权用户模式：** 在标准非特权用户权限下运行（`RunAsInvoker`）。
-- **专用响应渠道：** 通过 `security@ellmos.ai` 和 `support@lukasgeiger.com` 联系；承诺 **48 小时内首次响应**，并在 **5 天内完成分诊**。
+- **私密报告渠道：** 请通过 [GitHub Private Vulnerability Reporting](https://github.com/open201miles/codecommander-mcp/security/advisories/new) 私密报告（没有受监控的安全邮箱）；目标（非保证）为 **48 小时内首次响应**，并在 **5 天内完成分诊**。
 
 ---
 
@@ -598,8 +598,8 @@ npm run test:all          # Run full QA pipeline (build + vitest + integration +
 
 使用风险由使用者自行承担。不承诺维护或可用性，也不保证无错误或适用于某一特定用途。
 
-安全事件和漏洞通过具有约束力的 **48 小时 SLA** 受理，联系渠道为 `security@open-bricks.org`、`security@ellmos.ai` 和 `support@lukasgeiger.com`，并在 5 个工作日内完成分诊。
+安全事件和漏洞通过 [GitHub Private Vulnerability Reporting](https://github.com/open201miles/codecommander-mcp/security/advisories/new) 私密受理；目标（非合同承诺）为 **48 小时** 内响应，并在 5 个工作日内完成分诊。
 
 *本项目是德国法律（《德国民法典》第 516 条及以下条款）规定的免费开源赠与。责任严格限于故意和重大过失（德国民法典第 521 条）。MIT 许可证免责声明作为补充适用。使用风险由使用者自行承担。不提供保证、不承诺维护，也不保证适用于特定用途。*
 
-*安全事件和漏洞按照具有约束力的 **48 小时响应 SLA** 处理，联系渠道为 `security@open-bricks.org`、`security@ellmos.ai` 和 `support@lukasgeiger.com`，并在 5 个工作日内正式分诊。*
+*安全事件和漏洞通过 [GitHub Private Vulnerability Reporting](https://github.com/open201miles/codecommander-mcp/security/advisories/new) 处理；**48 小时** 内响应和 5 个工作日内正式分诊为尽力而为的目标，并非合同约定的 SLA。*

@@ -205,13 +205,13 @@ describe("project metadata", () => {
     expect(llms).not.toContain("automation-master");
   });
 
-  it("verifies security policy is bilingual and declares authorized contact addresses", async () => {
+  it("verifies security policy is bilingual and declares the private reporting channel", async () => {
     const sec = await readText("SECURITY.md");
     expect(sec).toContain("Security Policy");
     expect(sec).toContain("Sicherheitsrichtlinie");
-    expect(sec).toContain("security@ellmos.ai");
-    expect(sec).toContain("support@lukasgeiger.com");
-    expect(sec).toContain("security@open-bricks.org");
+    expect(sec).toContain("https://github.com/open201miles/codecommander-mcp/security/advisories/new");
+    expect(sec).toContain("best-effort maintainer targets");
+    expect(sec).toContain("Best-Effort-Ziele");
     expect(sec).toContain("23 specialized tools");
     expect(sec).toContain("23 spezialisierten Werkzeugen");
     expect(sec).toContain("Zero-Egress");
@@ -602,7 +602,22 @@ describe("project metadata", () => {
     expect(contributing).toContain("INV-SLA-10");
     expect(contributing).toContain("§ 521 BGB");
     expect(contributing).toContain("npm run test:all");
-    expect(contributing).toContain("security@ellmos.ai");
+    expect(contributing).toContain("security/advisories/new");
+  });
+
+  it("contains no undeliverable contact addresses in security and README documents", async () => {
+    const dead = ["@ellmos.ai", "@open-bricks.org", "@lukasgeiger.com"];
+    const files = ["SECURITY.md", "CONTRIBUTING.md", "README.md", "README_ar.md", "README_bn.md", "README_de.md",
+      "README_es.md", "README_fr.md", "README_hi.md", "README_ja.md", "README_pt.md", "README_ru.md", "README_zh.md"];
+    for (const file of files) {
+      const text = await readText(file);
+      for (const domain of dead) {
+        expect(text, `undeliverable ${domain} contact in ${file}`).not.toContain(domain);
+      }
+      if (file.startsWith("README")) {
+        expect(text, `private reporting link in ${file}`).toContain("security/advisories/new");
+      }
+    }
   });
 
   it("verifies zero hardcoded credentials and zero personal developer paths across metadata and configs", async () => {
