@@ -603,9 +603,8 @@ describe("project metadata", () => {
     expect(contributing).toContain("§ 521 BGB");
     expect(contributing).toContain("npm run test:all");
     expect(contributing).toContain("security/advisories/new");
-  });
 
-  it("contains no undeliverable contact addresses in security and README documents", async () => {
+    // No undeliverable contact addresses in security and README documents (2026-12-14).
     const dead = ["@ellmos.ai", "@open-bricks.org", "@lukasgeiger.com"];
     const files = ["SECURITY.md", "CONTRIBUTING.md", "README.md", "README_ar.md", "README_bn.md", "README_de.md",
       "README_es.md", "README_fr.md", "README_hi.md", "README_ja.md", "README_pt.md", "README_ru.md", "README_zh.md"];
