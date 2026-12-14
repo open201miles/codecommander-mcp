@@ -568,7 +568,7 @@ npm run test:all          # Run full QA pipeline (build + vitest + integration +
 - **শূন্য বহির্গামী ডেটার নিশ্চয়তা:** stdio দিয়ে সম্পূর্ণ স্থানীয়ভাবে চলে।
 - **পূর্বদৃশ্য ও ব্যাকআপের নিরাপত্তা:** ধ্বংসাত্মক অপারেশনে `.bak` ব্যাকআপ তৈরি হয় এবং পরিবর্তন না-করা preview সমর্থিত।
 - **সাধারণ ব্যবহারকারী মোড:** সাধারণ, অ-উচ্চাধিকারপ্রাপ্ত ব্যবহারকারীর অনুমতিতে চলে (`RunAsInvoker`)।
-- **নির্দিষ্ট প্রতিক্রিয়া চ্যানেল:** `security@ellmos.ai` ও `support@lukasgeiger.com`-এ যোগাযোগ করলে **৪৮ ঘণ্টার মধ্যে প্রাথমিক উত্তর** এবং ৫ দিনের মধ্যে triage-এর অঙ্গীকার রয়েছে।
+- **গোপন রিপোর্টিং চ্যানেল:** [GitHub Private Vulnerability Reporting](https://github.com/open201miles/codecommander-mcp/security/advisories/new)-এর মাধ্যমে গোপনে জানান (কোনো পর্যবেক্ষিত নিরাপত্তা মেইলবক্স নেই); লক্ষ্য, তবে বাধ্যতামূলক নয়: **৪৮ ঘণ্টার মধ্যে প্রাথমিক উত্তর** এবং ৫ দিনের মধ্যে triage।
 
 ---
 <a id="sec-16"></a><a id="16-changelog--version-history"></a><a id="changelog--version-history"></a><a id="changelog"></a>
@@ -594,8 +594,8 @@ open-bricks umbrella organization-এর স্বীকৃতির জন্�
 
 নিজ দায়িত্বে ব্যবহার করুন। রক্ষণাবেক্ষণ, প্রাপ্যতা, ত্রুটিমুক্ততা বা কোনো নির্দিষ্ট কাজে উপযোগিতার নিশ্চয়তা নেই।
 
-নিরাপত্তা-ঘটনা ও দুর্বলতার খবর বাধ্যতামূলক **৪৮-ঘণ্টার SLA** অনুযায়ী `security@open-bricks.org`, `security@ellmos.ai` ও `support@lukasgeiger.com`-এ গ্রহণ করা হয় এবং ৫ কর্মদিবসের মধ্যে triage করা হয়।
+নিরাপত্তা-ঘটনা ও দুর্বলতার খবর [GitHub Private Vulnerability Reporting](https://github.com/open201miles/codecommander-mcp/security/advisories/new)-এর মাধ্যমে গোপনে গ্রহণ করা হয়; লক্ষ্য (বাধ্যতামূলক নয়) **৪৮ ঘণ্টার** মধ্যে উত্তর এবং ৫ কর্মদিবসের মধ্যে triage।
 
 *এই প্রকল্পটি জার্মান আইনের (§§ 516 ff. BGB) অধীনে বিনা মূল্যের ওপেন-সোর্স দান। দায় কঠোরভাবে ইচ্ছাকৃত কাজ ও গুরুতর অবহেলা পর্যন্ত সীমিত (§ 521 German Civil Code)। MIT লাইসেন্সের দায়-অস্বীকৃতিও প্রযোজ্য। নিজ দায়িত্বে ব্যবহার করুন। কোনো warranty, maintenance guarantee বা নির্দিষ্ট কাজে উপযোগিতার নিশ্চয়তা নেই।*
 
-*নিরাপত্তা-ঘটনা ও দুর্বলতা বাধ্যতামূলক **৪৮-ঘণ্টার response SLA** অনুসারে `security@open-bricks.org`, `security@ellmos.ai` ও `support@lukasgeiger.com`-এর মাধ্যমে সামলানো হয়; ৫ কর্মদিবসের মধ্যে আনুষ্ঠানিক triage হয়।*
+*নিরাপত্তা-ঘটনা ও দুর্বলতা [GitHub Private Vulnerability Reporting](https://github.com/open201miles/codecommander-mcp/security/advisories/new)-এর মাধ্যমে সামলানো হয়; **৪৮ ঘণ্টার** মধ্যে উত্তর এবং ৫ কর্মদিবসের মধ্যে আনুষ্ঠানিক triage সর্বোত্তম প্রচেষ্টার লক্ষ্য, চুক্তিভিত্তিক SLA নয়।*

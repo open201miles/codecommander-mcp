@@ -575,7 +575,7 @@ Consultez [SECURITY.md](SECURITY.md) pour connaître la procédure complète de 
 - **Garantie zéro sortie réseau :** exécution entièrement locale via stdio.
 - **Sécurité de l’aperçu et des sauvegardes :** les opérations destructives créent des sauvegardes `.bak` et prennent en charge un aperçu sans modification.
 - **Mode utilisateur non privilégié :** fonctionne avec les droits standard d’un utilisateur non privilégié (`RunAsInvoker`).
-- **Canaux de réponse dédiés :** contactez `security@ellmos.ai` et `support@lukasgeiger.com` ; engagement d’une **première réponse sous 48 heures** et d’un **triage sous 5 jours**.
+- **Canal de signalement privé :** signalez de façon confidentielle via [GitHub Private Vulnerability Reporting](https://github.com/open201miles/codecommander-mcp/security/advisories/new) (aucune boîte mail de sécurité surveillée) ; objectifs sans garantie : **première réponse sous 48 heures** et **triage sous 5 jours**.
 
 ---
 
@@ -603,8 +603,8 @@ Ce projet est un don gratuit de logiciel open source au sens des §§ 516 et sui
 
 Utilisation aux risques de l’utilisateur. Aucun engagement de maintenance, aucune garantie de disponibilité, aucune garantie d’absence d’erreurs ni d’adéquation à un usage particulier.
 
-Les incidents de sécurité et vulnérabilités sont reçus par les canaux soumis au **SLA contraignant de 48 heures** : `security@open-bricks.org`, `security@ellmos.ai` et `support@lukasgeiger.com`. Le triage est effectué sous 5 jours ouvrés.
+Les incidents de sécurité et vulnérabilités sont reçus de façon confidentielle via [GitHub Private Vulnerability Reporting](https://github.com/open201miles/codecommander-mcp/security/advisories/new) ; l’objectif, sans engagement contractuel, est une réponse sous **48 heures** et un triage sous 5 jours ouvrés.
 
 *Ce projet est un don gratuit de logiciel open source au titre du droit allemand (§§ 516 et suivants du BGB). La responsabilité est strictement limitée au dol et à la faute lourde (§ 521 du Code civil allemand). L’exclusion de garantie de la licence MIT s’applique également. Utilisation à vos risques. Aucune garantie, maintenance ou adéquation à un usage particulier n’est promise.*
 
-*Les incidents de sécurité et vulnérabilités sont traités selon un **SLA contraignant de réponse sous 48 heures** via `security@open-bricks.org`, `security@ellmos.ai` et `support@lukasgeiger.com`, avec triage formel sous 5 jours ouvrés.*
+*Les incidents de sécurité et vulnérabilités sont traités via [GitHub Private Vulnerability Reporting](https://github.com/open201miles/codecommander-mcp/security/advisories/new), avec des objectifs au mieux d’une **réponse sous 48 heures** et d’un triage formel sous 5 jours ouvrés (pas un SLA contractuel).*

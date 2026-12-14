@@ -4,6 +4,10 @@ All notable changes to this project will be documented in this file.
 
 ## [Unreleased]
 
+### Dead Contact Addresses Removed (2026-12-14)
+- **Undeliverable contact addresses removed:** `SECURITY.md`, `CONTRIBUTING.md` and all `README*.md` translations no longer name the retired security and maintainer mailboxes. Private vulnerability reporting is enabled for this repository, so the GitHub advisory form is the reporting channel; there is no monitored security mailbox.
+- **Best-effort response targets:** The 48-hour / 5-day / 30-day times (`INV-SLA-10`) are described as best-effort maintainer targets, not a contractual SLA. Badges are unchanged. The contributing-guide test now also forbids the dead addresses in `SECURITY.md`, `CONTRIBUTING.md` and every README (no new test case, so the documented test count stays unchanged); older changelog entries stay historical.
+
 ### AI Security and Dependency Audit, Supply-Chain Hardening & Privacy Remediation (2026-11-02)
 - **Supply-Chain & Dependency Hardening (0 Schwachstellen):** Beseitigung aller 4 moderaten Schwachstellen across 213 Paketen (`npm audit` 100% sauber):
   - `@hono/node-server`: Gehärtet auf `^2.1.5` (Behebung der `serveStatic` Pfad-Doppeldekodierungs-Schwachstelle GHSA-rmxm-3fg6-px4f).

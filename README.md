@@ -571,7 +571,7 @@ Please review [SECURITY.md](SECURITY.md) for full vulnerability disclosure proce
 - **Zero-Egress Guarantee:** Completely local execution over stdio.
 - **Preview & Backup Safety:** Destructive operations create `.bak` backups and support non-mutating preview.
 - **Unprivileged User Mode:** Runs under standard unprivileged user permissions (`RunAsInvoker`).
-- **Dedicated Response Channels:** Contact `security@ellmos.ai` and `support@lukasgeiger.com` with a guaranteed **48-hour initial response SLA** and **5-day triage commitment**.
+- **Private Reporting Channel:** Report privately via [GitHub Private Vulnerability Reporting](https://github.com/open201miles/codecommander-mcp/security/advisories/new) (there is no monitored security mailbox); best-effort targets of a **48-hour initial response** and **5-day triage**.
 
 ---
 
@@ -598,8 +598,8 @@ Dieses Projekt ist eine **unentgeltliche Open-Source-Schenkung** im Sinne der §
 
 Nutzung auf eigenes Risiko. Keine Wartungszusage, keine Verfügbarkeitsgarantie, keine Gewähr für Fehlerfreiheit oder Eignung für einen bestimmten Zweck.
 
-Sicherheitsrelevante Vorfälle und Schwachstellen werden über das verbindliche **48-Stunden-SLA** unter `security@open-bricks.org`, `security@ellmos.ai` und `support@lukasgeiger.com` entgegengenommen und innerhalb von 5 Werktagen triagiert.
+Sicherheitsrelevante Vorfälle und Schwachstellen werden vertraulich über [GitHub Private Vulnerability Reporting](https://github.com/open201miles/codecommander-mcp/security/advisories/new) entgegengenommen; Ziel nach bestem Bemühen sind eine Erstreaktion binnen **48 Stunden** und eine Triage innerhalb von 5 Werktagen (keine vertragliche Zusage).
 
 *This project is an unpaid open-source donation under German law (§§ 516 et seq. BGB). Liability is strictly limited to intent and gross negligence (§ 521 German Civil Code). The MIT license disclaimer applies complementarily. Use at your own risk. No warranty, no maintenance guarantee, no fitness-for-purpose assumed.*
 
-*Security incidents and vulnerabilities are handled under a binding **48-hour response SLA** via `security@open-bricks.org`, `security@ellmos.ai` and `support@lukasgeiger.com` with formal triage within 5 business days.*
+*Security incidents and vulnerabilities are received privately via [GitHub Private Vulnerability Reporting](https://github.com/open201miles/codecommander-mcp/security/advisories/new), with best-effort targets of a **48-hour response** and formal triage within 5 business days (not a contractual SLA).*

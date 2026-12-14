@@ -575,7 +575,7 @@ Consulta [SECURITY.md](SECURITY.md) para conocer el procedimiento completo de di
 - **Garantía de salida de red cero:** ejecución completamente local mediante stdio.
 - **Seguridad de vistas previas y copias de seguridad:** las operaciones destructivas crean copias de seguridad `.bak` y admiten vistas previas que no modifican archivos.
 - **Modo de usuario sin privilegios:** se ejecuta con permisos de usuario estándar sin privilegios (`RunAsInvoker`).
-- **Canales de respuesta específicos:** contacta con `security@ellmos.ai` y `support@lukasgeiger.com`; se garantiza una respuesta inicial en **48 horas** y la clasificación del caso en **5 días**.
+- **Canal privado de notificación:** informa de forma confidencial mediante [GitHub Private Vulnerability Reporting](https://github.com/open201miles/codecommander-mcp/security/advisories/new) (no hay buzón de seguridad supervisado); objetivos sin garantía: respuesta inicial en **48 horas** y clasificación del caso en **5 días**.
 
 ---
 
@@ -603,9 +603,9 @@ Este proyecto es una **donación de software de código abierto sin contrapresta
 
 El uso corre por cuenta y riesgo propios. No se garantiza mantenimiento ni disponibilidad, ni que el software esté libre de errores o sea apto para un fin determinado.
 
-Los incidentes de seguridad y las vulnerabilidades se reciben a través del SLA vinculante de **48 horas**, en `security@open-bricks.org`, `security@ellmos.ai` y `support@lukasgeiger.com`, y se clasifican en un plazo de 5 días laborables.
+Los incidentes de seguridad y las vulnerabilidades se reciben de forma confidencial mediante [GitHub Private Vulnerability Reporting](https://github.com/open201miles/codecommander-mcp/security/advisories/new); el objetivo, sin compromiso contractual, es responder en **48 horas** y clasificarlos en un plazo de 5 días laborables.
 
 *Este proyecto es una donación de código abierto sin contraprestación conforme al derecho alemán (§§ 516 y siguientes del BGB). La responsabilidad se limita estrictamente al dolo y la negligencia grave (§ 521 del Código Civil alemán). Se aplica complementariamente la exclusión de responsabilidad de la licencia MIT. El uso corre por cuenta y riesgo propios. No se ofrece garantía ni compromiso de mantenimiento, ni se presume la idoneidad para un fin determinado.*
 
 
-*Los incidentes de seguridad y las vulnerabilidades se gestionan conforme a un SLA vinculante de respuesta de **48 horas**, mediante `security@open-bricks.org`, `security@ellmos.ai` y `support@lukasgeiger.com`, con clasificación formal en un plazo de 5 días laborables.*
+*Los incidentes de seguridad y las vulnerabilidades se gestionan mediante [GitHub Private Vulnerability Reporting](https://github.com/open201miles/codecommander-mcp/security/advisories/new), con objetivos de máximo esfuerzo de respuesta en **48 horas** y clasificación formal en un plazo de 5 días laborables (no es un SLA contractual).*

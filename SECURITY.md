@@ -47,9 +47,9 @@
 
 If you discover a security vulnerability in `ellmos-codecommander-mcp`:
 
-1. **Direct Security Contact**: Send details via email to **security@ellmos.ai**, cc **support@lukasgeiger.com** and **security@open-bricks.org**.
-2. **GitHub Advisory**: Alternatively, open a confidential report via [GitHub Security Advisories](https://github.com/open201miles/codecommander-mcp/security/advisories/new).
-3. **Disclosure Timeline**: We commit to acknowledging receipt within 48 hours (INV-SLA-10), providing structured triage within 5 business days, and releasing an official patch or remediation within 30 calendar days for confirmed vulnerabilities.
+1. **GitHub Private Vulnerability Reporting (preferred)**: Open a confidential report via [GitHub Security Advisories](https://github.com/open201miles/codecommander-mcp/security/advisories/new).
+2. **No security mailbox**: There is currently no monitored security mailbox; please do not report by e-mail and never put vulnerability details into a public issue.
+3. **Disclosure Timeline**: We aim to acknowledge receipt within 48 hours (INV-SLA-10), to provide structured triage within 5 business days, and to release an official patch or remediation within 30 calendar days for confirmed vulnerabilities. These are best-effort maintainer targets, not a contractual guarantee.
 
 ---
 
@@ -94,6 +94,6 @@ If you discover a security vulnerability in `ellmos-codecommander-mcp`:
 
 Wenn Sie eine Sicherheitslücke in `ellmos-codecommander-mcp` entdecken:
 
-1. **Direkter Sicherheitskontakt**: Senden Sie Details per E-Mail an **security@ellmos.ai**, in Kopie an **support@lukasgeiger.com** und **security@open-bricks.org**.
-2. **GitHub Security Advisory**: Eröffnen Sie vertraulich eine Meldung unter [GitHub Security Advisories](https://github.com/open201miles/codecommander-mcp/security/advisories/new).
-3. **Reaktionszeit**: Wir bestätigen den Eingang von Sicherheitsmeldungen innerhalb von maximal 48 Stunden (INV-SLA-10), liefern eine strukturierte Triage-Bewertung innerhalb von 5 Werktagen und stellen für bestätigte Sicherheitslücken innerhalb von 30 Kalendertagen eine offizielle Behebung oder ein Sicherheitsupdate bereit.
+1. **GitHub Private Vulnerability Reporting (bevorzugt)**: Eröffnen Sie vertraulich eine Meldung unter [GitHub Security Advisories](https://github.com/open201miles/codecommander-mcp/security/advisories/new).
+2. **Kein Sicherheitspostfach**: Derzeit gibt es kein überwachtes Postfach für Sicherheitsmeldungen; bitte nicht per E-Mail melden und niemals Schwachstellendetails in ein öffentliches Issue schreiben.
+3. **Reaktionszeit**: Wir streben an, den Eingang von Sicherheitsmeldungen innerhalb von 48 Stunden zu bestätigen (INV-SLA-10), innerhalb von 5 Werktagen eine strukturierte Triage-Bewertung zu liefern und für bestätigte Sicherheitslücken innerhalb von 30 Kalendertagen eine offizielle Behebung oder ein Sicherheitsupdate bereitzustellen. Dies sind Best-Effort-Ziele der Maintainer, keine vertragliche Zusage.

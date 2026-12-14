@@ -572,7 +572,7 @@ npm run test:all          # Run full QA pipeline (build + vitest + integration +
 - **ضمان عدم خروج البيانات:** تنفيذ محلي بالكامل عبر stdio.
 - **سلامة المعاينة والنسخ الاحتياطي:** تُنشئ العمليات المدمرة نسخاً احتياطية `.bak` وتدعم المعاينة دون إجراء تغييرات.
 - **وضع المستخدم غير المميّز:** يعمل ضمن أذونات مستخدم قياسية غير مميّزة (`RunAsInvoker`).
-- **قنوات استجابة مخصصة:** تواصل عبر `security@ellmos.ai` و`support@lukasgeiger.com` لضمان **استجابة أولية خلال 48 ساعة** والالتزام بإجراء الفرز خلال 5 أيام.
+- **قناة إبلاغ خاصة:** أبلغ بسرية عبر [GitHub Private Vulnerability Reporting](https://github.com/open201miles/codecommander-mcp/security/advisories/new) (لا يوجد صندوق بريد أمني مُراقَب)؛ الأهداف دون ضمان ملزم: **استجابة أولية خلال 48 ساعة** والفرز خلال 5 أيام.
 
 ---
 <a id="sec-16"></a><a id="16-changelog--version-history"></a><a id="changelog--version-history"></a><a id="changelog"></a>
@@ -598,8 +598,8 @@ npm run test:all          # Run full QA pipeline (build + vitest + integration +
 
 يكون الاستخدام على مسؤوليتك الخاصة. لا يوجد تعهد بالصيانة أو بضمان التوافر أو بخلو البرنامج من الأخطاء أو بملاءمته لغرض معين.
 
-تُستقبل الحوادث الأمنية والثغرات عبر القنوات الملزمة لاتفاقية مستوى الخدمة البالغة **48 ساعة**: `security@open-bricks.org` و`security@ellmos.ai` و`support@lukasgeiger.com`، وتُفرز خلال 5 أيام عمل.
+تُستقبل الحوادث الأمنية والثغرات بسرية عبر [GitHub Private Vulnerability Reporting](https://github.com/open201miles/codecommander-mcp/security/advisories/new)، مع هدف غير ملزم للاستجابة خلال **48 ساعة** والفرز خلال 5 أيام عمل.
 
 *هذا المشروع تبرع مجاني ببرمجيات مفتوحة المصدر وفقاً للقانون الألماني (§§ 516 وما يليها من BGB). وتقتصر المسؤولية بصرامة على القصد والإهمال الجسيم (§ 521 من القانون المدني الألماني). ويسري أيضاً إخلاء المسؤولية الوارد في رخصة MIT. استخدم البرنامج على مسؤوليتك الخاصة. لا يوجد ضمان أو التزام بالصيانة أو ضمان بالملاءمة لغرض معين.*
 
-*تُعالج الحوادث الأمنية والثغرات بموجب اتفاقية مستوى خدمة ملزمة للاستجابة خلال **48 ساعة** عبر `security@open-bricks.org` و`security@ellmos.ai` و`support@lukasgeiger.com`، مع إجراء الفرز الرسمي خلال 5 أيام عمل.*
+*تُعالج الحوادث الأمنية والثغرات عبر [GitHub Private Vulnerability Reporting](https://github.com/open201miles/codecommander-mcp/security/advisories/new)، مع أهداف غير ملزمة للاستجابة خلال **48 ساعة** والفرز الرسمي خلال 5 أيام عمل (وليست اتفاقية مستوى خدمة تعاقدية).*
