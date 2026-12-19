@@ -4,6 +4,9 @@ All notable changes to this project will be documented in this file.
 
 ## [Unreleased]
 
+### Dependency Lockfile Refresh (2026-12-19)
+- **Development and transitive dependencies updated:** `package-lock.json` moves `vite` (used by `vitest` only) from 8.3.5 to 8.4.4, above the patched 8.3.7, and refreshes the transitive packages reported by `npm audit`, which now reports 0 vulnerabilities. No change to `package.json` or the published tools.
+
 ### Dead Contact Addresses Removed (2026-12-14)
 - **Undeliverable contact addresses removed:** `SECURITY.md`, `CONTRIBUTING.md` and all `README*.md` translations no longer name the retired security and maintainer mailboxes. Private vulnerability reporting is enabled for this repository, so the GitHub advisory form is the reporting channel; there is no monitored security mailbox.
 - **Best-effort response targets:** The 48-hour / 5-day / 30-day times (`INV-SLA-10`) are described as best-effort maintainer targets, not a contractual SLA. Badges are unchanged. The contributing-guide test now also forbids the dead addresses in `SECURITY.md`, `CONTRIBUTING.md` and every README (no new test case, so the documented test count stays unchanged); older changelog entries stay historical.
