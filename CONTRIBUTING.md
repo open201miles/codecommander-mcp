@@ -24,7 +24,7 @@ All contributions must strictly uphold the 10 core governance and runtime invari
 | `INV-ENC-07` | Non-Destructive Encoding | Repaired text restores 27+ Mojibake and 70+ German umlaut patterns without loss or binary corruption. |
 | `INV-FMT-08` | Format Interchange Parity | Lossless format conversions across JSON, CSV, INI, YAML, TOML, XML, and TOON with schema preservation. |
 | `INV-I18N-09` | Runtime Multi-Language | Dynamic runtime language switching across 6 languages (EN, DE, ES, ZH, JA, RU) via `cc_set_language`. |
-| `INV-SLA-10` | Security & Governance SLA | Multi-OS CI (Ubuntu, Windows, macOS across Node 20, 22, 24), binding 48h vulnerability response SLA, and 30d remediation SLA. |
+| `INV-SLA-10` | Security & Governance SLA | Multi-OS CI (Ubuntu, Windows, macOS across Node 20, 22, 24), targeted 48h vulnerability response SLA, and 30d remediation SLA. |
 
 ### 2. Unprivileged Execution (`RunAsInvoker`)
 

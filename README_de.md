@@ -13,18 +13,13 @@ Die README-Navigation listet die verfügbaren Dokumentationssprachen. Abschnitt 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![npm version](https://img.shields.io/npm/v/ellmos-codecommander-mcp.svg)](https://www.npmjs.com/package/ellmos-codecommander-mcp)
 [![CI Tests](https://github.com/open201miles/codecommander-mcp/actions/workflows/tests.yml/badge.svg)](https://github.com/open201miles/codecommander-mcp/actions/workflows/tests.yml)
-[![Tests](https://img.shields.io/badge/tests-322%20passed%20%7C%20100%25-brightgreen.svg)](https://github.com/open201miles/codecommander-mcp)
 [![Node.js](https://img.shields.io/badge/node-%3E%3D20-brightgreen.svg)](https://nodejs.org/)
 [![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey.svg)](https://nodejs.org/)
-[![Privacy](https://img.shields.io/badge/Privacy-100%25%20Offline%20%7C%20Zero--Egress-success.svg)](SECURITY.md)
 [![Security](https://img.shields.io/badge/Security-Local--First%20%7C%20Preview--Safe-blue.svg)](SECURITY.md)
 [![Security: RunAsInvoker](https://img.shields.io/badge/Security-RunAsInvoker-blue.svg)](SECURITY.md)
 [![Security SLA](https://img.shields.io/badge/security-48h%20Response%20%7C%205d%20Triage-blue.svg)](SECURITY.md)
 [![Mitwirken-Leitfaden](https://img.shields.io/badge/Mitwirken-Leitfaden-blue.svg)](CONTRIBUTING.md)
-[![Third-Party Audited](https://img.shields.io/badge/third--party-audited-success.svg)](THIRD_PARTY_LICENSES.md)
-[![Marketing Log](https://img.shields.io/badge/marketing-audited-blueviolet.svg)](MARKETING-LOG.txt)
 [![Attribution: NOTICE](https://img.shields.io/badge/Attribution-NOTICE-blue.svg)](NOTICE)
-[![Verified: 2026-10-09](https://img.shields.io/badge/Verified-2026--11--01-success.svg)](CHANGELOG.md)
 [![Ecosystem](https://img.shields.io/badge/ellmos--ai-Ecosystem-blue.svg)](https://github.com/ellmos-ai)
 [![Umbrella](https://img.shields.io/badge/open--bricks-Umbrella-purple.svg)](https://github.com/open-bricks)
 [![LLM Indexing](https://img.shields.io/badge/LLM--Ready-llms.txt-blue.svg)](llms.txt)
@@ -44,7 +39,7 @@ Ein entwicklerfokussierter **Model Context Protocol (MCP) Server**, der KI-Assis
 
 1. [Übersicht & Highlights](#sec-01)
 2. [Zielgruppen & Auffindbarkeit](#sec-02)
-3. [Vergleichsmatrix gegenüber Alternativen](#sec-03)
+3. [Eigenschaften im Überblick](#sec-03)
 4. [Architektur & Systemübersicht](#sec-04)
 5. [Sicherer struktureller Edit-Lebenszyklus](#sec-05)
 6. [Governance & Laufzeit-Invarianten](#sec-06)
@@ -109,38 +104,23 @@ CodeCommander MCP wurde gezielt entwickelt, um zentrale Engpässe moderner auton
   - **Problem:** Fragmentierte Verzeichnis-Manifeste, fehlende Drittanbieter-Lizenznachweise und mangelnder maschinenlesbarer Kontext für KI-Crawler.
   - **Lösung:** 100% Manifest-Parität über `package.json`, `server.json`, `glama.json`, `smithery.yaml` und `llms.txt`, abgesichert durch automatisierte Vertragstests und ein vollständiges Open-Source-Lizenzinventar (`THIRD_PARTY_LICENSES.md`).
 
-### Suchbegriffe mit hoher Absicht (SEO & Auffindbarkeit)
-
-- `mcp server code analyse entwickler tools`
-- `model context protocol python ast tools`
-- `python structural edit mcp`
-- `claude code entwickler mcp server`
-- `mcp server json reparatur encoding korrektur`
-- `offline mcp entwickler werkzeuge`
-- `mcp python runtime import diagnose`
-- `format converter mcp json yaml toml toon`
-- `claude desktop mcp python ast refactoring`
-- `offline code intelligence mcp server`
-
 ---
 
 <a id="sec-03"></a><a id="3-vergleichsmatrix-gegenueber-alternativen"></a><a id="vergleichsmatrix-gegenueber-alternativen"></a><a id="vergleichsmatrix-gegenüber-alternativen"></a><a id="comparative-matrix-vs-alternatives"></a>
-## 3. Vergleichsmatrix gegenüber Alternativen
+## 3. Eigenschaften im Überblick
 
-Die folgende Matrix vergleicht CodeCommander MCP mit alternativen Entwickler-Werkzeugen über 10 kritische Dimensionen:
-
-| Dimension / Fähigkeit | Generischer Datei-MCP | Rohe Shell / Ad-Hoc-Skripte | Schwergewichtige Cloud-LLMOps | Traditionelle IDE-Plugins | ellmos CodeCommander MCP |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| **1. AST-Code-Intelligenz** | Keine (rohe Text-Leseoperationen) | Erfordert eigene Python-Skripte | Cloud-Parser erforderlich | Integriert (nur GUI) | **Natives AST & regex JS/TS (`cc_analyze_code`)** |
-| **2. Sichere Edit-Vorschau** | Keine (blindes Überschreiben) | Hohes Risiko (`sed`/`awk`) | Abhängig von Cloud-Gateways | Interaktiver Dialog | **Vorschau-sichere Diffs (`mode: "preview"`)** |
-| **3. Zwingende Pre-Mutation-Backups** | Keine | Manuelles Skripting | Keine | Lokale Historie (opak) | **Automatische `.bak`-Erstellung (`INV-BAK-04`)** |
-| **4. Laufzeit-Importdiagnose** | Keine | Unsichere direkte Ausführung | Keine | Teilweise / nur statisch | **Isolierter Subprozess + Timeout (`INV-ISOL-05`)** |
-| **5. Encoding- & Mojibake-Reparatur** | Keine | Fragile `iconv`-Aufrufe | Keine | Einfacher Encoding-Wechsel | **27+ Mojibake, 70+ Umlaute (`cc_fix_encoding`)** |
-| **6. Universelle Formatkonvertierung** | Keine | Mehrere disparate CLI-Tools | SaaS-Konvertierungs-APIs | Multi-Plugin-Setup | **Verlustfreie 7 Formate (`JSON/YAML/TOML/XML/TOON`)** |
-| **7. Diff-Engine & Regex-Werkbank** | Keine | Einfaches `diff`/`grep` | Keine | Nur GUI-Bedienfeld | **LCS-Unified-Diff & Regex mit Gruppen/Ersetzung** |
-| **8. Local-First & Zero-Egress** | Host-abhängig | Lokal | Cloud-Egress / Telemetrie | Häufig Cloud-Verbindung | **100% Offline-Stdio-JSON-RPC (`INV-LOCAL-01`)** |
-| **9. Mehrsprachigkeit (i18n)** | Nur Englisch | Keine | Nur Englisch | Sprachpakete | 11 Sprachen für Werkzeugausgaben und Diagnosemeldungen zur Laufzeit; Umschaltung mit `cc_set_language`. |
-| **10. Registry- & Manifest-Parität** | Minimal | Keine | Proprietär | Marktplatz-spezifisch | **npm, Glama, Smithery, MCP Registry, `llms.txt`** |
+| Dimension / Fähigkeit | ellmos CodeCommander MCP |
+| :--- | :--- |
+| **1. AST-Code-Intelligenz** | **Natives AST & regex JS/TS (`cc_analyze_code`)** |
+| **2. Sichere Edit-Vorschau** | **Vorschau-sichere Diffs (`mode: "preview"`)** |
+| **3. Zwingende Pre-Mutation-Backups** | **Automatische `.bak`-Erstellung (`INV-BAK-04`)** |
+| **4. Laufzeit-Importdiagnose** | **Isolierter Subprozess + Timeout (`INV-ISOL-05`)** |
+| **5. Encoding- & Mojibake-Reparatur** | **27+ Mojibake, 70+ Umlaute (`cc_fix_encoding`)** |
+| **6. Universelle Formatkonvertierung** | **Verlustfreie 7 Formate (`JSON/YAML/TOML/XML/TOON`)** |
+| **7. Diff-Engine & Regex-Werkbank** | **LCS-Unified-Diff & Regex mit Gruppen/Ersetzung** |
+| **8. Local-First & Zero-Egress** | **100% Offline-Stdio-JSON-RPC (`INV-LOCAL-01`)** |
+| **9. Mehrsprachigkeit (i18n)** | 11 Sprachen für Werkzeugausgaben und Diagnosemeldungen zur Laufzeit; Umschaltung mit `cc_set_language`. |
+| **10. Registry- & Manifest-Parität** | **npm, Glama, Smithery, MCP Registry, `llms.txt`** |
 
 ---
 
@@ -182,7 +162,7 @@ Die folgende Matrix vergleicht CodeCommander MCP mit alternativen Entwickler-Wer
 |  - Zero-Egress Netzwerk-Isolation: 100% Offline-Betrieb, null Sockets, null Telemetrie (INV-LOCAL-01)        |
 |  - Unprivilegierter Benutzermodus: Standard RunAsInvoker Ausführung; null Root/Admin-Rechte (INV-SEC-02)     |
 |  - Lizenz- & Supply-Chain-Hygiene: Null Copyleft, 100% permissiver Open-Source-Stack (MIT, BSD, Apache)      |
-|  - Sicherheits-SLA: Verbindliche 48h Reaktion, 5-Tage Triage und 30-Tage Behebung (INV-SLA-10)               |
+|  - Sicherheits-SLA: Angestrebte 48h Reaktion, 5-Tage Triage und 30-Tage Behebung (INV-SLA-10)                |
 +==============================================================================================================+
 ```
 
@@ -290,7 +270,7 @@ sequenceDiagram
 | `INV-ENC-07` | Zerstörungsfreie Zeichenreparatur | Textkorrektur repariert 27+ Mojibake- und 70+ Umlaut-Muster ohne Datenverlust oder Binärkorruption. |
 | `INV-FMT-08` | Format-Interchange-Parität | Verlustfreie Formatkonvertierung zwischen JSON, CSV, INI, YAML, TOML, XML und TOON mit Schemabewahrung. |
 | `INV-I18N-09` | Laufzeit-Mehrsprachigkeit | Mit `cc_set_language` zwischen den 11 Laufzeitsprachen für Werkzeugausgaben und Diagnosemeldungen umschalten; `cc_get_language` meldet den aktiven Code. |
-| `INV-SLA-10` | 48h Sicherheits-SLA | Verifiziert über Ubuntu, Windows, macOS auf Node 20, 22, 24 mit öffentlicher 48h-Reaktions- / 5-Tage-Triage-Zusage. |
+| `INV-SLA-10` | 48h Sicherheits-SLA | Verifiziert über Ubuntu, Windows, macOS auf Node 20, 22, 24 mit öffentlicher 48h-Reaktions- / 5-Tage-Triage-Zielfrist. |
 
 ---
 

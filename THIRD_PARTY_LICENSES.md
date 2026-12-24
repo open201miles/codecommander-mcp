@@ -124,7 +124,7 @@ Used by `typescript`.
 | `INV-ENC-07` | Non-Destructive Encoding | Repairs 27+ Mojibake patterns, 70+ German umlaut corruptions, and normalizes UTF-8 without data loss. | `test/index.test.ts` encoding recovery suite |
 | `INV-FMT-08` | Lossless Format Parity | Roundtrip format conversion across JSON, CSV, INI, YAML, TOML, XML, and TOON preserving types and schemas. | `test/test_new_tools.mjs` roundtrip assertions |
 | `INV-I18N-09` | Dynamic Multi-Language | Full runtime i18n across 6 languages (EN, DE, ES, ZH, JA, RU) via `cc_set_language` and `cc_get_language`. | `test-i18n.mjs` & `test/i18n.test.ts` |
-| `INV-SLA-10` | 48h Response / 5d Triage / 30d Remediation SLA | Multi-OS CI (Ubuntu, Windows, macOS across Node 20, 22, 24), binding 48h vulnerability response SLA, and 30 calendar days remediation SLA. | `.github/workflows/tests.yml` & `SECURITY.md` |
+| `INV-SLA-10` | 48h Response / 5d Triage / 30d Remediation SLA | Multi-OS CI (Ubuntu, Windows, macOS across Node 20, 22, 24), targeted 48h vulnerability response SLA, and 30 calendar days remediation SLA. | `.github/workflows/tests.yml` & `SECURITY.md` |
 
 ---
 

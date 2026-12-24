@@ -176,12 +176,8 @@ describe("project metadata", () => {
       expect(content).toContain("badge/LLM--Ready-llms.txt-blue.svg");
       expect(content).toContain("https://github.com/ellmos-ai");
       expect(content).toContain("https://github.com/open-bricks");
-      expect(content).toContain("badge/tests-322%20passed%20%7C%20100%25-brightgreen.svg");
-      expect(content).toContain("badge/Privacy-100%25%20Offline%20%7C%20Zero--Egress-success.svg");
       expect(content).toContain("badge/Security-Local--First%20%7C%20Preview--Safe-blue.svg");
       expect(content).toContain("badge/security-48h%20Response%20%7C%205d%20Triage-blue.svg");
-      expect(content).toContain("badge/third--party-audited-success.svg");
-      expect(content).toContain("badge/marketing-audited-blueviolet.svg");
     }
   });
 
@@ -568,7 +564,6 @@ describe("project metadata", () => {
   it("verifies Verified-2026-11-01 badge and text companion across English and German READMEs", async () => {
     for (const fileName of ["README.md", "README_de.md"]) {
       const content = await readText(fileName);
-      expect(content).toContain("badge/Verified-2026--11--01-success.svg");
       expect(content).toContain("THIRD_PARTY_LICENSES.txt");
       expect(content).toContain("CONTRIBUTING.md");
     }

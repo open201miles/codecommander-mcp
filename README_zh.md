@@ -14,18 +14,13 @@ README 导航列出可用的文档语言。第 11 节单独介绍工具输出消
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![npm version](https://img.shields.io/npm/v/ellmos-codecommander-mcp.svg)](https://www.npmjs.com/package/ellmos-codecommander-mcp)
 [![CI Tests](https://github.com/open201miles/codecommander-mcp/actions/workflows/tests.yml/badge.svg)](https://github.com/open201miles/codecommander-mcp/actions/workflows/tests.yml)
-[![Tests](https://img.shields.io/badge/tests-322%20passed%20%7C%20100%25-brightgreen.svg)](https://github.com/open201miles/codecommander-mcp)
 [![Node.js](https://img.shields.io/badge/node-%3E%3D20-brightgreen.svg)](https://nodejs.org/)
 [![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey.svg)](https://nodejs.org/)
-[![Privacy](https://img.shields.io/badge/Privacy-100%25%20Offline%20%7C%20Zero--Egress-success.svg)](SECURITY.md)
 [![Security](https://img.shields.io/badge/Security-Local--First%20%7C%20Preview--Safe-blue.svg)](SECURITY.md)
 [![Security: RunAsInvoker](https://img.shields.io/badge/Security-RunAsInvoker-blue.svg)](SECURITY.md)
 [![Security SLA](https://img.shields.io/badge/security-48h%20Response%20%7C%205d%20Triage-blue.svg)](SECURITY.md)
 [![Contributing](https://img.shields.io/badge/Contributing-Guidelines-blue.svg)](CONTRIBUTING.md)
-[![Third-Party Audited](https://img.shields.io/badge/third--party-audited-success.svg)](THIRD_PARTY_LICENSES.md)
-[![Marketing Log](https://img.shields.io/badge/marketing-audited-blueviolet.svg)](MARKETING-LOG.txt)
 [![Attribution: NOTICE](https://img.shields.io/badge/Attribution-NOTICE-blue.svg)](NOTICE)
-[![Verified: 2026-10-09](https://img.shields.io/badge/Verified-2026--11--01-success.svg)](CHANGELOG.md)
 [![Ecosystem](https://img.shields.io/badge/ellmos--ai-Ecosystem-blue.svg)](https://github.com/ellmos-ai)
 [![Umbrella](https://img.shields.io/badge/open--bricks-Umbrella-purple.svg)](https://github.com/open-bricks)
 [![LLM Indexing](https://img.shields.io/badge/LLM--Ready-llms.txt-blue.svg)](llms.txt)
@@ -45,7 +40,7 @@ README 导航列出可用的文档语言。第 11 节单独介绍工具输出消
 
 1. [概览与亮点](#sec-01)
 2. [目标用户画像与可发现性](#sec-02)
-3. [与替代方案的比较矩阵](#sec-03)
+3. [特性一览](#sec-03)
 4. [架构与系统概览](#sec-04)
 5. [安全的结构化编辑流程](#sec-05)
 6. [治理与运行时不变量](#sec-06)
@@ -125,22 +120,20 @@ CodeCommander MCP 旨在解决现代自主 AI 编程、本地多智能体协作�
 ---
 
 <a id="sec-03"></a><a id="3-comparative-matrix-vs-alternatives"></a><a id="comparative-matrix-vs-alternatives"></a><a id="vergleichsmatrix-gegenueber-alternativen"></a>
-## 3. 与替代方案的比较矩阵
+## 3. 特性一览
 
-下表从 10 个关键运行维度，将 CodeCommander MCP 与其他开发工具方案进行比较：
-
-| 维度 / 能力 | 通用文件 MCP | 原始 Shell / 临时脚本 | 重型云端 LLMOps | 传统 IDE 插件 | ellmos CodeCommander MCP |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| **1. AST 代码智能** | 无（仅读取原始文本） | 需要自编 Python 脚本 | 需要云端解析器 | 内置（仅 GUI） | **原生 AST 与基于正则的 JS/TS（`cc_analyze_code`）** |
-| **2. 安全的结构化编辑预览** | 无（盲目覆盖） | 风险高（`sed`/`awk`） | 依赖云端网关 | 交互式对话框 | **预览安全的差异（`mode: "preview"`）** |
-| **3. 变更前强制备份** | 无 | 手工编写脚本 | 无 | 本地历史记录（不透明） | **自动创建 `.bak`（`INV-BAK-04`）** |
-| **4. 运行时导入诊断** | 无 | 直接执行，不安全 | 无 | 部分支持 / 仅静态分析 | **隔离子进程与超时（`INV-ISOL-05`）** |
-| **5. 编码与乱码恢复** | 无 | 脆弱的 `iconv` 调用 | 无 | 基础编码切换 | **27 种以上乱码模式、70 种以上变音符号（`cc_fix_encoding`）** |
-| **6. 通用格式转换** | 无 | 多种互不相关的 CLI 工具 | SaaS 转换 API | 需要多个插件 | **7 种格式的无损转换（`JSON/YAML/TOML/XML/TOON`）** |
-| **7. 差异引擎与正则工作台** | 无 | 基础 `diff`/`grep` | 无 | 仅 GUI 面板 | **LCS 统一差异；正则支持分组与替换** |
-| **8. 本地优先与零外发** | 取决于宿主环境 | 本地 | 云端外发 / 遥测 | 通常连接云端 | **100% 离线 stdio JSON-RPC（`INV-LOCAL-01`）** |
-| **9. 多语言（i18n）支持** | 仅英语 | 无 | 仅英语 | 语言包 | 11 种用于运行时工具输出和诊断消息的语言，可通过 `cc_set_language` 切换。 |
-| **10. 注册表与清单一致性** | 最少 | 无 | 专有 | 依赖市场平台 | **npm、Glama、Smithery、MCP Registry、`llms.txt`** |
+| 维度 / 能力 | ellmos CodeCommander MCP |
+| :--- | :--- |
+| **1. AST 代码智能** | **原生 AST 与基于正则的 JS/TS（`cc_analyze_code`）** |
+| **2. 安全的结构化编辑预览** | **预览安全的差异（`mode: "preview"`）** |
+| **3. 变更前强制备份** | **自动创建 `.bak`（`INV-BAK-04`）** |
+| **4. 运行时导入诊断** | **隔离子进程与超时（`INV-ISOL-05`）** |
+| **5. 编码与乱码恢复** | **27 种以上乱码模式、70 种以上变音符号（`cc_fix_encoding`）** |
+| **6. 通用格式转换** | **7 种格式的无损转换（`JSON/YAML/TOML/XML/TOON`）** |
+| **7. 差异引擎与正则工作台** | **LCS 统一差异；正则支持分组与替换** |
+| **8. 本地优先与零外发** | **100% 离线 stdio JSON-RPC（`INV-LOCAL-01`）** |
+| **9. 多语言（i18n）支持** | 11 种用于运行时工具输出和诊断消息的语言，可通过 `cc_set_language` 切换。 |
+| **10. 注册表与清单一致性** | **npm、Glama、Smithery、MCP Registry、`llms.txt`** |
 
 ---
 
@@ -182,7 +175,7 @@ CodeCommander MCP 旨在解决现代自主 AI 编程、本地多智能体协作�
 |  - Zero-Egress Network Isolation: 100% Offline Local Operation, Zero Sockets, Zero Cloud Telemetry (INV-LOCAL-01)|
 |  - Unprivileged User Mode: Standard RunAsInvoker Execution; Zero Root/Administrator Elevation (INV-SEC-02)  |
 |  - Supply Chain & License Hygiene: Zero Copyleft, 100% Permissive Open Source Stack (MIT, BSD, Apache)       |
-|  - Vulnerability Remediation SLA: 48h Response, 5-Day Triage & 30-Day Patch Commitment (INV-SLA-10)          |
+|  - Vulnerability Remediation SLA: 48h Response, 5-Day Triage & 30-Day Patch Goal (INV-SLA-10)                |
 +==============================================================================================================+
 ```
 
@@ -290,7 +283,7 @@ sequenceDiagram
 | `INV-ENC-07` | 非破坏性编码修复 | 修复文本时可还原 27 种以上乱码和 70 种以上德语变音符号模式，不丢失内容，也不会破坏二进制数据。 |
 | `INV-FMT-08` | 格式互换一致性 | 在 JSON、CSV、INI、YAML、TOML、XML 和 TOON 之间无损转换，并保留架构。 |
 | `INV-I18N-09` | 运行时多语言 | 可通过 `cc_set_language` 在 11 种工具输出和诊断消息的运行时语言之间切换；`cc_get_language` 会报告当前代码。 |
-| `INV-SLA-10` | 48 小时安全响应 SLA | 在 Ubuntu、Windows、macOS 上通过 Node 20、22、24 验证，公开承诺 48 小时内响应、5 天内分诊。 |
+| `INV-SLA-10` | 48 小时安全响应 SLA | 在 Ubuntu、Windows、macOS 上通过 Node 20、22、24 验证，公开目标是 48 小时内响应、5 天内分诊。 |
 
 ---
 
@@ -598,7 +591,7 @@ npm run test:all          # Run full QA pipeline (build + vitest + integration +
 
 使用风险由使用者自行承担。不承诺维护或可用性，也不保证无错误或适用于某一特定用途。
 
-安全事件和漏洞通过 [GitHub Private Vulnerability Reporting](https://github.com/open201miles/codecommander-mcp/security/advisories/new) 私密受理；目标（非合同承诺）为 **48 小时** 内响应，并在 5 个工作日内完成分诊。
+安全事件和漏洞通过 [GitHub Private Vulnerability Reporting](https://github.com/open201miles/codecommander-mcp/security/advisories/new) 私密受理；目标（非合同目标）为 **48 小时** 内响应，并在 5 个工作日内完成分诊。
 
 *本项目是德国法律（《德国民法典》第 516 条及以下条款）规定的免费开源赠与。责任严格限于故意和重大过失（德国民法典第 521 条）。MIT 许可证免责声明作为补充适用。使用风险由使用者自行承担。不提供保证、不承诺维护，也不保证适用于特定用途。*
 

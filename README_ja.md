@@ -14,18 +14,13 @@ README のナビゲーションには利用できるドキュメント言語を�
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![npm version](https://img.shields.io/npm/v/ellmos-codecommander-mcp.svg)](https://www.npmjs.com/package/ellmos-codecommander-mcp)
 [![CI Tests](https://github.com/open201miles/codecommander-mcp/actions/workflows/tests.yml/badge.svg)](https://github.com/open201miles/codecommander-mcp/actions/workflows/tests.yml)
-[![Tests](https://img.shields.io/badge/tests-322%20passed%20%7C%20100%25-brightgreen.svg)](https://github.com/open201miles/codecommander-mcp)
 [![Node.js](https://img.shields.io/badge/node-%3E%3D20-brightgreen.svg)](https://nodejs.org/)
 [![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey.svg)](https://nodejs.org/)
-[![Privacy](https://img.shields.io/badge/Privacy-100%25%20Offline%20%7C%20Zero--Egress-success.svg)](SECURITY.md)
 [![Security](https://img.shields.io/badge/Security-Local--First%20%7C%20Preview--Safe-blue.svg)](SECURITY.md)
 [![Security: RunAsInvoker](https://img.shields.io/badge/Security-RunAsInvoker-blue.svg)](SECURITY.md)
 [![Security SLA](https://img.shields.io/badge/security-48h%20Response%20%7C%205d%20Triage-blue.svg)](SECURITY.md)
 [![Contributing](https://img.shields.io/badge/Contributing-Guidelines-blue.svg)](CONTRIBUTING.md)
-[![Third-Party Audited](https://img.shields.io/badge/third--party-audited-success.svg)](THIRD_PARTY_LICENSES.md)
-[![Marketing Log](https://img.shields.io/badge/marketing-audited-blueviolet.svg)](MARKETING-LOG.txt)
 [![Attribution: NOTICE](https://img.shields.io/badge/Attribution-NOTICE-blue.svg)](NOTICE)
-[![Verified: 2026-10-09](https://img.shields.io/badge/Verified-2026--11--01-success.svg)](CHANGELOG.md)
 [![Ecosystem](https://img.shields.io/badge/ellmos--ai-Ecosystem-blue.svg)](https://github.com/ellmos-ai)
 [![Umbrella](https://img.shields.io/badge/open--bricks-Umbrella-purple.svg)](https://github.com/open-bricks)
 [![LLM Indexing](https://img.shields.io/badge/LLM--Ready-llms.txt-blue.svg)](llms.txt)
@@ -45,7 +40,7 @@ README のナビゲーションには利用できるドキュメント言語を�
 
 1. [概要と特長](#sec-01)
 2. [対象ユーザー像と見つけやすさ](#sec-02)
-3. [代替手段との比較表](#sec-03)
+3. [特徴の一覧](#sec-03)
 4. [アーキテクチャとシステム概要](#sec-04)
 5. [安全な構造編集のライフサイクル](#sec-05)
 6. [ガバナンスとランタイム不変条件](#sec-06)
@@ -125,22 +120,20 @@ CodeCommander MCP は、最新の自律型 AI コーディング、ローカル�
 ---
 
 <a id="sec-03"></a><a id="3-comparative-matrix-vs-alternatives"></a><a id="comparative-matrix-vs-alternatives"></a><a id="vergleichsmatrix-gegenueber-alternativen"></a>
-## 3. 代替手段との比較表
+## 3. 特徴の一覧
 
-次の表は、10 の重要な運用面で CodeCommander MCP と他の開発ツールの選択肢を比較します。
-
-| 項目 / 機能 | 汎用ファイル MCP | 生の Shell / 個別スクリプト | 大規模クラウド LLMOps | 従来型 IDE プラグイン | ellmos CodeCommander MCP |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| **1. AST コードインテリジェンス** | なし（生テキストの読み取りのみ） | 独自の Python スクリプトが必要 | クラウドパーサーが必要 | 内蔵（GUI のみ） | **ネイティブ AST と正規表現による JS/TS（`cc_analyze_code`）** |
-| **2. 安全な構造編集プレビュー** | なし（無条件上書き） | 高リスク（`sed`/`awk`） | クラウドゲートウェイに依存 | 対話型ダイアログ | **プレビュー安全な差分（`mode: "preview"`）** |
-| **3. 変更前の必須バックアップ** | なし | 手動スクリプト | なし | ローカル履歴（詳細不明） | **`.bak` を自動作成（`INV-BAK-04`）** |
-| **4. ランタイムインポート診断** | なし | 直接実行は危険 | なし | 部分対応 / 静的分析のみ | **隔離サブプロセスとタイムアウト（`INV-ISOL-05`）** |
-| **5. 文字コードと文字化けの復元** | なし | 不安定な `iconv` 呼び出し | なし | 基本的なエンコーディング切り替え | **27 種類以上の文字化け、70 種類以上のウムラウト（`cc_fix_encoding`）** |
-| **6. 汎用形式変換** | なし | 複数のばらばらな CLI ツール | SaaS 変換 API | 複数プラグインが必要 | **7 形式を損失なく変換（`JSON/YAML/TOML/XML/TOON`）** |
-| **7. 差分エンジンと正規表現ワークベンチ** | なし | 基本的な `diff`/`grep` | なし | GUI パネルのみ | **LCS unified diff とグループ/置換対応の正規表現** |
-| **8. ローカル優先とゼロ外部送信** | ホスト環境に依存 | ローカル | クラウド送信 / テレメトリ | 多くはクラウドに接続 | **100% オフラインの stdio JSON-RPC（`INV-LOCAL-01`）** |
-| **9. 多言語（i18n）サポート** | 英語のみ | なし | 英語のみ | 言語パック | ツールの出力メッセージと診断メッセージは実行時に 11 言語に対応し、`cc_set_language` で切り替えられます。 |
-| **10. レジストリとマニフェストの整合性** | 最小限 | なし | 独自仕様 | マーケットプレイス固有 | **npm、Glama、Smithery、MCP Registry、`llms.txt`** |
+| 項目 / 機能 | ellmos CodeCommander MCP |
+| :--- | :--- |
+| **1. AST コードインテリジェンス** | **ネイティブ AST と正規表現による JS/TS（`cc_analyze_code`）** |
+| **2. 安全な構造編集プレビュー** | **プレビュー安全な差分（`mode: "preview"`）** |
+| **3. 変更前の必須バックアップ** | **`.bak` を自動作成（`INV-BAK-04`）** |
+| **4. ランタイムインポート診断** | **隔離サブプロセスとタイムアウト（`INV-ISOL-05`）** |
+| **5. 文字コードと文字化けの復元** | **27 種類以上の文字化け、70 種類以上のウムラウト（`cc_fix_encoding`）** |
+| **6. 汎用形式変換** | **7 形式を損失なく変換（`JSON/YAML/TOML/XML/TOON`）** |
+| **7. 差分エンジンと正規表現ワークベンチ** | **LCS unified diff とグループ/置換対応の正規表現** |
+| **8. ローカル優先とゼロ外部送信** | **100% オフラインの stdio JSON-RPC（`INV-LOCAL-01`）** |
+| **9. 多言語（i18n）サポート** | ツールの出力メッセージと診断メッセージは実行時に 11 言語に対応し、`cc_set_language` で切り替えられます。 |
+| **10. レジストリとマニフェストの整合性** | **npm、Glama、Smithery、MCP Registry、`llms.txt`** |
 
 ---
 
@@ -182,7 +175,7 @@ CodeCommander MCP は、最新の自律型 AI コーディング、ローカル�
 |  - Zero-Egress Network Isolation: 100% Offline Local Operation, Zero Sockets, Zero Cloud Telemetry (INV-LOCAL-01)|
 |  - Unprivileged User Mode: Standard RunAsInvoker Execution; Zero Root/Administrator Elevation (INV-SEC-02)  |
 |  - Supply Chain & License Hygiene: Zero Copyleft, 100% Permissive Open Source Stack (MIT, BSD, Apache)       |
-|  - Vulnerability Remediation SLA: 48h Response, 5-Day Triage & 30-Day Patch Commitment (INV-SLA-10)          |
+|  - Vulnerability Remediation SLA: 48h Response, 5-Day Triage & 30-Day Patch Goal (INV-SLA-10)                |
 +==============================================================================================================+
 ```
 
@@ -290,7 +283,7 @@ sequenceDiagram
 | `INV-ENC-07` | 非破壊の文字コード修復 | 修復後のテキストでは、27 種類以上の文字化けと 70 種類以上のドイツ語ウムラウトを復元し、情報損失やバイナリ破損を防ぎます。 |
 | `INV-FMT-08` | 形式間の互換性 | JSON、CSV、INI、YAML、TOML、XML、TOON 間でスキーマを保持した損失のない変換を行います。 |
 | `INV-I18N-09` | ランタイム多言語 | `cc_set_language` で 11 言語のツール出力・診断メッセージを切り替え、`cc_get_language` で現在のコードを確認できます。 |
-| `INV-SLA-10` | 48 時間のセキュリティ応答 SLA | Ubuntu、Windows、macOS の Node 20、22、24 で検証済み。公開の 48 時間以内の初回応答 / 5 日以内のトリアージを約束します。 |
+| `INV-SLA-10` | 48 時間のセキュリティ応答 SLA | Ubuntu、Windows、macOS の Node 20、22、24 で検証済み。公開の 48 時間以内の初回応答 / 5 日以内のトリアージを目標とします。 |
 
 ---
 

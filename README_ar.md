@@ -14,18 +14,13 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![npm version](https://img.shields.io/npm/v/ellmos-codecommander-mcp.svg)](https://www.npmjs.com/package/ellmos-codecommander-mcp)
 [![CI Tests](https://github.com/open201miles/codecommander-mcp/actions/workflows/tests.yml/badge.svg)](https://github.com/open201miles/codecommander-mcp/actions/workflows/tests.yml)
-[![Tests](https://img.shields.io/badge/tests-322%20passed%20%7C%20100%25-brightgreen.svg)](https://github.com/open201miles/codecommander-mcp)
 [![Node.js](https://img.shields.io/badge/node-%3E%3D20-brightgreen.svg)](https://nodejs.org/)
 [![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey.svg)](https://nodejs.org/)
-[![Privacy](https://img.shields.io/badge/Privacy-100%25%20Offline%20%7C%20Zero--Egress-success.svg)](SECURITY.md)
 [![Security](https://img.shields.io/badge/Security-Local--First%20%7C%20Preview--Safe-blue.svg)](SECURITY.md)
 [![Security: RunAsInvoker](https://img.shields.io/badge/Security-RunAsInvoker-blue.svg)](SECURITY.md)
 [![Security SLA](https://img.shields.io/badge/security-48h%20Response%20%7C%205d%20Triage-blue.svg)](SECURITY.md)
 [![Contributing](https://img.shields.io/badge/Contributing-Guidelines-blue.svg)](CONTRIBUTING.md)
-[![Third-Party Audited](https://img.shields.io/badge/third--party-audited-success.svg)](THIRD_PARTY_LICENSES.md)
-[![Marketing Log](https://img.shields.io/badge/marketing-audited-blueviolet.svg)](MARKETING-LOG.txt)
 [![Attribution: NOTICE](https://img.shields.io/badge/Attribution-NOTICE-blue.svg)](NOTICE)
-[![Verified: 2026-10-09](https://img.shields.io/badge/Verified-2026--11--01-success.svg)](CHANGELOG.md)
 [![Ecosystem](https://img.shields.io/badge/ellmos--ai-Ecosystem-blue.svg)](https://github.com/ellmos-ai)
 [![Umbrella](https://img.shields.io/badge/open--bricks-Umbrella-purple.svg)](https://github.com/open-bricks)
 [![LLM Indexing](https://img.shields.io/badge/LLM--Ready-llms.txt-blue.svg)](llms.txt)
@@ -45,7 +40,7 @@
 
 1. [نظرة عامة وأبرز الميزات](#sec-01)
 2. [الفئات المستهدفة وسهولة الاكتشاف](#sec-02)
-3. [مصفوفة مقارنة بالبدائل](#sec-03)
+3. [الخصائص في لمحة](#sec-03)
 4. [البنية ونظرة عامة على النظام](#sec-04)
 5. [دورة التحرير البنيوي الآمن](#sec-05)
 6. [الحوكمة وثوابت وقت التشغيل](#sec-06)
@@ -126,22 +121,20 @@
 ---
 
 <a id="sec-03"></a><a id="3-comparative-matrix-vs-alternatives"></a><a id="comparative-matrix-vs-alternatives"></a><a id="vergleichsmatrix-gegenueber-alternativen"></a>
-## 3. مصفوفة مقارنة بالبدائل
+## 3. الخصائص في لمحة
 
-يقارن الجدول التالي CodeCommander MCP بأساليب أدوات المطورين البديلة عبر 10 أبعاد تشغيلية أساسية:
-
-| البعد / القدرة | MCP ملفات عام | Shell خام / نصوص مخصصة | LLMOps سحابي ضخم | إضافات IDE تقليدية | ellmos CodeCommander MCP |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| **1. ذكاء الشيفرة AST** | لا يوجد (قراءة نص خام فقط) | يتطلب نصوص Python مخصصة | يتطلب محللاً سحابياً | مدمج (واجهة GUI فقط) | **AST أصلي وJS/TS قائم على regex (`cc_analyze_code`)** |
-| **2. معاينة آمنة للتعديل البنيوي** | لا توجد (استبدال أعمى) | مخاطر عالية (`sed`/`awk`) | يعتمد على بوابة سحابية | مربع حوار تفاعلي | **فروق آمنة مع معاينة (`mode: "preview"`)** |
-| **3. نسخ احتياطية إلزامية قبل التعديل** | لا توجد | كتابة نصوص يدوية | لا توجد | سجل محلي (غير واضح) | **إنشاء تلقائي لـ `.bak` (`INV-BAK-04`)** |
-| **4. تشخيص الاستيرادات وقت التشغيل** | لا يوجد | تنفيذ مباشر غير آمن | لا يوجد | جزئي / تحليل ساكن فقط | **عملية فرعية معزولة ومهلة زمنية (`INV-ISOL-05`)** |
-| **5. استعادة الترميز ونصوص mojibake** | لا توجد | استدعاءات `iconv` هشة | لا توجد | تبديل ترميز أساسي | **أكثر من 27 نمط mojibake و70 نمط umlaut (`cc_fix_encoding`)** |
-| **6. تحويل شامل للصيغ** | لا يوجد | أدوات CLI متعددة ومتفرقة | واجهة تحويل SaaS | إعداد إضافات متعددة | **تحويل 7 صيغ بلا فقدان (`JSON/YAML/TOML/XML/TOON`)** |
-| **7. محرك الفروق ومساحة regex** | لا يوجد | `diff`/`grep` أساسيان | لا يوجد | لوحة GUI فقط | **LCS unified diff وregex مع مجموعات/استبدال** |
-| **8. أولوية العمل المحلي وانعدام الإرسال للخارج** | يعتمد على المضيف | محلي | إرسال سحابي / قياس عن بُعد | غالباً يتصل بالسحابة | **JSON-RPC stdio يعمل دون اتصال بنسبة 100% (`INV-LOCAL-01`)** |
-| **9. دعم تعدد اللغات (i18n)** | الإنجليزية فقط | لا يوجد | الإنجليزية فقط | حزم لغات | 11 لغة لرسائل إخراج الأدوات والتشخيص وقت التشغيل، ويمكن التبديل بينها باستخدام `cc_set_language`. |
-| **10. تطابق السجلات وملفات manifest** | محدود | لا يوجد | مملوك | خاص بمتجر الإضافات | **npm وGlama وSmithery وMCP Registry و`llms.txt`** |
+| البعد / القدرة | ellmos CodeCommander MCP |
+| :--- | :--- |
+| **1. ذكاء الشيفرة AST** | **AST أصلي وJS/TS قائم على regex (`cc_analyze_code`)** |
+| **2. معاينة آمنة للتعديل البنيوي** | **فروق آمنة مع معاينة (`mode: "preview"`)** |
+| **3. نسخ احتياطية إلزامية قبل التعديل** | **إنشاء تلقائي لـ `.bak` (`INV-BAK-04`)** |
+| **4. تشخيص الاستيرادات وقت التشغيل** | **عملية فرعية معزولة ومهلة زمنية (`INV-ISOL-05`)** |
+| **5. استعادة الترميز ونصوص mojibake** | **أكثر من 27 نمط mojibake و70 نمط umlaut (`cc_fix_encoding`)** |
+| **6. تحويل شامل للصيغ** | **تحويل 7 صيغ بلا فقدان (`JSON/YAML/TOML/XML/TOON`)** |
+| **7. محرك الفروق ومساحة regex** | **LCS unified diff وregex مع مجموعات/استبدال** |
+| **8. أولوية العمل المحلي وانعدام الإرسال للخارج** | **JSON-RPC stdio يعمل دون اتصال بنسبة 100% (`INV-LOCAL-01`)** |
+| **9. دعم تعدد اللغات (i18n)** | 11 لغة لرسائل إخراج الأدوات والتشخيص وقت التشغيل، ويمكن التبديل بينها باستخدام `cc_set_language`. |
+| **10. تطابق السجلات وملفات manifest** | **npm وGlama وSmithery وMCP Registry و`llms.txt`** |
 
 ---
 
@@ -183,7 +176,7 @@
 |  - Zero-Egress Network Isolation: 100% Offline Local Operation, Zero Sockets, Zero Cloud Telemetry (INV-LOCAL-01)|
 |  - Unprivileged User Mode: Standard RunAsInvoker Execution; Zero Root/Administrator Elevation (INV-SEC-02)  |
 |  - Supply Chain & License Hygiene: Zero Copyleft, 100% Permissive Open Source Stack (MIT, BSD, Apache)       |
-|  - Vulnerability Remediation SLA: 48h Response, 5-Day Triage & 30-Day Patch Commitment (INV-SLA-10)          |
+|  - Vulnerability Remediation SLA: 48h Response, 5-Day Triage & 30-Day Patch Goal (INV-SLA-10)                |
 +==============================================================================================================+
 ```
 
@@ -291,7 +284,7 @@ sequenceDiagram
 | `INV-ENC-07` | إصلاح ترميز غير مدمّر | يعيد النص المُصلح أكثر من 27 نمط mojibake و70 نمط umlaut ألماني من دون فقدان أو إفساد البيانات الثنائية. |
 | `INV-FMT-08` | تكافؤ تبادل الصيغ | تحويل بلا فقدان بين JSON وCSV وINI وYAML وTOML وXML وTOON مع الحفاظ على المخطط. |
 | `INV-I18N-09` | تعدد اللغات وقت التشغيل | التبديل بين 11 لغة لرسائل إخراج الأدوات والتشخيص عبر `cc_set_language`؛ ويعرض `cc_get_language` الرمز النشط. |
-| `INV-SLA-10` | SLA استجابة أمنية خلال 48 ساعة | تم التحقق على Ubuntu وWindows وmacOS مع Node 20 و22 و24؛ التزام معلن برد أولي خلال 48 ساعة وفرز خلال 5 أيام. |
+| `INV-SLA-10` | SLA استجابة أمنية خلال 48 ساعة | تم التحقق على Ubuntu وWindows وmacOS مع Node 20 و22 و24؛ هدف معلن برد أولي خلال 48 ساعة وفرز خلال 5 أيام. |
 
 ---
 

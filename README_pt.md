@@ -14,18 +14,13 @@ A navegação do README lista os idiomas de documentação disponíveis. A seç�
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![npm version](https://img.shields.io/npm/v/ellmos-codecommander-mcp.svg)](https://www.npmjs.com/package/ellmos-codecommander-mcp)
 [![CI Tests](https://github.com/open201miles/codecommander-mcp/actions/workflows/tests.yml/badge.svg)](https://github.com/open201miles/codecommander-mcp/actions/workflows/tests.yml)
-[![Tests](https://img.shields.io/badge/tests-322%20passed%20%7C%20100%25-brightgreen.svg)](https://github.com/open201miles/codecommander-mcp)
 [![Node.js](https://img.shields.io/badge/node-%3E%3D20-brightgreen.svg)](https://nodejs.org/)
 [![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey.svg)](https://nodejs.org/)
-[![Privacy](https://img.shields.io/badge/Privacy-100%25%20Offline%20%7C%20Zero--Egress-success.svg)](SECURITY.md)
 [![Security](https://img.shields.io/badge/Security-Local--First%20%7C%20Preview--Safe-blue.svg)](SECURITY.md)
 [![Security: RunAsInvoker](https://img.shields.io/badge/Security-RunAsInvoker-blue.svg)](SECURITY.md)
 [![Security SLA](https://img.shields.io/badge/security-48h%20Response%20%7C%205d%20Triage-blue.svg)](SECURITY.md)
 [![Contributing](https://img.shields.io/badge/Contributing-Guidelines-blue.svg)](CONTRIBUTING.md)
-[![Third-Party Audited](https://img.shields.io/badge/third--party-audited-success.svg)](THIRD_PARTY_LICENSES.md)
-[![Marketing Log](https://img.shields.io/badge/marketing-audited-blueviolet.svg)](MARKETING-LOG.txt)
 [![Attribution: NOTICE](https://img.shields.io/badge/Attribution-NOTICE-blue.svg)](NOTICE)
-[![Verified: 2026-10-09](https://img.shields.io/badge/Verified-2026--11--01-success.svg)](CHANGELOG.md)
 [![Ecosystem](https://img.shields.io/badge/ellmos--ai-Ecosystem-blue.svg)](https://github.com/ellmos-ai)
 [![Umbrella](https://img.shields.io/badge/open--bricks-Umbrella-purple.svg)](https://github.com/open-bricks)
 [![LLM Indexing](https://img.shields.io/badge/LLM--Ready-llms.txt-blue.svg)](llms.txt)
@@ -45,7 +40,7 @@ Um **servidor Model Context Protocol (MCP)** voltado a desenvolvedores, que ofer
 
 1. [Visão geral e destaques](#sec-01)
 2. [Perfis de público-alvo e descoberta](#sec-02)
-3. [Matriz comparativa de alternativas](#sec-03)
+3. [Características em resumo](#sec-03)
 4. [Arquitetura e visão geral do sistema](#sec-04)
 5. [Ciclo de edição estrutural segura](#sec-05)
 6. [Governança e invariantes de execução](#sec-06)
@@ -124,22 +119,20 @@ O CodeCommander MCP foi criado para resolver os principais obstáculos da progra
 ---
 
 <a id="sec-03"></a><a id="3-comparative-matrix-vs-alternatives"></a><a id="comparative-matrix-vs-alternatives"></a><a id="vergleichsmatrix-gegenueber-alternativen"></a>
-## 3. Matriz comparativa de alternativas
+## 3. Características em resumo
 
-A tabela abaixo compara o CodeCommander MCP com outras opções de ferramentas para desenvolvedores em 10 dimensões operacionais principais:
-
-| Dimensão / capacidade | MCP de arquivos genérico | Raw Shell / scripts separados | LLMOps pesadas na nuvem | Plugin tradicional de IDE | ellmos CodeCommander MCP |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| **1. Inteligência de código AST** | Não (apenas leitura de texto bruto) | Exige scripts Python personalizados | Exige parser na nuvem | Integrado (somente GUI) | **AST nativo e JS/TS baseado em regex (`cc_analyze_code`)** |
-| **2. Prévia segura de edição estrutural** | Não (sobrescrita direta) | Alto risco (`sed`/`awk`) | Depende do gateway na nuvem | Diálogo interativo | **Diff com prévia segura (`mode: "preview"`)** |
-| **3. Backup obrigatório antes de alterações** | Não | Script manual | Não | Histórico local (ambíguo) | **Criação automática de `.bak` (`INV-BAK-04`)** |
-| **4. Diagnóstico de imports em tempo de execução** | Não | Execução direta insegura | Não | Parcial / apenas análise estática | **Subprocesso isolado com limite de tempo (`INV-ISOL-05`)** |
-| **5. Correção de codificação e mojibake** | Não | Chamada `iconv` menos confiável | Não | Seleção básica de codificação | **Mais de 27 padrões de mojibake e mais de 70 de umlaut (`cc_fix_encoding`)** |
-| **6. Conversão universal de formatos** | Não | Várias ferramentas de CLI distintas | API de conversão SaaS | Várias configurações de plugins | **Conversão sem perda entre 7 formatos (`JSON/YAML/TOML/XML/TOON`)** |
-| **7. Mecanismo de diff e bancada de regex** | Não | `diff`/`grep` básico | Não | Apenas painel de GUI | **Diff unificado LCS e regex com grupos/substituições** |
-| **8. Local-first e nenhuma saída de dados** | Depende do host | Local | Saída de dados / telemetria na nuvem | Frequentemente conectado à nuvem | **JSON-RPC stdio 100% offline (`INV-LOCAL-01`)** |
-| **9. Suporte multilíngue (i18n)** | Somente inglês | Não | Somente inglês | Pacotes de idioma | 11 idiomas para mensagens de saída e diagnóstico das ferramentas em tempo de execução, com troca por `cc_set_language`. |
-| **10. Paridade de registro e manifesto** | Mínima | Não | Proprietária | Específica do marketplace | **npm, Glama, Smithery, MCP Registry, `llms.txt`** |
+| Dimensão / capacidade | ellmos CodeCommander MCP |
+| :--- | :--- |
+| **1. Inteligência de código AST** | **AST nativo e JS/TS baseado em regex (`cc_analyze_code`)** |
+| **2. Prévia segura de edição estrutural** | **Diff com prévia segura (`mode: "preview"`)** |
+| **3. Backup obrigatório antes de alterações** | **Criação automática de `.bak` (`INV-BAK-04`)** |
+| **4. Diagnóstico de imports em tempo de execução** | **Subprocesso isolado com limite de tempo (`INV-ISOL-05`)** |
+| **5. Correção de codificação e mojibake** | **Mais de 27 padrões de mojibake e mais de 70 de umlaut (`cc_fix_encoding`)** |
+| **6. Conversão universal de formatos** | **Conversão sem perda entre 7 formatos (`JSON/YAML/TOML/XML/TOON`)** |
+| **7. Mecanismo de diff e bancada de regex** | **Diff unificado LCS e regex com grupos/substituições** |
+| **8. Local-first e nenhuma saída de dados** | **JSON-RPC stdio 100% offline (`INV-LOCAL-01`)** |
+| **9. Suporte multilíngue (i18n)** | 11 idiomas para mensagens de saída e diagnóstico das ferramentas em tempo de execução, com troca por `cc_set_language`. |
+| **10. Paridade de registro e manifesto** | **npm, Glama, Smithery, MCP Registry, `llms.txt`** |
 
 ---
 
@@ -181,7 +174,7 @@ A tabela abaixo compara o CodeCommander MCP com outras opções de ferramentas p
 |  - Zero-Egress Network Isolation: 100% Offline Local Operation, Zero Sockets, Zero Cloud Telemetry (INV-LOCAL-01)|
 |  - Unprivileged User Mode: Standard RunAsInvoker Execution; Zero Root/Administrator Elevation (INV-SEC-02)  |
 |  - Supply Chain & License Hygiene: Zero Copyleft, 100% Permissive Open Source Stack (MIT, BSD, Apache)       |
-|  - Vulnerability Remediation SLA: 48h Response, 5-Day Triage & 30-Day Patch Commitment (INV-SLA-10)          |
+|  - Vulnerability Remediation SLA: 48h Response, 5-Day Triage & 30-Day Patch Goal (INV-SLA-10)                |
 +==============================================================================================================+
 ```
 
@@ -289,7 +282,7 @@ sequenceDiagram
 | `INV-ENC-07` | Correção de codificação não destrutiva | O texto corrigido restaura mais de 27 padrões de mojibake e mais de 70 padrões de umlaut alemão sem perda de dados nem dano binário. |
 | `INV-FMT-08` | Intercâmbio de formatos sem perda | Conversões sem perda entre JSON, CSV, INI, YAML, TOML, XML e TOON, preservando o esquema. |
 | `INV-I18N-09` | Multilinguismo em execução | Alternância entre 11 idiomas para mensagens de saída e diagnóstico das ferramentas por `cc_set_language`; `cc_get_language` informa o código ativo. |
-| `INV-SLA-10` | SLA de resposta de segurança em 48 horas | Verificado no Ubuntu, Windows e macOS com Node 20, 22 e 24; compromisso público de primeira resposta em 48 horas e triagem em 5 dias. |
+| `INV-SLA-10` | SLA de resposta de segurança em 48 horas | Verificado no Ubuntu, Windows e macOS com Node 20, 22 e 24; objetivo público de primeira resposta em 48 horas e triagem em 5 dias. |
 
 ---
 

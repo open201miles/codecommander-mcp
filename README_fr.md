@@ -14,18 +14,13 @@ La navigation du README répertorie les langues de documentation disponibles. La
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![npm version](https://img.shields.io/npm/v/ellmos-codecommander-mcp.svg)](https://www.npmjs.com/package/ellmos-codecommander-mcp)
 [![CI Tests](https://github.com/open201miles/codecommander-mcp/actions/workflows/tests.yml/badge.svg)](https://github.com/open201miles/codecommander-mcp/actions/workflows/tests.yml)
-[![Tests](https://img.shields.io/badge/tests-322%20passed%20%7C%20100%25-brightgreen.svg)](https://github.com/open201miles/codecommander-mcp)
 [![Node.js](https://img.shields.io/badge/node-%3E%3D20-brightgreen.svg)](https://nodejs.org/)
 [![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey.svg)](https://nodejs.org/)
-[![Privacy](https://img.shields.io/badge/Privacy-100%25%20Offline%20%7C%20Zero--Egress-success.svg)](SECURITY.md)
 [![Security](https://img.shields.io/badge/Security-Local--First%20%7C%20Preview--Safe-blue.svg)](SECURITY.md)
 [![Security: RunAsInvoker](https://img.shields.io/badge/Security-RunAsInvoker-blue.svg)](SECURITY.md)
 [![Security SLA](https://img.shields.io/badge/security-48h%20Response%20%7C%205d%20Triage-blue.svg)](SECURITY.md)
 [![Contributing](https://img.shields.io/badge/Contributing-Guidelines-blue.svg)](CONTRIBUTING.md)
-[![Third-Party Audited](https://img.shields.io/badge/third--party-audited-success.svg)](THIRD_PARTY_LICENSES.md)
-[![Marketing Log](https://img.shields.io/badge/marketing-audited-blueviolet.svg)](MARKETING-LOG.txt)
 [![Attribution: NOTICE](https://img.shields.io/badge/Attribution-NOTICE-blue.svg)](NOTICE)
-[![Verified: 2026-10-09](https://img.shields.io/badge/Verified-2026--11--01-success.svg)](CHANGELOG.md)
 [![Ecosystem](https://img.shields.io/badge/ellmos--ai-Ecosystem-blue.svg)](https://github.com/ellmos-ai)
 [![Umbrella](https://img.shields.io/badge/open--bricks-Umbrella-purple.svg)](https://github.com/open-bricks)
 [![LLM Indexing](https://img.shields.io/badge/LLM--Ready-llms.txt-blue.svg)](llms.txt)
@@ -45,7 +40,7 @@ Un **serveur Model Context Protocol (MCP)** destiné aux développeurs, qui appo
 
 1. [Vue d’ensemble et points forts](#sec-01)
 2. [Personas cibles et découvrabilité](#sec-02)
-3. [Matrice comparative des solutions alternatives](#sec-03)
+3. [Caractéristiques en bref](#sec-03)
 4. [Architecture et aperçu du système](#sec-04)
 5. [Cycle de modification structurelle sécurisé](#sec-05)
 6. [Gouvernance et invariants à l’exécution](#sec-06)
@@ -126,22 +121,20 @@ CodeCommander MCP vise à résoudre les principaux goulets d’étranglement du 
 ---
 
 <a id="sec-03"></a><a id="3-comparative-matrix-vs-alternatives"></a><a id="comparative-matrix-vs-alternatives"></a><a id="vergleichsmatrix-gegenueber-alternativen"></a>
-## 3. Matrice comparative des solutions alternatives
+## 3. Caractéristiques en bref
 
-Le tableau suivant compare CodeCommander MCP à d’autres approches d’outillage pour développeurs selon 10 dimensions opérationnelles essentielles :
-
-| Dimension / capacité | MCP de fichiers générique | Shell brut / scripts ad hoc | LLMOps cloud lourd | Plugins IDE traditionnels | ellmos CodeCommander MCP |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| **1. Intelligence de code AST** | Aucune (lecture de texte brut) | Nécessite des scripts Python personnalisés | Parseur cloud requis | Intégrée (GUI uniquement) | **AST natif et JS/TS par regex (`cc_analyze_code`)** |
-| **2. Aperçu sûr des modifications structurelles** | Aucun (écrasement à l’aveugle) | Risque élevé (`sed`/`awk`) | Dépend d’une passerelle cloud | Boîte de dialogue interactive | **Diffs sûrs avec aperçu (`mode: "preview"`)** |
-| **3. Sauvegardes obligatoires avant modification** | Aucune | Scripting manuel | Aucune | Historique local (opaque) | **Création automatique de `.bak` (`INV-BAK-04`)** |
-| **4. Diagnostic des imports à l’exécution** | Aucun | Exécution directe risquée | Aucun | Partiel / statique uniquement | **Sous-processus isolé avec délai d’expiration (`INV-ISOL-05`)** |
-| **5. Récupération de l’encodage et du mojibake** | Aucune | Appels `iconv` fragiles | Aucune | Changement d’encodage basique | **Plus de 27 motifs de mojibake et 70 motifs de trémas (`cc_fix_encoding`)** |
-| **6. Conversion universelle de formats** | Aucune | Plusieurs outils CLI disparates | API de conversion SaaS | Configuration de plusieurs plugins | **7 formats convertis sans perte (`JSON/YAML/TOML/XML/TOON`)** |
-| **7. Moteur de diff et atelier regex** | Aucun | `diff`/`grep` basiques | Aucun | Panneau GUI uniquement | **LCS unified diff et regex avec groupes/remplacement** |
-| **8. Priorité au local et zéro sortie réseau** | Dépend de l’hôte | Local | Sortie cloud / télémétrie | Connexion cloud fréquente | **JSON-RPC stdio 100 % hors ligne (`INV-LOCAL-01`)** |
-| **9. Prise en charge multilingue (i18n)** | Anglais uniquement | Aucune | Anglais uniquement | Packs linguistiques | 11 langues pour les messages de sortie et de diagnostic des outils à l’exécution, modifiables avec `cc_set_language`. |
-| **10. Parité des registres et des manifestes** | Minimale | Aucune | Propriétaire | Propre à chaque marketplace | **npm, Glama, Smithery, MCP Registry, `llms.txt`** |
+| Dimension / capacité | ellmos CodeCommander MCP |
+| :--- | :--- |
+| **1. Intelligence de code AST** | **AST natif et JS/TS par regex (`cc_analyze_code`)** |
+| **2. Aperçu sûr des modifications structurelles** | **Diffs sûrs avec aperçu (`mode: "preview"`)** |
+| **3. Sauvegardes obligatoires avant modification** | **Création automatique de `.bak` (`INV-BAK-04`)** |
+| **4. Diagnostic des imports à l’exécution** | **Sous-processus isolé avec délai d’expiration (`INV-ISOL-05`)** |
+| **5. Récupération de l’encodage et du mojibake** | **Plus de 27 motifs de mojibake et 70 motifs de trémas (`cc_fix_encoding`)** |
+| **6. Conversion universelle de formats** | **7 formats convertis sans perte (`JSON/YAML/TOML/XML/TOON`)** |
+| **7. Moteur de diff et atelier regex** | **LCS unified diff et regex avec groupes/remplacement** |
+| **8. Priorité au local et zéro sortie réseau** | **JSON-RPC stdio 100 % hors ligne (`INV-LOCAL-01`)** |
+| **9. Prise en charge multilingue (i18n)** | 11 langues pour les messages de sortie et de diagnostic des outils à l’exécution, modifiables avec `cc_set_language`. |
+| **10. Parité des registres et des manifestes** | **npm, Glama, Smithery, MCP Registry, `llms.txt`** |
 
 ---
 
@@ -183,7 +176,7 @@ Le tableau suivant compare CodeCommander MCP à d’autres approches d’outilla
 |  - Zero-Egress Network Isolation: 100% Offline Local Operation, Zero Sockets, Zero Cloud Telemetry (INV-LOCAL-01)|
 |  - Unprivileged User Mode: Standard RunAsInvoker Execution; Zero Root/Administrator Elevation (INV-SEC-02)  |
 |  - Supply Chain & License Hygiene: Zero Copyleft, 100% Permissive Open Source Stack (MIT, BSD, Apache)       |
-|  - Vulnerability Remediation SLA: 48h Response, 5-Day Triage & 30-Day Patch Commitment (INV-SLA-10)          |
+|  - Vulnerability Remediation SLA: 48h Response, 5-Day Triage & 30-Day Patch Goal (INV-SLA-10)                |
 +==============================================================================================================+
 ```
 
@@ -291,7 +284,7 @@ sequenceDiagram
 | `INV-ENC-07` | Réparation non destructive de l’encodage | Le texte réparé restaure plus de 27 motifs de mojibake et 70 motifs de trémas allemands sans perte ni corruption binaire. |
 | `INV-FMT-08` | Interopérabilité des formats | Conversion sans perte entre JSON, CSV, INI, YAML, TOML, XML et TOON, avec préservation du schéma. |
 | `INV-I18N-09` | Multilingue à l’exécution | Changement entre 11 langues pour les messages de sortie et de diagnostic des outils avec `cc_set_language` ; `cc_get_language` indique le code actif. |
-| `INV-SLA-10` | SLA de réponse sécurité sous 48 h | Vérifié sur Ubuntu, Windows et macOS avec Node 20, 22 et 24 ; engagement public d’une première réponse sous 48 h et d’un triage sous 5 jours. |
+| `INV-SLA-10` | SLA de réponse sécurité sous 48 h | Vérifié sur Ubuntu, Windows et macOS avec Node 20, 22 et 24 ; objectif public d’une première réponse sous 48 h et d’un triage sous 5 jours. |
 
 ---
 

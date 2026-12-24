@@ -14,18 +14,13 @@ La navegación del README enumera los idiomas de documentación disponibles. La 
 [![Licencia: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Versión de npm](https://img.shields.io/npm/v/ellmos-codecommander-mcp.svg)](https://www.npmjs.com/package/ellmos-codecommander-mcp)
 [![Pruebas de CI](https://github.com/open201miles/codecommander-mcp/actions/workflows/tests.yml/badge.svg)](https://github.com/open201miles/codecommander-mcp/actions/workflows/tests.yml)
-[![Pruebas](https://img.shields.io/badge/tests-322%20passed%20%7C%20100%25-brightgreen.svg)](https://github.com/open201miles/codecommander-mcp)
 [![Node.js](https://img.shields.io/badge/node-%3E%3D20-brightgreen.svg)](https://nodejs.org/)
 [![Plataforma](https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey.svg)](https://nodejs.org/)
-[![Privacidad](https://img.shields.io/badge/Privacy-100%25%20Offline%20%7C%20Zero--Egress-success.svg)](SECURITY.md)
 [![Seguridad](https://img.shields.io/badge/Security-Local--First%20%7C%20Preview--Safe-blue.svg)](SECURITY.md)
 [![Seguridad: RunAsInvoker](https://img.shields.io/badge/Security-RunAsInvoker-blue.svg)](SECURITY.md)
 [![SLA de seguridad](https://img.shields.io/badge/security-48h%20Response%20%7C%205d%20Triage-blue.svg)](SECURITY.md)
 [![Contribuciones](https://img.shields.io/badge/Contributing-Guidelines-blue.svg)](CONTRIBUTING.md)
-[![Auditoría de terceros](https://img.shields.io/badge/third--party-audited-success.svg)](THIRD_PARTY_LICENSES.md)
-[![Registro de marketing](https://img.shields.io/badge/marketing-audited-blueviolet.svg)](MARKETING-LOG.txt)
 [![Atribución: NOTICE](https://img.shields.io/badge/Attribution-NOTICE-blue.svg)](NOTICE)
-[![Verificado: 2026-10-09](https://img.shields.io/badge/Verified-2026--11--01-success.svg)](CHANGELOG.md)
 [![Ecosistema](https://img.shields.io/badge/ellmos--ai-Ecosystem-blue.svg)](https://github.com/ellmos-ai)
 [![Organización paraguas](https://img.shields.io/badge/open--bricks-Umbrella-purple.svg)](https://github.com/open-bricks)
 [![Indexación para LLM](https://img.shields.io/badge/LLM--Ready-llms.txt-blue.svg)](llms.txt)
@@ -45,7 +40,7 @@ Servidor **Model Context Protocol (MCP)** orientado a desarrolladores que propor
 
 1. [Descripción general y aspectos destacados](#sec-01)
 2. [Perfiles objetivo y visibilidad](#sec-02)
-3. [Matriz comparativa frente a alternativas](#sec-03)
+3. [Características de un vistazo](#sec-03)
 4. [Arquitectura y descripción general del sistema](#sec-04)
 5. [Ciclo de vida de la edición estructural segura](#sec-05)
 6. [Gobernanza e invariantes de ejecución](#sec-06)
@@ -110,39 +105,23 @@ CodeCommander MCP está diseñado para abordar obstáculos clave de la programac
   - **Problema:** Manifiestos de directorio fragmentados, falta de divulgación de licencias de terceros y ausencia de contexto de indexación legible por máquinas para agentes de IA.
   - **Solución:** Paridad total de manifiestos entre `package.json`, `server.json`, `glama.json`, `smithery.yaml` y `llms.txt`, verificada mediante pruebas de contrato automatizadas y una auditoría completa de licencias de código abierto (`THIRD_PARTY_LICENSES.md`).
 
-### Consultas de búsqueda de alta intención (SEO y visibilidad)
-
-- `mcp code analysis server`
-- `model context protocol python ast tools`
-- `mcp server codecommander`
-- `python structural edit mcp`
-- `claude code developer mcp server`
-- `mcp json repair and encoding fix`
-- `local-first mcp tools for coding`
-- `mcp python runtime import diagnose`
-- `format converter mcp json yaml toml toon`
-- `offline code intelligence mcp server`
-
 ---
 
 <a id="sec-03"></a><a id="3-comparative-matrix-vs-alternatives"></a><a id="comparative-matrix-vs-alternatives"></a><a id="vergleichsmatrix-gegenueber-alternativen"></a>
-## 3. Matriz comparativa frente a alternativas
+## 3. Características de un vistazo
 
-La siguiente matriz compara CodeCommander MCP con otros enfoques de herramientas para desarrolladores en 10 dimensiones operativas críticas:
-
-
-| Dimensión / capacidad | MCP genérico de archivos | Shell sin procesar / scripts ad hoc | LLMOps en la nube de gran escala | Complementos tradicionales de IDE | ellmos CodeCommander MCP |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| **1. Inteligencia de código AST** | Ninguna (lecturas de texto sin procesar) | Requiere scripts de Python personalizados | Requiere un analizador en la nube | Integrada (solo GUI) | **AST nativo y expresiones regulares para JS/TS (`cc_analyze_code`)** |
-| **2. Vista previa segura de ediciones estructurales** | Ninguna (sobrescritura a ciegas) | Riesgo alto (`sed`/`awk`) | Depende de una pasarela en la nube | Diálogo interactivo | **Diferencias seguras con vista previa (`mode: "preview"`)** |
-| **3. Copias de seguridad obligatorias antes de modificar** | Ninguna | Scripts manuales | Ninguna | Historial local (opaco) | **Creación automática de `.bak` (`INV-BAK-04`)** |
-| **4. Diagnóstico de importaciones en tiempo de ejecución** | Ninguno | Ejecución directa no segura | Ninguno | Parcial / solo estático | **Subproceso aislado + límite de tiempo (`INV-ISOL-05`)** |
-| **5. Recuperación de codificación y mojibake** | Ninguna | Llamadas frágiles a `iconv` | Ninguna | Cambio básico de codificación | **Más de 27 patrones de mojibake y 70 de umlauts (`cc_fix_encoding`)** |
-| **6. Conversión universal de formatos** | Ninguna | Varias herramientas CLI distintas | API de conversión SaaS | Configuración de varios complementos | **Conversión sin pérdida de 7 formatos (`JSON/YAML/TOML/XML/TOON`)** |
-| **7. Motor de diferencias y banco de pruebas de expresiones regulares** | Ninguno | `diff`/`grep` básicos | Ninguno | Solo panel gráfico | **Diferencias unificadas LCS y expresiones regulares con grupos y reemplazo** |
-| **8. Prioridad local y salida de red cero** | Depende del host | Local | Salida de datos / telemetría en la nube | A menudo se conecta a la nube | **JSON-RPC stdio 100 % sin conexión (`INV-LOCAL-01`)** |
-| **9. Compatibilidad multilingüe (i18n)** | Solo inglés | Ninguna | Solo inglés | Paquetes de idiomas | 11 idiomas para los mensajes de salida y diagnóstico de las herramientas en tiempo de ejecución; se cambian con `cc_set_language`. |
-| **10. Paridad de registros y manifiestos** | Mínima | Ninguna | Propietaria | Específica del marketplace | **npm, Glama, Smithery, registro MCP, `llms.txt`** |
+| Dimensión / capacidad | ellmos CodeCommander MCP |
+| :--- | :--- |
+| **1. Inteligencia de código AST** | **AST nativo y expresiones regulares para JS/TS (`cc_analyze_code`)** |
+| **2. Vista previa segura de ediciones estructurales** | **Diferencias seguras con vista previa (`mode: "preview"`)** |
+| **3. Copias de seguridad obligatorias antes de modificar** | **Creación automática de `.bak` (`INV-BAK-04`)** |
+| **4. Diagnóstico de importaciones en tiempo de ejecución** | **Subproceso aislado + límite de tiempo (`INV-ISOL-05`)** |
+| **5. Recuperación de codificación y mojibake** | **Más de 27 patrones de mojibake y 70 de umlauts (`cc_fix_encoding`)** |
+| **6. Conversión universal de formatos** | **Conversión sin pérdida de 7 formatos (`JSON/YAML/TOML/XML/TOON`)** |
+| **7. Motor de diferencias y banco de pruebas de expresiones regulares** | **Diferencias unificadas LCS y expresiones regulares con grupos y reemplazo** |
+| **8. Prioridad local y salida de red cero** | **JSON-RPC stdio 100 % sin conexión (`INV-LOCAL-01`)** |
+| **9. Compatibilidad multilingüe (i18n)** | 11 idiomas para los mensajes de salida y diagnóstico de las herramientas en tiempo de ejecución; se cambian con `cc_set_language`. |
+| **10. Paridad de registros y manifiestos** | **npm, Glama, Smithery, registro MCP, `llms.txt`** |
 
 ---
 
@@ -184,7 +163,7 @@ La siguiente matriz compara CodeCommander MCP con otros enfoques de herramientas
 |  - Zero-Egress Network Isolation: 100% Offline Local Operation, Zero Sockets, Zero Cloud Telemetry (INV-LOCAL-01)|
 |  - Unprivileged User Mode: Standard RunAsInvoker Execution; Zero Root/Administrator Elevation (INV-SEC-02)  |
 |  - Supply Chain & License Hygiene: Zero Copyleft, 100% Permissive Open Source Stack (MIT, BSD, Apache)       |
-|  - Vulnerability Remediation SLA: 48h Response, 5-Day Triage & 30-Day Patch Commitment (INV-SLA-10)          |
+|  - Vulnerability Remediation SLA: 48h Response, 5-Day Triage & 30-Day Patch Goal (INV-SLA-10)                |
 +==============================================================================================================+
 ```
 
@@ -292,7 +271,7 @@ sequenceDiagram
 | `INV-ENC-07` | Codificación no destructiva | El texto reparado recupera más de 27 patrones de mojibake y 70 de umlauts alemanes sin pérdidas ni daños binarios. |
 | `INV-FMT-08` | Paridad de intercambio de formatos | Conversión sin pérdida entre JSON, CSV, INI, YAML, TOML, XML y TOON, preservando el esquema. |
 | `INV-I18N-09` | Multilingüismo en tiempo de ejecución | Cambiar entre los 11 idiomas de los mensajes de salida y diagnóstico de las herramientas con `cc_set_language`; `cc_get_language` indica el código activo. |
-| `INV-SLA-10` | SLA de respuesta de seguridad de 48 h | Verificado en Ubuntu, Windows y macOS con Node 20, 22 y 24, con el compromiso público de responder en 48 h y clasificar en 5 días. |
+| `INV-SLA-10` | SLA de respuesta de seguridad de 48 h | Verificado en Ubuntu, Windows y macOS con Node 20, 22 y 24, con el objetivo público de responder en 48 h y clasificar en 5 días. |
 
 ---
 
