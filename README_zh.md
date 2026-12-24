@@ -591,7 +591,7 @@ npm run test:all          # Run full QA pipeline (build + vitest + integration +
 
 使用风险由使用者自行承担。不承诺维护或可用性，也不保证无错误或适用于某一特定用途。
 
-安全事件和漏洞通过 [GitHub Private Vulnerability Reporting](https://github.com/open201miles/codecommander-mcp/security/advisories/new) 私密受理；目标（非合同目标）为 **48 小时** 内响应，并在 5 个工作日内完成分诊。
+安全事件和漏洞通过 [GitHub Private Vulnerability Reporting](https://github.com/open201miles/codecommander-mcp/security/advisories/new) 私密受理；目标（非合同承诺）为 **48 小时** 内响应，并在 5 个工作日内完成分诊。
 
 *本项目是德国法律（《德国民法典》第 516 条及以下条款）规定的免费开源赠与。责任严格限于故意和重大过失（德国民法典第 521 条）。MIT 许可证免责声明作为补充适用。使用风险由使用者自行承担。不提供保证、不承诺维护，也不保证适用于特定用途。*
 
