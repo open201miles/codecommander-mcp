@@ -14,18 +14,13 @@ README নেভিগেশনে উপলভ্য নথির ভাষা 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![npm version](https://img.shields.io/npm/v/ellmos-codecommander-mcp.svg)](https://www.npmjs.com/package/ellmos-codecommander-mcp)
 [![CI Tests](https://github.com/open201miles/codecommander-mcp/actions/workflows/tests.yml/badge.svg)](https://github.com/open201miles/codecommander-mcp/actions/workflows/tests.yml)
-[![Tests](https://img.shields.io/badge/tests-322%20passed%20%7C%20100%25-brightgreen.svg)](https://github.com/open201miles/codecommander-mcp)
 [![Node.js](https://img.shields.io/badge/node-%3E%3D20-brightgreen.svg)](https://nodejs.org/)
 [![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey.svg)](https://nodejs.org/)
-[![Privacy](https://img.shields.io/badge/Privacy-100%25%20Offline%20%7C%20Zero--Egress-success.svg)](SECURITY.md)
 [![Security](https://img.shields.io/badge/Security-Local--First%20%7C%20Preview--Safe-blue.svg)](SECURITY.md)
 [![Security: RunAsInvoker](https://img.shields.io/badge/Security-RunAsInvoker-blue.svg)](SECURITY.md)
 [![Security SLA](https://img.shields.io/badge/security-48h%20Response%20%7C%205d%20Triage-blue.svg)](SECURITY.md)
 [![Contributing](https://img.shields.io/badge/Contributing-Guidelines-blue.svg)](CONTRIBUTING.md)
-[![Third-Party Audited](https://img.shields.io/badge/third--party-audited-success.svg)](THIRD_PARTY_LICENSES.md)
-[![Marketing Log](https://img.shields.io/badge/marketing-audited-blueviolet.svg)](MARKETING-LOG.txt)
 [![Attribution: NOTICE](https://img.shields.io/badge/Attribution-NOTICE-blue.svg)](NOTICE)
-[![Verified: 2026-10-09](https://img.shields.io/badge/Verified-2026--11--01-success.svg)](CHANGELOG.md)
 [![Ecosystem](https://img.shields.io/badge/ellmos--ai-Ecosystem-blue.svg)](https://github.com/ellmos-ai)
 [![Umbrella](https://img.shields.io/badge/open--bricks-Umbrella-purple.svg)](https://github.com/open-bricks)
 [![LLM Indexing](https://img.shields.io/badge/LLM--Ready-llms.txt-blue.svg)](llms.txt)
@@ -45,7 +40,7 @@ README নেভিগেশনে উপলভ্য নথির ভাষা 
 
 1. [সারসংক্ষেপ ও প্রধান বৈশিষ্ট্য](#sec-01)
 2. [লক্ষ্য ব্যবহারকারী ও সহজে খুঁজে পাওয়া](#sec-02)
-3. [বিকল্পগুলোর সঙ্গে তুলনামূলক সারণি](#sec-03)
+3. [এক নজরে বৈশিষ্ট্য](#sec-03)
 4. [আর্কিটেকচার ও সিস্টেমের সারসংক্ষেপ](#sec-04)
 5. [নিরাপদ কাঠামোগত সম্পাদনার ধাপ](#sec-05)
 6. [গভর্ন্যান্স ও রানটাইমের অপরিবর্তনীয় নিয়ম](#sec-06)
@@ -124,22 +119,20 @@ CodeCommander MCP আধুনিক স্বয়ংক্রিয় AI ক
 ---
 
 <a id="sec-03"></a><a id="3-comparative-matrix-vs-alternatives"></a><a id="comparative-matrix-vs-alternatives"></a><a id="vergleichsmatrix-gegenueber-alternativen"></a>
-## 3. বিকল্পগুলোর সঙ্গে তুলনামূলক সারণি
+## 3. এক নজরে বৈশিষ্ট্য
 
-নিচের সারণিতে ১০টি প্রধান কার্যগত দিক ধরে CodeCommander MCP-কে অন্যান্য ডেভেলপার টুলিংয়ের সঙ্গে তুলনা করা হয়েছে:
-
-| দিক / সক্ষমতা | সাধারণ ফাইল MCP | Raw Shell / পৃথক স্ক্রিপ্ট | ভারী ক্লাউড LLMOps | প্রচলিত IDE প্লাগইন | ellmos CodeCommander MCP |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| **1. AST কোড বুদ্ধিমত্তা** | নেই (শুধু কাঁচা টেক্সট পড়ে) | কাস্টম Python স্ক্রিপ্ট দরকার | ক্লাউড পার্সার দরকার | বিল্ট-ইন (শুধু GUI) | **নেটিভ AST ও regex-ভিত্তিক JS/TS (`cc_analyze_code`)** |
-| **2. কাঠামোগত সম্পাদনার নিরাপদ পূর্বদৃশ্য** | নেই (সরাসরি ওভাররাইট) | উচ্চ ঝুঁকি (`sed`/`awk`) | ক্লাউড গেটওয়ের ওপর নির্ভরশীল | ইন্টার‌্যাক্টিভ ডায়ালগ | **নিরাপদ-পূর্বদৃশ্য diff (`mode: "preview"`)** |
-| **3. পরিবর্তনের আগে আবশ্যিক ব্যাকআপ** | নেই | হাতে স্ক্রিপ্ট করতে হয় | নেই | স্থানীয় ইতিহাস (অস্পষ্ট) | **`.bak` স্বয়ংক্রিয়ভাবে তৈরি (`INV-BAK-04`)** |
-| **4. রানটাইম ইমপোর্ট নির্ণয়** | নেই | অনিরাপদ সরাসরি চালানো | নেই | আংশিক / শুধু স্থির বিশ্লেষণ | **বিচ্ছিন্ন সাবপ্রসেস ও সময়সীমা (`INV-ISOL-05`)** |
-| **5. এনকোডিং ও mojibake মেরামত** | নেই | কম নির্ভরযোগ্য `iconv` কল | নেই | মৌলিক এনকোডিং নির্বাচন | **২৭টির বেশি mojibake ও ৭০টির বেশি umlaut ধরন (`cc_fix_encoding`)** |
-| **6. সার্বজনীন ফরম্যাট রূপান্তর** | নেই | একাধিক পৃথক CLI টুল | SaaS রূপান্তর API | একাধিক প্লাগইন সেটআপ | **৭টি ফরম্যাটে তথ্য-অক্ষত রূপান্তর (`JSON/YAML/TOML/XML/TOON`)** |
-| **7. diff ইঞ্জিন ও regex কর্মক্ষেত্র** | নেই | সাধারণ `diff`/`grep` | নেই | শুধু GUI প্যানেল | **LCS unified diff এবং গ্রুপ/প্রতিস্থাপন-সহ regex** |
-| **8. স্থানীয়-প্রথম ও শূন্য বহির্গামী ডেটা** | হোস্টের ওপর নির্ভরশীল | স্থানীয় | ক্লাউডে ডেটা পাঠায় / টেলিমেট্রি | প্রায়ই ক্লাউডে সংযুক্ত | **শতভাগ অফলাইন stdio JSON-RPC (`INV-LOCAL-01`)** |
-| **9. বহুভাষিক (i18n) সমর্থন** | শুধু ইংরেজি | নেই | শুধু ইংরেজি | ভাষা প্যাক | `cc_set_language` দিয়ে টুল-আউটপুট ও নির্ণয় বার্তার ১১টি রানটাইম ভাষায় বদলানো যায়। |
-| **10. রেজিস্ট্রি ও ম্যানিফেস্টের সামঞ্জস্য** | ন্যূনতম | নেই | মালিকানাধীন | মার্কেটপ্লেস-নির্দিষ্ট | **npm, Glama, Smithery, MCP Registry, `llms.txt`** |
+| দিক / সক্ষমতা | ellmos CodeCommander MCP |
+| :--- | :--- |
+| **1. AST কোড বুদ্ধিমত্তা** | **নেটিভ AST ও regex-ভিত্তিক JS/TS (`cc_analyze_code`)** |
+| **2. কাঠামোগত সম্পাদনার নিরাপদ পূর্বদৃশ্য** | **নিরাপদ-পূর্বদৃশ্য diff (`mode: "preview"`)** |
+| **3. পরিবর্তনের আগে আবশ্যিক ব্যাকআপ** | **`.bak` স্বয়ংক্রিয়ভাবে তৈরি (`INV-BAK-04`)** |
+| **4. রানটাইম ইমপোর্ট নির্ণয়** | **বিচ্ছিন্ন সাবপ্রসেস ও সময়সীমা (`INV-ISOL-05`)** |
+| **5. এনকোডিং ও mojibake মেরামত** | **২৭টির বেশি mojibake ও ৭০টির বেশি umlaut ধরন (`cc_fix_encoding`)** |
+| **6. সার্বজনীন ফরম্যাট রূপান্তর** | **৭টি ফরম্যাটে তথ্য-অক্ষত রূপান্তর (`JSON/YAML/TOML/XML/TOON`)** |
+| **7. diff ইঞ্জিন ও regex কর্মক্ষেত্র** | **LCS unified diff এবং গ্রুপ/প্রতিস্থাপন-সহ regex** |
+| **8. স্থানীয়-প্রথম ও শূন্য বহির্গামী ডেটা** | **শতভাগ অফলাইন stdio JSON-RPC (`INV-LOCAL-01`)** |
+| **9. বহুভাষিক (i18n) সমর্থন** | `cc_set_language` দিয়ে টুল-আউটপুট ও নির্ণয় বার্তার ১১টি রানটাইম ভাষায় বদলানো যায়। |
+| **10. রেজিস্ট্রি ও ম্যানিফেস্টের সামঞ্জস্য** | **npm, Glama, Smithery, MCP Registry, `llms.txt`** |
 
 ---
 
@@ -181,7 +174,7 @@ CodeCommander MCP আধুনিক স্বয়ংক্রিয় AI ক
 |  - Zero-Egress Network Isolation: 100% Offline Local Operation, Zero Sockets, Zero Cloud Telemetry (INV-LOCAL-01)|
 |  - Unprivileged User Mode: Standard RunAsInvoker Execution; Zero Root/Administrator Elevation (INV-SEC-02)  |
 |  - Supply Chain & License Hygiene: Zero Copyleft, 100% Permissive Open Source Stack (MIT, BSD, Apache)       |
-|  - Vulnerability Remediation SLA: 48h Response, 5-Day Triage & 30-Day Patch Commitment (INV-SLA-10)          |
+|  - Vulnerability Remediation SLA: 48h Response, 5-Day Triage & 30-Day Patch Goal (INV-SLA-10)                |
 +==============================================================================================================+
 ```
 

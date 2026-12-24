@@ -14,18 +14,13 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![npm version](https://img.shields.io/npm/v/ellmos-codecommander-mcp.svg)](https://www.npmjs.com/package/ellmos-codecommander-mcp)
 [![CI Tests](https://github.com/open201miles/codecommander-mcp/actions/workflows/tests.yml/badge.svg)](https://github.com/open201miles/codecommander-mcp/actions/workflows/tests.yml)
-[![Tests](https://img.shields.io/badge/tests-322%20passed%20%7C%20100%25-brightgreen.svg)](https://github.com/open201miles/codecommander-mcp)
 [![Node.js](https://img.shields.io/badge/node-%3E%3D20-brightgreen.svg)](https://nodejs.org/)
 [![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey.svg)](https://nodejs.org/)
-[![Privacy](https://img.shields.io/badge/Privacy-100%25%20Offline%20%7C%20Zero--Egress-success.svg)](SECURITY.md)
 [![Security](https://img.shields.io/badge/Security-Local--First%20%7C%20Preview--Safe-blue.svg)](SECURITY.md)
 [![Security: RunAsInvoker](https://img.shields.io/badge/Security-RunAsInvoker-blue.svg)](SECURITY.md)
 [![Security SLA](https://img.shields.io/badge/security-48h%20Response%20%7C%205d%20Triage-blue.svg)](SECURITY.md)
 [![Contributing](https://img.shields.io/badge/Contributing-Guidelines-blue.svg)](CONTRIBUTING.md)
-[![Third-Party Audited](https://img.shields.io/badge/third--party-audited-success.svg)](THIRD_PARTY_LICENSES.md)
-[![Marketing Log](https://img.shields.io/badge/marketing-audited-blueviolet.svg)](MARKETING-LOG.txt)
 [![Attribution: NOTICE](https://img.shields.io/badge/Attribution-NOTICE-blue.svg)](NOTICE)
-[![Verified: 2026-10-09](https://img.shields.io/badge/Verified-2026--11--01-success.svg)](CHANGELOG.md)
 [![Ecosystem](https://img.shields.io/badge/ellmos--ai-Ecosystem-blue.svg)](https://github.com/ellmos-ai)
 [![Umbrella](https://img.shields.io/badge/open--bricks-Umbrella-purple.svg)](https://github.com/open-bricks)
 [![LLM Indexing](https://img.shields.io/badge/LLM--Ready-llms.txt-blue.svg)](llms.txt)
@@ -45,7 +40,7 @@
 
 1. [Обзор и основные возможности](#sec-01)
 2. [Целевые персоны и обнаруживаемость](#sec-02)
-3. [Сравнительная таблица альтернатив](#sec-03)
+3. [Свойства в обзоре](#sec-03)
 4. [Архитектура и обзор системы](#sec-04)
 5. [Безопасный цикл структурного редактирования](#sec-05)
 6. [Управление и инварианты среды выполнения](#sec-06)
@@ -109,38 +104,23 @@ CodeCommander MCP предназначен для устранения ключ�
   - **Проблема:** разрозненные манифесты каталогов, отсутствие сведений о сторонних лицензиях и нехватка машиночитаемого контекста для индексации AI-агентами.
   - **Решение:** 100% согласованность манифестов между `package.json`, `server.json`, `glama.json`, `smithery.yaml` и `llms.txt`, подтвержденная автоматическими контрактными тестами и полным аудитом лицензий open source (`THIRD_PARTY_LICENSES.md`).
 
-### Поисковые запросы с высокой целевой направленностью (SEO и обнаруживаемость)
-
-- `mcp code analysis server`
-- `model context protocol python ast tools`
-- `mcp server codecommander`
-- `python structural edit mcp`
-- `claude code developer mcp server`
-- `mcp json repair and encoding fix`
-- `local-first mcp tools for coding`
-- `mcp python runtime import diagnose`
-- `format converter mcp json yaml toml toon`
-- `offline code intelligence mcp server`
-
 ---
 
 <a id="sec-03"></a><a id="3-comparative-matrix-vs-alternatives"></a><a id="comparative-matrix-vs-alternatives"></a><a id="vergleichsmatrix-gegenueber-alternativen"></a>
-## 3. Сравнительная таблица альтернатив
+## 3. Свойства в обзоре
 
-В таблице CodeCommander MCP сравнивается с альтернативными подходами к инструментам разработчика по 10 важным операционным параметрам:
-
-| Параметр / возможности | Универсальный файловый MCP | Raw Shell / разовые скрипты | Тяжеловесный облачный LLMOps | Традиционные плагины IDE | ellmos CodeCommander MCP |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| **1. Интеллектуальный анализ AST** | Нет (только чтение текста) | Нужны собственные скрипты Python | Нужен облачный парсер | Встроено (только GUI) | **Нативный AST и JS/TS на основе regex (`cc_analyze_code`)** |
-| **2. Безопасный предпросмотр структурных изменений** | Нет (слепая перезапись) | Высокий риск (`sed`/`awk`) | Зависит от облачного шлюза | Интерактивное диалоговое окно | **Безопасные diff с предварительным просмотром (`mode: "preview"`)** |
-| **3. Обязательные резервные копии до изменений** | Нет | Ручное создание скриптов | Нет | Локальная история (непрозрачная) | **Автоматическое создание `.bak` (`INV-BAK-04`)** |
-| **4. Диагностика импортов во время выполнения** | Нет | Небезопасное прямое выполнение | Нет | Частично / только статический анализ | **Изолированный подпроцесс и тайм-аут (`INV-ISOL-05`)** |
-| **5. Восстановление кодировки и mojibake** | Нет | Ненадежные вызовы `iconv` | Нет | Базовое переключение кодировки | **Более 27 шаблонов mojibake и 70 умлаутов (`cc_fix_encoding`)** |
-| **6. Универсальное преобразование форматов** | Нет | Несколько разрозненных CLI-инструментов | API-конвертер SaaS | Набор нескольких плагинов | **Преобразование без потерь 7 форматов (`JSON/YAML/TOML/XML/TOON`)** |
-| **7. Движок diff и рабочая среда regex** | Нет | Базовые `diff`/`grep` | Нет | Только панель GUI | **LCS unified diff и regex с группами/заменой** |
-| **8. Локальная работа и нулевой исходящий трафик** | Зависит от хоста | Локально | Облачный трафик / телеметрия | Часто подключается к облаку | **100% офлайн stdio JSON-RPC (`INV-LOCAL-01`)** |
-| **9. Многоязыковая поддержка (i18n)** | Только английский | Нет | Только английский | Языковые пакеты | 11 языков для сообщений вывода и диагностики инструментов во время выполнения; переключение через `cc_set_language`. |
-| **10. Согласованность реестра и манифестов** | Минимальная | Нет | Проприетарно | Зависит от магазина плагинов | **npm, Glama, Smithery, MCP Registry, `llms.txt`** |
+| Параметр / возможности | ellmos CodeCommander MCP |
+| :--- | :--- |
+| **1. Интеллектуальный анализ AST** | **Нативный AST и JS/TS на основе regex (`cc_analyze_code`)** |
+| **2. Безопасный предпросмотр структурных изменений** | **Безопасные diff с предварительным просмотром (`mode: "preview"`)** |
+| **3. Обязательные резервные копии до изменений** | **Автоматическое создание `.bak` (`INV-BAK-04`)** |
+| **4. Диагностика импортов во время выполнения** | **Изолированный подпроцесс и тайм-аут (`INV-ISOL-05`)** |
+| **5. Восстановление кодировки и mojibake** | **Более 27 шаблонов mojibake и 70 умлаутов (`cc_fix_encoding`)** |
+| **6. Универсальное преобразование форматов** | **Преобразование без потерь 7 форматов (`JSON/YAML/TOML/XML/TOON`)** |
+| **7. Движок diff и рабочая среда regex** | **LCS unified diff и regex с группами/заменой** |
+| **8. Локальная работа и нулевой исходящий трафик** | **100% офлайн stdio JSON-RPC (`INV-LOCAL-01`)** |
+| **9. Многоязыковая поддержка (i18n)** | 11 языков для сообщений вывода и диагностики инструментов во время выполнения; переключение через `cc_set_language`. |
+| **10. Согласованность реестра и манифестов** | **npm, Glama, Smithery, MCP Registry, `llms.txt`** |
 
 ---
 
@@ -182,7 +162,7 @@ CodeCommander MCP предназначен для устранения ключ�
 |  - Zero-Egress Network Isolation: 100% Offline Local Operation, Zero Sockets, Zero Cloud Telemetry (INV-LOCAL-01)|
 |  - Unprivileged User Mode: Standard RunAsInvoker Execution; Zero Root/Administrator Elevation (INV-SEC-02)  |
 |  - Supply Chain & License Hygiene: Zero Copyleft, 100% Permissive Open Source Stack (MIT, BSD, Apache)       |
-|  - Vulnerability Remediation SLA: 48h Response, 5-Day Triage & 30-Day Patch Commitment (INV-SLA-10)          |
+|  - Vulnerability Remediation SLA: 48h Response, 5-Day Triage & 30-Day Patch Goal (INV-SLA-10)                |
 +==============================================================================================================+
 ```
 

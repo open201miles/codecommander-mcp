@@ -72,6 +72,6 @@ All 10 architectural and runtime governance invariants are confirmed:
 - INV-ENC-07: Non-Destructive Encoding (Repairs 27+ Mojibake patterns, 70+ German umlaut corruptions, and normalizes UTF-8 without data loss)
 - INV-FMT-08: Lossless Format Parity (Roundtrip format conversion across JSON, CSV, INI, YAML, TOML, XML, and TOON preserving types and schemas)
 - INV-I18N-09: Dynamic Multi-Language (Full runtime i18n across 6 languages EN, DE, ES, ZH, JA, RU via cc_set_language and cc_get_language)
-- INV-SLA-10: 48h Response / 5d Triage / 30d Remediation SLA (Multi-OS CI Ubuntu, Windows, macOS across Node 20, 22, 24, binding 48h vulnerability response SLA, 5d triage, and 30d remediation SLA)
+- INV-SLA-10: 48h Response / 5d Triage / 30d Remediation SLA (Multi-OS CI Ubuntu, Windows, macOS across Node 20, 22, 24, targeted 48h vulnerability response SLA, 5d triage, and 30d remediation SLA)
 
 Refer to `CONTRIBUTING.md` for contribution guidelines and `THIRD_PARTY_LICENSES.md` for full cross-reference matrix and component analyses. Statutory notice: § 521 BGB applies (liability limited to intent and gross negligence).

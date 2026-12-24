@@ -13,18 +13,13 @@ The README navigation lists the available documentation languages. Section 11 se
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![npm version](https://img.shields.io/npm/v/ellmos-codecommander-mcp.svg)](https://www.npmjs.com/package/ellmos-codecommander-mcp)
 [![CI Tests](https://github.com/open201miles/codecommander-mcp/actions/workflows/tests.yml/badge.svg)](https://github.com/open201miles/codecommander-mcp/actions/workflows/tests.yml)
-[![Tests](https://img.shields.io/badge/tests-322%20passed%20%7C%20100%25-brightgreen.svg)](https://github.com/open201miles/codecommander-mcp)
 [![Node.js](https://img.shields.io/badge/node-%3E%3D20-brightgreen.svg)](https://nodejs.org/)
 [![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey.svg)](https://nodejs.org/)
-[![Privacy](https://img.shields.io/badge/Privacy-100%25%20Offline%20%7C%20Zero--Egress-success.svg)](SECURITY.md)
 [![Security](https://img.shields.io/badge/Security-Local--First%20%7C%20Preview--Safe-blue.svg)](SECURITY.md)
 [![Security: RunAsInvoker](https://img.shields.io/badge/Security-RunAsInvoker-blue.svg)](SECURITY.md)
 [![Security SLA](https://img.shields.io/badge/security-48h%20Response%20%7C%205d%20Triage-blue.svg)](SECURITY.md)
 [![Contributing](https://img.shields.io/badge/Contributing-Guidelines-blue.svg)](CONTRIBUTING.md)
-[![Third-Party Audited](https://img.shields.io/badge/third--party-audited-success.svg)](THIRD_PARTY_LICENSES.md)
-[![Marketing Log](https://img.shields.io/badge/marketing-audited-blueviolet.svg)](MARKETING-LOG.txt)
 [![Attribution: NOTICE](https://img.shields.io/badge/Attribution-NOTICE-blue.svg)](NOTICE)
-[![Verified: 2026-10-09](https://img.shields.io/badge/Verified-2026--11--01-success.svg)](CHANGELOG.md)
 [![Ecosystem](https://img.shields.io/badge/ellmos--ai-Ecosystem-blue.svg)](https://github.com/ellmos-ai)
 [![Umbrella](https://img.shields.io/badge/open--bricks-Umbrella-purple.svg)](https://github.com/open-bricks)
 [![LLM Indexing](https://img.shields.io/badge/LLM--Ready-llms.txt-blue.svg)](llms.txt)
@@ -44,7 +39,7 @@ A developer-focused **Model Context Protocol (MCP) server** that gives AI assist
 
 1. [Overview & Highlights](#sec-01)
 2. [Target Personas & Discoverability](#sec-02)
-3. [Comparative Matrix vs. Alternatives](#sec-03)
+3. [At a glance](#sec-03)
 4. [Architecture & System Overview](#sec-04)
 5. [Safe Structural Edit Lifecycle](#sec-05)
 6. [Governance & Runtime Invariants](#sec-06)
@@ -109,38 +104,23 @@ CodeCommander MCP is engineered to address key bottlenecks in modern autonomous 
   - **Pain Point:** Fragmented directory manifests, missing third-party license disclosures, and lack of machine-readable indexing context for AI agents.
   - **Solution:** 100% manifest parity across `package.json`, `server.json`, `glama.json`, `smithery.yaml`, and `llms.txt`, verified by automated contract tests and a complete open-source license audit (`THIRD_PARTY_LICENSES.md`).
 
-### High-Intent Search Queries (SEO & Discoverability)
-
-- `mcp code analysis server`
-- `model context protocol python ast tools`
-- `mcp server codecommander`
-- `python structural edit mcp`
-- `claude code developer mcp server`
-- `mcp json repair and encoding fix`
-- `local-first mcp tools for coding`
-- `mcp python runtime import diagnose`
-- `format converter mcp json yaml toml toon`
-- `offline code intelligence mcp server`
-
 ---
 
 <a id="sec-03"></a><a id="3-comparative-matrix-vs-alternatives"></a><a id="comparative-matrix-vs-alternatives"></a><a id="vergleichsmatrix-gegenueber-alternativen"></a>
-## 3. Comparative Matrix vs. Alternatives
+## 3. At a glance
 
-The following matrix compares CodeCommander MCP against alternative developer tooling approaches across 10 critical operational dimensions:
-
-| Dimension / Capability | Generic File MCP | Raw Shell / Ad-Hoc Scripts | Heavyweight Cloud LLMOps | Traditional IDE Plugins | ellmos CodeCommander MCP |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| **1. AST Code Intelligence** | None (raw text reads) | Requires custom python scripts | Cloud parser required | Built-in (GUI only) | **Native AST & regex JS/TS (`cc_analyze_code`)** |
-| **2. Safe Structural Edit Preview** | None (blind overwrite) | High risk (`sed`/`awk`) | Cloud gateway dependent | Interactive dialog | **Preview-safe diffs (`mode: "preview"`)** |
-| **3. Mandatory Pre-Mutation Backups** | None | Manual scripting | None | Local history (opaque) | **Automatic `.bak` creation (`INV-BAK-04`)** |
-| **4. Runtime Import Diagnostics** | None | Unsafe direct execution | None | Partial / static only | **Isolated subprocess + timeout (`INV-ISOL-05`)** |
-| **5. Encoding & Mojibake Recovery** | None | Fragile `iconv` calls | None | Basic encoding switch | **27+ Mojibake, 70+ Umlauts (`cc_fix_encoding`)** |
-| **6. Universal Format Conversion** | None | Multiple disparate CLI tools | SaaS conversion API | Multi-plugin setup | **Lossless 7 formats (`JSON/YAML/TOML/XML/TOON`)** |
-| **7. Diff Engine & Regex Workbench** | None | Basic `diff`/`grep` | None | GUI panel only | **LCS Unified Diff & Regex with groups/replace** |
-| **8. Local-First & Zero-Egress** | Host-dependent | Local | Cloud egress / telemetry | Often connects to cloud | **100% Offline Stdio JSON-RPC (`INV-LOCAL-01`)** |
-| **9. Multi-Language (i18n) Support** | English only | None | English only | Language packs | 11 runtime languages for tool output and diagnostic messages; switchable with `cc_set_language`. |
-| **10. Registry & Manifest Parity** | Minimal | None | Proprietary | Marketplace specific | **npm, Glama, Smithery, MCP Registry, `llms.txt`** |
+| Dimension / Capability | ellmos CodeCommander MCP |
+| :--- | :--- |
+| **1. AST Code Intelligence** | **Native AST & regex JS/TS (`cc_analyze_code`)** |
+| **2. Safe Structural Edit Preview** | **Preview-safe diffs (`mode: "preview"`)** |
+| **3. Mandatory Pre-Mutation Backups** | **Automatic `.bak` creation (`INV-BAK-04`)** |
+| **4. Runtime Import Diagnostics** | **Isolated subprocess + timeout (`INV-ISOL-05`)** |
+| **5. Encoding & Mojibake Recovery** | **27+ Mojibake, 70+ Umlauts (`cc_fix_encoding`)** |
+| **6. Universal Format Conversion** | **Lossless 7 formats (`JSON/YAML/TOML/XML/TOON`)** |
+| **7. Diff Engine & Regex Workbench** | **LCS Unified Diff & Regex with groups/replace** |
+| **8. Local-First & Zero-Egress** | **100% Offline Stdio JSON-RPC (`INV-LOCAL-01`)** |
+| **9. Multi-Language (i18n) Support** | 11 runtime languages for tool output and diagnostic messages; switchable with `cc_set_language`. |
+| **10. Registry & Manifest Parity** | **npm, Glama, Smithery, MCP Registry, `llms.txt`** |
 
 ---
 
@@ -182,7 +162,7 @@ The following matrix compares CodeCommander MCP against alternative developer to
 |  - Zero-Egress Network Isolation: 100% Offline Local Operation, Zero Sockets, Zero Cloud Telemetry (INV-LOCAL-01)|
 |  - Unprivileged User Mode: Standard RunAsInvoker Execution; Zero Root/Administrator Elevation (INV-SEC-02)  |
 |  - Supply Chain & License Hygiene: Zero Copyleft, 100% Permissive Open Source Stack (MIT, BSD, Apache)       |
-|  - Vulnerability Remediation SLA: 48h Response, 5-Day Triage & 30-Day Patch Commitment (INV-SLA-10)          |
+|  - Vulnerability Remediation SLA: 48h Response, 5-Day Triage & 30-Day Patch Goal (INV-SLA-10)                |
 +==============================================================================================================+
 ```
 
@@ -290,7 +270,7 @@ sequenceDiagram
 | `INV-ENC-07` | Non-Destructive Encoding | Repaired text restores 27+ Mojibake and 70+ German umlaut patterns without loss or binary corruption. |
 | `INV-FMT-08` | Format Interchange Parity | Lossless format conversions across JSON, CSV, INI, YAML, TOML, XML, and TOON with schema preservation. |
 | `INV-I18N-09` | Runtime Multi-Language | Switch among the 11 runtime languages for tool output and diagnostic messages with `cc_set_language`; `cc_get_language` reports the active code. |
-| `INV-SLA-10` | 48h Security Response SLA | Verified across Ubuntu, Windows, macOS on Node 20, 22, 24 with public 48h response / 5-day triage commitment. |
+| `INV-SLA-10` | 48h Security Response SLA | Verified across Ubuntu, Windows, macOS on Node 20, 22, 24 with public 48h response / 5-day triage goal. |
 
 ---
 
